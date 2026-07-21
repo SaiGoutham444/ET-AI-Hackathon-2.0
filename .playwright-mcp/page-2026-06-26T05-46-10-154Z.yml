@@ -1,0 +1,107 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Agentic Workflows" [ref=e83] [cursor=pointer]:
+        - /url: /workflows
+        - img [ref=e84]
+        - generic [ref=e88]: Agentic Workflows
+      - link "Executive View" [ref=e89] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e90]
+        - generic [ref=e92]: Executive View
+    - generic [ref=e93]:
+      - generic [ref=e94]: System
+      - generic [ref=e95]: All agents online
+      - generic [ref=e96]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]: Universal Document Ingestion
+        - heading "Upload Center" [level=1] [ref=e102]
+        - paragraph [ref=e103]: "Drop a PDF / DOCX / XLSX / CSV / EML / image — watch the pipeline run in real time: parse → chunk → entity-extract → embed → graph-link."
+      - generic [ref=e104]:
+        - generic [ref=e106] [cursor=pointer]:
+          - img [ref=e107]
+          - generic [ref=e110]: Drag & drop, or click to upload
+          - generic [ref=e111]: PDF · DOCX · TXT · XLSX · CSV · EML · PNG/JPG (OCR)
+        - generic [ref=e112]:
+          - generic [ref=e113]: Document Type
+          - generic [ref=e114]:
+            - button "Document" [ref=e115] [cursor=pointer]
+            - button "SOP" [ref=e116] [cursor=pointer]
+            - button "Incident Report" [ref=e117] [cursor=pointer]
+            - button "Audit Report" [ref=e118] [cursor=pointer]
+            - button "Maintenance Log" [ref=e119] [cursor=pointer]
+            - button "Engineer Note" [ref=e120] [cursor=pointer]
+            - button "Lessons Learned" [ref=e121] [cursor=pointer]
+          - generic [ref=e122]: Pipeline
+          - list [ref=e123]:
+            - listitem [ref=e124]: Parse (PyMuPDF / docx / OCR fallback)
+            - listitem [ref=e125]: Chunk (recursive splitter, overlap 80)
+            - listitem [ref=e126]: Entity-extract (regex + spaCy-ready)
+            - listitem [ref=e127]: Persist to SQLite
+            - listitem [ref=e128]: Embed → vector store (Chroma / in-mem)
+            - listitem [ref=e129]: Link DOC node into knowledge graph (NetworkX)
+      - generic [ref=e130]:
+        - generic [ref=e131]: Ingested Documents (0)
+        - table [ref=e133]:
+          - rowgroup [ref=e134]:
+            - row "File Type Chunks Pages Uploaded Status" [ref=e135]:
+              - columnheader "File" [ref=e136]
+              - columnheader "Type" [ref=e137]
+              - columnheader "Chunks" [ref=e138]
+              - columnheader "Pages" [ref=e139]
+              - columnheader "Uploaded" [ref=e140]
+              - columnheader "Status" [ref=e141]
+              - columnheader [ref=e142]
+          - rowgroup

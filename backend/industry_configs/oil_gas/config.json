@@ -1,0 +1,136 @@
+{
+  "industry_id": "oil_gas",
+  "industry_name": "Oil & Gas",
+  "version": "1.0.0",
+  "tagline": "Process safety, risk-based inspection, and PSM compliance for upstream and downstream oil & gas.",
+  "color_theme": { "primary": "#1D4ED8", "accent": "#3B82F6" },
+  "icon": "Fuel",
+
+  "equipment_categories": [
+    { "id": "rotating", "name": "Rotating Equipment", "tag_pattern": "^(P|C|K|G|FAN)[-]?\\d{4}[AB]?$" },
+    { "id": "static", "name": "Static Equipment", "tag_pattern": "^(V|TK|E|SEP|COL|FH)[-]?\\d{4}$" },
+    { "id": "piping", "name": "Piping & Valves", "tag_pattern": "^(FV|SDV|PSV|CV)[-]?\\d{4}$" },
+    { "id": "safety", "name": "Safety Systems", "tag_pattern": "^(GD|FD|ESD)[-]?\\w+$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "PSV": "Pressure Safety Valve", "SDV": "Shutdown Valve", "CUI": "Corrosion Under Insulation",
+      "LOPA": "Layer of Protection Analysis", "SIL": "Safety Integrity Level",
+      "MOC": "Management of Change", "PSSR": "Pre-Startup Safety Review",
+      "HAZOP": "Hazard and Operability Study", "PSM": "Process Safety Management"
+    },
+    "prohibited_cross_terms": ["blast furnace", "BOF", "hot strip mill", "tablet press", "HACCP", "IATF"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "OISD / DGMS / PNGRB",
+    "regulations": ["API 580", "API 581", "API 510", "OSHA 1910.119 PSM", "IEC 61511", "OISD 118"]
+  },
+
+  "graph_node_types": ["Asset", "FailureMode", "Procedure", "Regulation", "Document", "Person", "HazardZone", "Pipeline"],
+  "graph_edge_types": ["HAS_FAILURE", "COVERED_BY", "COMPLIES_WITH", "TRANSPORTS", "MONITORED_BY", "REQUIRES_MOC"],
+
+  "kpi_definitions": [
+    { "id": "tier1_pse", "name": "Tier 1 Process Safety Events", "unit": "events", "target": 0 },
+    { "id": "inspection_overdue", "name": "Overdue Inspections", "unit": "count", "target": 0 },
+    { "id": "sil_proof_test", "name": "SIL Proof Test Compliance", "unit": "%", "target": 100 },
+    { "id": "corrosion_rate", "name": "Avg Corrosion Rate", "unit": "mm/yr", "target": 0.1 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Asset",
+    "Maintenance": "Asset Integrity",
+    "Plant Knowledge Graph": "Asset Knowledge Map"
+  },
+
+  "demo_queries": [
+    "What is the RBI inspection interval for P-1001A?",
+    "Show all SIL2 SIFs with overdue proof tests.",
+    "Which API 580 requirement applies to V-2001?",
+    "Generate a CUI inspection plan for the cold side piping."
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "P-1001A", "name": "Crude Feed Pump A",         "asset_type": "Pump",         "location": "Unit-100 / Bay-A",   "criticality": "High",    "health_score": 71.0, "failure_risk": 0.34, "rul_days": 120, "status": "At Risk",     "meta": {"train": "A"}},
+      {"tag": "P-1001B", "name": "Crude Feed Pump B (Standby)","asset_type": "Pump",         "location": "Unit-100 / Bay-B",   "criticality": "High",    "health_score": 88.0, "failure_risk": 0.14, "rul_days": 420, "status": "Standby",     "meta": {"train": "B"}},
+      {"tag": "C-2001",  "name": "Main Recycle Compressor",   "asset_type": "Compressor",   "location": "Unit-200",           "criticality": "High",    "health_score": 74.0, "failure_risk": 0.30, "rul_days": 200, "status": "Operational", "meta": {"type": "Centrifugal"}},
+      {"tag": "V-2001",  "name": "Three-Phase Separator",     "asset_type": "Vessel",       "location": "Unit-200",           "criticality": "High",    "health_score": 83.0, "failure_risk": 0.19, "rul_days": 550, "status": "Operational", "meta": {"design_pressure_bar": 40}},
+      {"tag": "E-1005",  "name": "Feed/Effluent Exchanger",   "asset_type": "HeatExchanger","location": "Unit-100 / Preheat", "criticality": "Medium",  "health_score": 64.0, "failure_risk": 0.38, "rul_days": 130, "status": "At Risk",     "meta": {"CUI_risk": "high"}},
+      {"tag": "FH-1001", "name": "Fired Heater",              "asset_type": "Furnace",      "location": "Unit-100",           "criticality": "Critical","health_score": 76.0, "failure_risk": 0.26, "rul_days": 300, "status": "Operational", "meta": {}},
+      {"tag": "T-3001",  "name": "Crude Storage Tank",        "asset_type": "Tank",         "location": "Tank Farm",          "criticality": "Medium",  "health_score": 85.0, "failure_risk": 0.15, "rul_days": 680, "status": "Operational", "meta": {"capacity_m3": 20000}},
+      {"tag": "PSV-3001","name": "Overpressure Relief Valve", "asset_type": "SafetyDevice", "location": "Unit-300",           "criticality": "Critical","health_score": 90.0, "failure_risk": 0.09, "rul_days": 720, "status": "Operational", "meta": {"SIL": 2}}
+    ],
+    "incidents": [
+      {"incident_id": "INC-OG-2024-217", "asset_tag": "PSV-3001","title": "PSV-3001 unexpected lift during startup",   "severity": "High",     "occurred_at": "2024-11-05", "description": "PSV lifted at 42 bar during unit startup; process trip.", "root_cause": "Setpoint drift; overdue proof test.",       "capa": "Add PSV to next Proof Test cycle.",                 "status": "Closed"},
+      {"incident_id": "INC-OG-2024-198", "asset_tag": "P-1001A","title": "P-1001A mechanical seal leak",              "severity": "Critical", "occurred_at": "2024-09-19", "description": "Hydrocarbon seal weep detected; unit rate-cut.",           "root_cause": "Seal aged beyond service life.",             "capa": "Replace mechanical seal; align shaft.",             "status": "Closed"},
+      {"incident_id": "INC-OG-2024-104", "asset_tag": "E-1005", "title": "CUI discovered on E-1005 shell insulation", "severity": "Medium",   "occurred_at": "2024-05-14", "description": "External CUI patch found during scheduled RBI inspection.","root_cause": "Insulation moisture ingress.",               "capa": "Strip insulation, blast, coat, re-lag.",            "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-PTW-001", "title": "Permit-to-Work System",                  "asset_type": "General",      "content": "PTW required for hot/cold work; gas test < 10% LEL; competent-person energy isolation per OSHA 1910.119.", "version": "4.0"},
+      {"sop_id": "SOP-RBI-001", "title": "Risk-Based Inspection Program",          "asset_type": "General",      "content": "RBI intervals set from CoF and PoF matrix per API 580. Reassess after any MOC.",                        "version": "2.3"},
+      {"sop_id": "SOP-MOC-001", "title": "Management of Change",                   "asset_type": "General",      "content": "Any change to process, equipment, procedure or organization requires MOC review with PSSR sign-off.", "version": "3.1"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-OG-2026-001", "asset_tag": "P-1001A", "description": "Replace mechanical seal; shaft alignment",      "scheduled_for": "2026-07-12", "status": "Open", "priority": "Critical"},
+      {"wo_id": "WO-OG-2026-002", "asset_tag": "E-1005",  "description": "RBI inspection — thickness readings",           "scheduled_for": "2026-08-05", "status": "Open", "priority": "Medium"},
+      {"wo_id": "WO-OG-2026-003", "asset_tag": "PSV-3001","description": "Proof test per IEC 61511",                      "scheduled_for": "2026-07-25", "status": "Open", "priority": "High"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "P-1001A","event_type": "Inspection","event_date": "2024-06-10", "title": "Baseline vibration readings",  "details": "Trend within limits.",                            "severity": "Info"},
+      {"asset_tag": "P-1001A","event_type": "Incident",  "event_date": "2024-09-19", "title": "Mechanical seal leak",         "details": "Unit rate-cut; standby train started.",           "severity": "Critical"},
+      {"asset_tag": "PSV-3001","event_type": "Incident", "event_date": "2024-11-05", "title": "Unexpected PSV lift",           "details": "Setpoint drift; process trip.",                   "severity": "High"},
+      {"asset_tag": "E-1005", "event_type": "Inspection","event_date": "2024-05-14", "title": "CUI patch discovered",         "details": "External inspection under insulation.",           "severity": "Medium"}
+    ],
+    "knowledge_articles": [
+      {"title": "CUI early detection playbook",     "author": "Insp Lead A. Krishnan", "category": "Asset Integrity", "content": "Corrosion under insulation is the #1 leak initiator on hot piping. Prioritize IR thermography, moisture ingress signs, and coating dew-point excursions in RBI risk scoring.", "tags": ["CUI", "RBI", "API 580"]},
+      {"title": "SIL proof-test discipline for PSVs","author": "PSM Lead S. Rao",       "category": "Process Safety",  "content": "Proof test interval must be derived to achieve target PFD. Track results against IEC 61511 compliance and never extend without MOC.", "tags": ["SIL", "PSV", "IEC 61511", "PSM"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {
+      "code": "API-580",
+      "body": "API",
+      "title": "Risk-Based Inspection Methodology",
+      "summary": "Inspection intervals shall be established based on consequence-of-failure and probability-of-failure analysis, documented in a risk matrix and updated on every major change.",
+      "compliance_score": 62.0
+    },
+    {
+      "code": "API-510",
+      "body": "API",
+      "title": "Pressure Vessel Inspection Code",
+      "summary": "Pressure vessels must be inspected at intervals derived from corrosion rate and remaining-life calculations per API 510.",
+      "compliance_score": 78.0
+    },
+    {
+      "code": "API-570",
+      "body": "API",
+      "title": "Piping Inspection Code",
+      "summary": "In-service piping must be inspected at intervals not exceeding 5 years per API 570 with risk-based adjustments.",
+      "compliance_score": 71.0
+    },
+    {
+      "code": "OSHA-1910.119",
+      "body": "OSHA",
+      "title": "Process Safety Management of Highly Hazardous Chemicals",
+      "summary": "PSM elements: process safety information, PHA, operating procedures, training, contractors, PSSR, mechanical integrity, hot work, MOC, incident investigation, ER planning, audit.",
+      "compliance_score": 58.0
+    },
+    {
+      "code": "IEC-61511",
+      "body": "IEC",
+      "title": "Functional Safety — SIS for the Process Industry",
+      "summary": "Safety Instrumented Functions shall be proof-tested at intervals derived to achieve target PFD. Test results documented and archived.",
+      "compliance_score": 65.0
+    },
+    {
+      "code": "OISD-118",
+      "body": "OISD",
+      "title": "Layouts for Oil & Gas Installations",
+      "summary": "Plant layouts must conform to OISD-118 minimum inter-equipment distances, fire-safety clearances, and emergency-vehicle access requirements.",
+      "compliance_score": 84.0
+    }
+  ]
+}

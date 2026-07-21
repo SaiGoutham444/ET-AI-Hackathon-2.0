@@ -1,0 +1,255 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Agentic Workflows" [ref=e83] [cursor=pointer]:
+        - /url: /workflows
+        - img [ref=e84]
+        - generic [ref=e88]: Agentic Workflows
+      - link "Executive View" [ref=e89] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e90]
+        - generic [ref=e92]: Executive View
+    - generic [ref=e93]:
+      - generic [ref=e94]: System
+      - generic [ref=e95]: All agents online
+      - generic [ref=e96]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]: Compliance Intelligence
+          - heading "Compliance Center" [level=1] [ref=e103]
+          - paragraph [ref=e104]: OISD · Factory Act · PESO scoring with gap narratives and AI-generated Corrective Action Records.
+        - generic [ref=e105]:
+          - generic [ref=e106]: Per-body scoring
+          - generic [ref=e107]: Gap narratives
+          - generic [ref=e108]: CAR generator
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - img [ref=e113]
+              - generic [ref=e116]: Oil Industry Safety Directorate
+            - generic [ref=e117]: 82.3/100
+          - generic [ref=e120]: Items
+          - list [ref=e121]:
+            - listitem [ref=e122]:
+              - generic [ref=e123]:
+                - generic [ref=e124]: OISD-178 — Plant Maintenance & Inspection
+                - button "Generate CAR" [ref=e125] [cursor=pointer]:
+                  - img [ref=e126]
+                  - text: Generate CAR
+              - generic [ref=e129]: Partial
+            - listitem [ref=e130]:
+              - generic [ref=e131]:
+                - generic [ref=e132]: OISD-150 — Equipment Maintenance & Reliability
+                - button "Generate CAR" [ref=e133] [cursor=pointer]:
+                  - img [ref=e134]
+                  - text: Generate CAR
+              - generic [ref=e137]: Partial
+            - listitem [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e140]: OISD-116 — Fire Protection in Petroleum Refineries
+                - button "Generate CAR" [ref=e141] [cursor=pointer]:
+                  - img [ref=e142]
+                  - text: Generate CAR
+              - generic [ref=e145]: Compliant
+          - generic [ref=e146]:
+            - img [ref=e147]
+            - text: Gaps
+          - list [ref=e149]:
+            - listitem [ref=e150]: "• OISD-178: Plant Maintenance & Inspection — Partial (72/100)"
+            - listitem [ref=e151]: "• OISD-150: Equipment Maintenance & Reliability — Partial (84/100)"
+          - generic [ref=e152]: Recommendations
+          - list [ref=e153]:
+            - listitem [ref=e154]: ▸ Close highest-impact gap first (sorted by score below 60)
+            - listitem [ref=e155]: ▸ Update OISD audit evidence; attach latest inspection PDFs
+        - generic [ref=e156]:
+          - generic [ref=e157]:
+            - generic [ref=e158]:
+              - img [ref=e159]
+              - generic [ref=e162]: Factory Act 1948
+            - generic [ref=e163]: 84/100
+          - generic [ref=e166]: Items
+          - list [ref=e167]:
+            - listitem [ref=e168]:
+              - generic [ref=e169]:
+                - generic [ref=e170]: FACTORYACT-41 — Factory Act §41 — Safety of Pressure Equipment
+                - button "Generate CAR" [ref=e171] [cursor=pointer]:
+                  - img [ref=e172]
+                  - text: Generate CAR
+              - generic [ref=e175]: Compliant
+            - listitem [ref=e176]:
+              - generic [ref=e177]:
+                - generic [ref=e178]: FACTORYACT-7A — Factory Act §7A — General Safety Duties
+                - button "Generate CAR" [ref=e179] [cursor=pointer]:
+                  - img [ref=e180]
+                  - text: Generate CAR
+              - generic [ref=e183]: Partial
+          - generic [ref=e184]:
+            - img [ref=e185]
+            - text: Gaps
+          - list [ref=e187]:
+            - listitem [ref=e188]: "• FACTORYACT-7A: Factory Act §7A — General Safety Duties — Partial (80/100)"
+          - generic [ref=e189]: Recommendations
+          - list [ref=e190]:
+            - listitem [ref=e191]: ▸ Close highest-impact gap first (sorted by score below 60)
+            - listitem [ref=e192]: ▸ Refresh Factory Act compliance register and safety committee minutes
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - img [ref=e196]
+              - generic [ref=e199]: Petroleum & Explosives Safety Org
+            - generic [ref=e200]: 73/100
+          - generic [ref=e203]: Items
+          - list [ref=e204]:
+            - listitem [ref=e205]:
+              - generic [ref=e206]:
+                - generic [ref=e207]: PESO-9 — PESO Rule 9 — Storage of Petroleum Class A/B/C
+                - button "Generate CAR" [ref=e208] [cursor=pointer]:
+                  - img [ref=e209]
+                  - text: Generate CAR
+              - generic [ref=e212]: Partial
+            - listitem [ref=e213]:
+              - generic [ref=e214]:
+                - generic [ref=e215]: PESO-32 — PESO Rule 32 — Pipeline Safety
+                - button "Generate CAR" [ref=e216] [cursor=pointer]:
+                  - img [ref=e217]
+                  - text: Generate CAR
+              - generic [ref=e220]: Partial
+          - generic [ref=e221]:
+            - img [ref=e222]
+            - text: Gaps
+          - list [ref=e224]:
+            - listitem [ref=e225]: "• PESO-9: PESO Rule 9 — Storage of Petroleum Class A/B/C — Partial (68/100)"
+            - listitem [ref=e226]: "• PESO-32: PESO Rule 32 — Pipeline Safety — Partial (78/100)"
+          - generic [ref=e227]: Recommendations
+          - list [ref=e228]:
+            - listitem [ref=e229]: ▸ Close highest-impact gap first (sorted by score below 60)
+            - listitem [ref=e230]: ▸ Re-validate PESO license storage capacity and grounding logs
+      - generic [ref=e232]:
+        - generic [ref=e233]:
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - img [ref=e236]
+              - text: Corrective Action Record
+            - generic [ref=e239]: Close compliance gap on OISD-178 — Plant Maintenance & Inspection
+            - generic [ref=e250]:
+              - generic [ref=e251]:
+                - img [ref=e252]
+                - text: CAR-2026-3164
+              - generic [ref=e255]: High priority
+              - generic [ref=e256]:
+                - img [ref=e257]
+                - text: due 2026-08-25
+          - generic [ref=e240]:
+            - button "Download CAR as JSON" [ref=e259] [cursor=pointer]:
+              - img [ref=e260]
+            - button [ref=e241] [cursor=pointer]:
+              - img [ref=e242]
+        - generic [ref=e245]:
+          - generic [ref=e263]:
+            - generic [ref=e264]: Problem Statement
+            - paragraph [ref=e265]: "Plant scored 72/100 against OISD-178 (OISD). Evidence indicates partial conformance — audit register and supporting documentation must be updated to fully satisfy: Mandates PM cycles, vibration trending, and escalation for rotating equipment. Reporting window 30 days for Critical incidents."
+          - generic [ref=e266]:
+            - generic [ref=e267]: Root Cause
+            - paragraph [ref=e268]: Audit evidence trail is incomplete; updates to procedures and supporting records have not been propagated into the central register.
+          - generic [ref=e269]:
+            - generic [ref=e270]: Corrective Actions
+            - list [ref=e271]:
+              - listitem [ref=e272]:
+                - generic [ref=e273]:
+                  - generic [ref=e274]: Step 1
+                  - generic [ref=e275]: 7 days
+                - generic [ref=e276]: Re-audit current procedures against OISD-178 clause-by-clause
+                - generic [ref=e277]:
+                  - img [ref=e278]
+                  - text: HSE Manager
+              - listitem [ref=e281]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]: Step 2
+                  - generic [ref=e284]: 14 days
+                - generic [ref=e285]: Update SOPs and inspection register with latest evidence
+                - generic [ref=e286]:
+                  - img [ref=e287]
+                  - text: Reliability Lead
+              - listitem [ref=e290]:
+                - generic [ref=e291]:
+                  - generic [ref=e292]: Step 3
+                  - generic [ref=e293]: 21 days
+                - generic [ref=e294]: Re-train shift engineers on the updated escalation path
+                - generic [ref=e295]:
+                  - img [ref=e296]
+                  - text: Training Lead
+              - listitem [ref=e299]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: Step 4
+                  - generic [ref=e302]: 60 days
+                - generic [ref=e303]: Internal verification audit and sign-off
+                - generic [ref=e304]:
+                  - img [ref=e305]
+                  - text: Plant Manager
+          - generic [ref=e308]:
+            - generic [ref=e309]: Verification Method
+            - paragraph [ref=e310]: "Closed-loop verification: internal audit of 5 randomly selected work-orders and inspection records post-completion. All must demonstrate conformance to OISD-178."
+          - generic [ref=e311]:
+            - generic [ref=e312]: Regulation Reference
+            - paragraph [ref=e313]: OISD-178 (OISD) — Plant Maintenance & Inspection
+          - generic [ref=e314]:
+            - generic [ref=e315]:
+              - img [ref=e316]
+              - text: Supporting Documents
+            - generic [ref=e319]:
+              - generic [ref=e320]: OmegaRefinery_Audit_Report_OISD178_2024.txt
+              - generic [ref=e321]: OmegaRefinery_Incident_Report_INC-2024-018.txt
+              - generic [ref=e322]: OmegaRefinery_Maintenance_Log_2023-2024.txt

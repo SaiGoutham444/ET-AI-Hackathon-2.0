@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "P-1001A",
+      "type": "Asset",
+      "label": "P-1001A",
+      "name": "Crude Feed Pump A",
+      "asset_type": "Pump",
+      "criticality": "High"
+    },
+    {
+      "id": "P-1001B",
+      "type": "Asset",
+      "label": "P-1001B",
+      "name": "Crude Feed Pump B (Standby)",
+      "asset_type": "Pump",
+      "criticality": "High"
+    },
+    {
+      "id": "C-2001",
+      "type": "Asset",
+      "label": "C-2001",
+      "name": "Main Recycle Compressor",
+      "asset_type": "Compressor",
+      "criticality": "High"
+    },
+    {
+      "id": "V-2001",
+      "type": "Asset",
+      "label": "V-2001",
+      "name": "Three-Phase Separator",
+      "asset_type": "Vessel",
+      "criticality": "High"
+    },
+    {
+      "id": "E-1005",
+      "type": "Asset",
+      "label": "E-1005",
+      "name": "Feed/Effluent Exchanger",
+      "asset_type": "HeatExchanger",
+      "criticality": "Medium"
+    },
+    {
+      "id": "FH-1001",
+      "type": "Asset",
+      "label": "FH-1001",
+      "name": "Fired Heater",
+      "asset_type": "Furnace",
+      "criticality": "Critical"
+    },
+    {
+      "id": "T-3001",
+      "type": "Asset",
+      "label": "T-3001",
+      "name": "Crude Storage Tank",
+      "asset_type": "Tank",
+      "criticality": "Medium"
+    },
+    {
+      "id": "PSV-3001",
+      "type": "Asset",
+      "label": "PSV-3001",
+      "name": "Overpressure Relief Valve",
+      "asset_type": "SafetyDevice",
+      "criticality": "Critical"
+    },
+    {
+      "id": "INC-OG-2024-217",
+      "type": "Incident",
+      "label": "INC-OG-2024-217",
+      "severity": "High",
+      "title": "PSV-3001 unexpected lift during startup"
+    },
+    {
+      "id": "INC-OG-2024-198",
+      "type": "Incident",
+      "label": "INC-OG-2024-198",
+      "severity": "Critical",
+      "title": "P-1001A mechanical seal leak"
+    },
+    {
+      "id": "INC-OG-2024-104",
+      "type": "Incident",
+      "label": "INC-OG-2024-104",
+      "severity": "Medium",
+      "title": "CUI discovered on E-1005 shell insulation"
+    },
+    {
+      "id": "SOP-PTW-001",
+      "type": "SOP",
+      "label": "SOP-PTW-001",
+      "title": "Permit-to-Work System"
+    },
+    {
+      "id": "SOP-RBI-001",
+      "type": "SOP",
+      "label": "SOP-RBI-001",
+      "title": "Risk-Based Inspection Program"
+    },
+    {
+      "id": "SOP-MOC-001",
+      "type": "SOP",
+      "label": "SOP-MOC-001",
+      "title": "Management of Change"
+    }
+  ],
+  "edges": [
+    {
+      "source": "INC-OG-2024-217",
+      "target": "PSV-3001",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-OG-2024-198",
+      "target": "P-1001A",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-OG-2024-104",
+      "target": "E-1005",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "R-102",
+      "type": "Asset",
+      "label": "R-102",
+      "name": "CSTR Reactor 102",
+      "asset_type": "Reactor",
+      "criticality": "Critical"
+    },
+    {
+      "id": "C-01",
+      "type": "Asset",
+      "label": "C-01",
+      "name": "Distillation Column 01",
+      "asset_type": "Column",
+      "criticality": "High"
+    },
+    {
+      "id": "T-05",
+      "type": "Asset",
+      "label": "T-05",
+      "name": "Solvent Storage Tank 05",
+      "asset_type": "Storage",
+      "criticality": "Critical"
+    },
+    {
+      "id": "N2-01",
+      "type": "Asset",
+      "label": "N2-01",
+      "name": "Nitrogen Generator 1",
+      "asset_type": "Utility",
+      "criticality": "High"
+    },
+    {
+      "id": "CETP-01",
+      "type": "Asset",
+      "label": "CETP-01",
+      "name": "CETP Feed Pump 1",
+      "asset_type": "Utility",
+      "criticality": "Medium"
+    },
+    {
+      "id": "PSI-CH-2024-004",
+      "type": "Incident",
+      "label": "PSI-CH-2024-004",
+      "severity": "Critical",
+      "title": "R-102 pressure relief valve lifted"
+    },
+    {
+      "id": "PSI-CH-2024-009",
+      "type": "Incident",
+      "label": "PSI-CH-2024-009",
+      "severity": "High",
+      "title": "Minor methanol spill on containment"
+    },
+    {
+      "id": "SOP-HAZOP-01",
+      "type": "SOP",
+      "label": "SOP-HAZOP-01",
+      "title": "HAZOP Study Facilitation"
+    },
+    {
+      "id": "SOP-MOC-01",
+      "type": "SOP",
+      "label": "SOP-MOC-01",
+      "title": "Management of Change"
+    }
+  ],
+  "edges": [
+    {
+      "source": "PSI-CH-2024-004",
+      "target": "R-102",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "PSI-CH-2024-009",
+      "target": "T-05",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    }
+  ]
+}

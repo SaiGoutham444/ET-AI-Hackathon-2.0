@@ -1,0 +1,98 @@
+{
+  "industry_id": "automotive",
+  "industry_name": "Automotive Manufacturing",
+  "version": "1.0.0",
+  "tagline": "IATF 16949 quality, line-side reliability, and warranty analytics for vehicle and component plants.",
+  "color_theme": { "primary": "#2563EB", "accent": "#F97316" },
+  "icon": "Factory",
+
+  "equipment_categories": [
+    { "id": "press",   "name": "Stamping Press",   "tag_pattern": "^(PR|STP)[-]?\\d{2,4}$" },
+    { "id": "weld",    "name": "Weld / BIW",       "tag_pattern": "^(BIW|SPT|MIG|TIG)[-]?\\d{2,4}$" },
+    { "id": "paint",   "name": "Paint Shop",       "tag_pattern": "^(PT|ED|OVN)[-]?\\d{2,4}$" },
+    { "id": "assembly","name": "Assembly",         "tag_pattern": "^(TRM|CHS|FNL)[-]?\\d{2,4}$" },
+    { "id": "robots",  "name": "Robotics",         "tag_pattern": "^(RB|FANUC|ABB)[-]?\\d{2,4}$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "IATF": "International Automotive Task Force",
+      "PPAP": "Production Part Approval Process",
+      "APQP": "Advanced Product Quality Planning",
+      "FMEA": "Failure Mode and Effects Analysis",
+      "MSA": "Measurement System Analysis",
+      "OEE": "Overall Equipment Effectiveness",
+      "BIW": "Body In White",
+      "PPM": "Parts Per Million defects",
+      "8D": "Eight Disciplines problem solving"
+    },
+    "prohibited_cross_terms": ["OISD", "PTW", "IBR", "21 CFR Part 211", "HACCP", "Schedule M", "CCP"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "IATF / AIS / ARAI",
+    "regulations": ["IATF-16949", "ISO-9001", "AIS-140", "ELV-2000/53/EC", "VDA-6.3"]
+  },
+
+  "graph_node_types": ["Station", "Part", "Defect", "SupplierPPAP", "CAR", "Recall", "Regulation"],
+  "graph_edge_types": ["FEEDS_STATION", "PRODUCED_AT", "HAS_DEFECT", "SUPPLIED_BY", "TRIGGERED_CAR", "GOVERNED_BY"],
+
+  "kpi_definitions": [
+    { "id": "line_oee",       "name": "Line OEE",          "unit": "%", "target": 85 },
+    { "id": "defects_ppm",    "name": "Field Defects",     "unit": "PPM", "target": 50 },
+    { "id": "warranty_cost",  "name": "Warranty Cost per Vehicle", "unit": "INR", "target": 400 },
+    { "id": "ftq",            "name": "First-Time Quality","unit": "%", "target": 98 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Station",
+    "Incident Report": "Non-Conformance",
+    "Corrective Action": "8D CAR",
+    "Plant Knowledge Graph": "Manufacturing Quality Map"
+  },
+
+  "demo_queries": [
+    "Show all open 8D reports on BIW line.",
+    "Which stations have OEE below 80% this week?",
+    "Generate a PPAP checklist for supplier XYZ Bearings.",
+    "What are our IATF 16949 audit gaps?",
+    "Summarize warranty defects tied to paint shop ED-01."
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "PR-501", "name": "Stamping Press 500T",   "asset_type": "Press",   "location": "Press Shop / Bay-1", "criticality": "Critical", "health_score": 76.0, "failure_risk": 0.24, "rul_days": 240, "status": "Operational", "meta": {"tonnage": 500}},
+      {"tag": "BIW-12", "name": "BIW Spot Weld Cell 12", "asset_type": "Weld",    "location": "BIW / Cell-12",      "criticality": "High",     "health_score": 71.0, "failure_risk": 0.29, "rul_days": 200, "status": "Operational", "meta": {"guns": 6}},
+      {"tag": "ED-01",  "name": "ED Paint Tank 1",       "asset_type": "Paint",   "location": "Paint Shop",         "criticality": "Critical", "health_score": 84.0, "failure_risk": 0.17, "rul_days": 340, "status": "Operational", "meta": {"tank_vol_kl": 40}},
+      {"tag": "TRM-03", "name": "Trim Line 3",           "asset_type": "Assembly","location": "Trim Shop",          "criticality": "High",     "health_score": 68.0, "failure_risk": 0.31, "rul_days": 160, "status": "Operational", "meta": {}},
+      {"tag": "RB-08",  "name": "Sealer Robot 8",        "asset_type": "Robot",   "location": "Underbody",          "criticality": "Medium",   "health_score": 62.0, "failure_risk": 0.36, "rul_days": 110, "status": "At Risk",     "meta": {"vendor": "FANUC"}}
+    ],
+    "incidents": [
+      {"incident_id": "NC-AT-2024-041", "asset_tag": "BIW-12", "title": "Spot-weld pull test fails on right sill panel", "severity": "High",     "occurred_at": "2024-09-25", "description": "3 of 20 samples failed shear test — 12% below spec.", "root_cause": "Gun tip wear beyond service limit.",           "capa": "Add tip-wear counter; auto-dress every 500 welds.", "status": "Closed"},
+      {"incident_id": "NC-AT-2024-063", "asset_tag": "ED-01",  "title": "ED paint film thickness low on VIN 8823-8901", "severity": "Critical", "occurred_at": "2024-11-14", "description": "Film thickness 12 µm vs spec 18-22 µm.",              "root_cause": "Tank solids conductivity out of range.",      "capa": "Auto-conductivity trim; SPC alerts at 2σ.",        "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-8D-001",   "title": "8D Problem-Solving Workflow",     "asset_type": "General", "content": "Contain → team → root cause (5 Why + Fishbone) → interim + permanent CA → verify → prevent recurrence per VDA 6.3.", "version": "4.0"},
+      {"sop_id": "SOP-PPAP-001", "title": "Supplier PPAP Submission",        "asset_type": "General", "content": "PPAP level 3 submission required for all safety-critical parts per IATF 16949 clause 8.3.4.4.", "version": "3.1"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-AT-2026-001", "asset_tag": "BIW-12", "description": "Install tip-wear counter + auto-dresser", "scheduled_for": "2026-07-08", "status": "Open", "priority": "High"},
+      {"wo_id": "WO-AT-2026-002", "asset_tag": "RB-08",  "description": "Servo motor replacement (predicted RUL)","scheduled_for": "2026-07-16", "status": "Open", "priority": "Medium"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "BIW-12", "event_type": "Incident",    "event_date": "2024-09-25", "title": "Weld pull test fail", "details": "Right sill panel batch.", "severity": "High"},
+      {"asset_tag": "ED-01",  "event_type": "Incident",    "event_date": "2024-11-14", "title": "Film thickness low",  "details": "Conductivity out of range.", "severity": "Critical"},
+      {"asset_tag": "BIW-12", "event_type": "Maintenance", "event_date": "2024-09-26", "title": "Weld gun tips dressed","details": "Post-CAPA action.",         "severity": "Info"}
+    ],
+    "knowledge_articles": [
+      {"title": "Predicting spot-weld drift via tip counter", "author": "BIW Manager V. Iyer", "category": "Reliability", "content": "Tip resistance rises linearly past 3000 welds; auto-dressing every 500 welds keeps FTQ above 99.2%.", "tags": ["BIW", "welding", "OEE"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {"code": "IATF-16949-8.5.1", "body": "IATF", "title": "Control of Production", "summary": "Production must be conducted under controlled conditions incl. documented work instructions, tooling, monitoring, and product verification.", "compliance_score": 82.0},
+    {"code": "IATF-16949-10.2", "body": "IATF", "title": "Nonconformity & Corrective Action", "summary": "Non-conformances must be documented, contained, corrected, and prevented from recurrence with defined problem-solving methodology.", "compliance_score": 74.0},
+    {"code": "AIS-140", "body": "ARAI", "title": "Intelligent Transport Systems for Public Vehicles", "summary": "AIS-140 mandates GPS, panic button, emergency communication, and driver identification for commercial passenger vehicles.", "compliance_score": 69.0},
+    {"code": "VDA-6.3-P2", "body": "VDA", "title": "Process Audit — Project Management", "summary": "Project management maturity for new-product introductions must meet VDA 6.3 P2 process elements.", "compliance_score": 71.0}
+  ]
+}

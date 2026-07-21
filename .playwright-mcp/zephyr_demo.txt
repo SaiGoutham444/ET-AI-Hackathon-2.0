@@ -1,0 +1,14 @@
+Zephyr Cracker Unit ZCU-902 — Field Investigation Memo
+
+On 2026-01-14 at 11:55 hrs, the night-shift instrumentation engineer Eng. Mridula Joshi
+observed an unusual pressure swing in the Zephyr Cracker Unit ZCU-902 reformer recycle loop.
+Pressure briefly spiked to 198 bar before returning to setpoint. The unit auto-trip threshold is 210 bar.
+
+This event was logged as INCIDENT INC-2026-007. The root cause was traced to a sticky
+non-return valve NRV-44, which had not been serviced since 2022. Work Order WO-55501 was raised
+the same night with priority Critical.
+
+The unit is governed by SOP ZEPHYR-Cracker-12 and falls under OISD-216 (cracker safety) compliance.
+
+Recommended action: replace NRV-44 with a metal-seated equivalent (sourced from manufacturer "Vexis Valves"),
+re-baseline pressure trend on ZCU-902, and brief Eng. Mridula Joshi's team on the new escalation matrix.

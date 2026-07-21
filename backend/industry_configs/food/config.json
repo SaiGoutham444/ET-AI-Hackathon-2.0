@@ -1,0 +1,101 @@
+{
+  "industry_id": "food",
+  "industry_name": "Food & Beverage",
+  "version": "1.0.0",
+  "tagline": "HACCP-driven food safety, batch traceability, and FSSAI compliance for processed food plants.",
+  "color_theme": { "primary": "#16A34A", "accent": "#EAB308" },
+  "icon": "Factory",
+
+  "equipment_categories": [
+    { "id": "process", "name": "Process Lines",     "tag_pattern": "^(LN|MX|EX|CK|OVN)[-]?\\d{2,4}$" },
+    { "id": "utilities","name": "Utilities",        "tag_pattern": "^(BLR|CHR|CT|CIP|WHF)[-]?\\d{2,4}$" },
+    { "id": "packaging","name": "Packaging Lines",  "tag_pattern": "^(FLR|SLR|LBL|CTN)[-]?\\d{2,4}$" },
+    { "id": "cold_chain","name":"Cold Chain",       "tag_pattern": "^(FRZ|CLR|CHL)[-]?\\d{2,4}$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "HACCP": "Hazard Analysis and Critical Control Points",
+      "CCP": "Critical Control Point",
+      "PRP": "Prerequisite Program",
+      "FSSAI": "Food Safety and Standards Authority of India",
+      "GMP": "Good Manufacturing Practice",
+      "CIP": "Clean In Place",
+      "SIP": "Sterilize In Place",
+      "SKU": "Stock Keeping Unit",
+      "COA": "Certificate of Analysis"
+    },
+    "synonyms": {
+      "recall": ["withdrawal", "product recall"],
+      "contamination": ["adulteration", "spoilage"]
+    },
+    "prohibited_cross_terms": ["OISD", "PTW", "IBR", "21 CFR Part 211", "blast furnace", "IATF"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "FSSAI",
+    "regulations": ["FSSAI-Schedule-4", "FSSAI-HACCP", "FSS-Act-2006", "Codex-Alimentarius", "ISO-22000"]
+  },
+
+  "graph_node_types": ["Line", "Batch", "Ingredient", "CCP", "Deviation", "Recall", "Regulation"],
+  "graph_edge_types": ["FEEDS_LINE", "PROCESSED_IN", "MONITORED_AT_CCP", "TRIGGERED_RECALL", "GOVERNED_BY"],
+
+  "kpi_definitions": [
+    { "id": "ccp_conformance", "name": "CCP Conformance", "unit": "%", "target": 99.5 },
+    { "id": "recall_events",   "name": "Recall Events (YTD)", "unit": "count", "target": 0 },
+    { "id": "batch_yield",     "name": "First-Pass Yield",    "unit": "%", "target": 96 },
+    { "id": "audit_score",     "name": "Audit Score",         "unit": "/100", "target": 92 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Line",
+    "Incident Report": "Non-Conformance",
+    "Corrective Action": "CAPA",
+    "Plant Knowledge Graph": "Food-Safety Knowledge Map"
+  },
+
+  "demo_queries": [
+    "Which CCPs failed monitoring this week?",
+    "Show HACCP hazard analysis for the retort line.",
+    "Generate a mock recall report for SKU-4482.",
+    "What are our overdue FSSAI CAPAs?",
+    "Summarize temperature excursions in the cold chain."
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "LN-01",  "name": "Retort Line 1",      "asset_type": "Process Line", "location": "Block A / Bay-1", "criticality": "Critical", "health_score": 82.0, "failure_risk": 0.19, "rul_days": 320, "status": "Operational", "meta": {"throughput_kgph": 1200}},
+      {"tag": "FLR-02", "name": "Aseptic Filler 2",   "asset_type": "Packaging",    "location": "Block A / Pack Hall","criticality": "High",  "health_score": 74.0, "failure_risk": 0.28, "rul_days": 180, "status": "Operational", "meta": {"format": "1 L Tetra"}},
+      {"tag": "FRZ-03", "name": "Blast Freezer 3",    "asset_type": "Cold Chain",   "location": "Cold Storage",     "criticality": "High",   "health_score": 79.0, "failure_risk": 0.22, "rul_days": 240, "status": "Operational", "meta": {"setpoint_c": -25}},
+      {"tag": "CIP-01", "name": "CIP Skid 1",         "asset_type": "Utility",      "location": "Utility Block",    "criticality": "High",   "health_score": 88.0, "failure_risk": 0.14, "rul_days": 420, "status": "Operational", "meta": {"caustic_pct": 2.0}},
+      {"tag": "MX-04",  "name": "Batch Mixer 4",      "asset_type": "Process",      "location": "Block B",          "criticality": "Medium", "health_score": 65.0, "failure_risk": 0.33, "rul_days": 140, "status": "At Risk",     "meta": {"vol_l": 3000}}
+    ],
+    "incidents": [
+      {"incident_id": "NC-FD-2024-014", "asset_tag": "LN-01",  "title": "Retort temperature CCP-2 excursion", "severity": "Critical", "occurred_at": "2024-11-05", "description": "Retort core temperature dropped 2°C below CCP-2 limit for 4 min.", "root_cause": "Steam header pressure drop.", "capa": "Add steam header interlock; retrain operators.", "status": "Closed"},
+      {"incident_id": "NC-FD-2024-021", "asset_tag": "FRZ-03", "title": "Cold-store temperature excursion",   "severity": "High",    "occurred_at": "2024-12-19", "description": "Freezer held at -18°C vs setpoint -25°C for 3 hours during defrost cycle.", "root_cause": "Defrost timer stuck.",         "capa": "Replace timer; monthly defrost audit.",       "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-HACCP-01", "title": "HACCP Plan and CCP Monitoring",       "asset_type": "General",     "content": "CCP monitoring frequency, deviation actions, and record verification per Codex Alimentarius.", "version": "3.2"},
+      {"sop_id": "SOP-RCL-01",   "title": "Mock Recall Procedure",               "asset_type": "General",     "content": "Quarterly mock recall must trace 100% of batch within 4 hours per FSS-Act Section 28.", "version": "2.1"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-FD-2026-001", "asset_tag": "LN-01",  "description": "Install steam header interlock", "scheduled_for": "2026-07-05", "status": "Open", "priority": "High"},
+      {"wo_id": "WO-FD-2026-002", "asset_tag": "FRZ-03", "description": "Replace defrost timer + audit",  "scheduled_for": "2026-07-12", "status": "Open", "priority": "Medium"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "LN-01",  "event_type": "Incident",    "event_date": "2024-11-05", "title": "CCP-2 excursion",   "details": "Steam header pressure dropped.",      "severity": "Critical"},
+      {"asset_tag": "FRZ-03", "event_type": "Incident",    "event_date": "2024-12-19", "title": "Cold-store excursion","details": "Defrost timer stuck 3h.",           "severity": "High"},
+      {"asset_tag": "LN-01",  "event_type": "Maintenance", "event_date": "2024-11-06", "title": "Header pressure switch replaced", "details": "Post-CAPA action.", "severity": "Info"}
+    ],
+    "knowledge_articles": [
+      {"title": "Detecting silent CCP drift on retort lines", "author": "Food-Safety Lead A. Rao", "category": "Food Safety", "content": "Steam header pressure < 2.4 bar precedes CCP-2 excursion by 4-8 min. Monitor as a leading indicator, not just at the CCP.", "tags": ["retort", "CCP", "HACCP"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {"code": "FSSAI-Sch4-1.1", "body": "FSSAI",  "title": "GMP for Food Manufacturers",       "summary": "General hygiene and manufacturing requirements per Schedule 4 of the Food Safety and Standards Regulations, 2011.", "compliance_score": 84.0},
+    {"code": "HACCP-CCP-2",    "body": "Codex",  "title": "CCP Monitoring & Verification",    "summary": "Every CCP must be monitored, verified, and have documented corrective action for deviations per Codex Alimentarius HACCP.", "compliance_score": 71.0},
+    {"code": "FSS-Act-28",     "body": "FSSAI",  "title": "Recall & Withdrawal",              "summary": "Food business operator must have a documented recall procedure with quarterly mock recalls under Section 28 of the FSS Act, 2006.", "compliance_score": 66.0},
+    {"code": "ISO-22000-8.5",  "body": "ISO",    "title": "Traceability System",              "summary": "Traceability system must identify batches of finished products and their relationship to raw material batches per ISO 22000:2018.", "compliance_score": 78.0}
+  ]
+}

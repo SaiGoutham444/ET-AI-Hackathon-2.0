@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Backend data
+backend/data/*.db
+backend/data/chroma/
+backend/data/graph.json
+backend/uploads/
+backend/.env
+
+# Node
+node_modules/
+dist/
+.vite/
+.DS_Store
+
+# Logs
+*.log

@@ -1,0 +1,114 @@
+{
+  "industry_id": "refinery",
+  "industry_name": "Oil Refinery",
+  "version": "1.0.0",
+  "tagline": "Process safety, asset reliability, and compliance intelligence for refineries.",
+  "color_theme": { "primary": "#0EA5E9", "accent": "#8B5CF6" },
+  "icon": "Flame",
+
+  "equipment_categories": [
+    { "id": "pumps", "name": "Pumps", "tag_pattern": "^P\\d{2,4}$", "icon": "GitMerge" },
+    { "id": "vessels", "name": "Vessels", "tag_pattern": "^V\\d{2,4}$", "icon": "Container" },
+    { "id": "heat_exchangers", "name": "Heat Exchangers", "tag_pattern": "^HX\\d{2,4}$", "icon": "Thermometer" },
+    { "id": "compressors", "name": "Compressors", "tag_pattern": "^C\\d{2,4}$", "icon": "Wind" },
+    { "id": "tanks", "name": "Tanks", "tag_pattern": "^T\\d{2,4}$", "icon": "Database" },
+    { "id": "reactors", "name": "Reactors", "tag_pattern": "^R\\d{2,4}$", "icon": "Atom" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "PTW": "Permit to Work",
+      "OISD": "Oil Industry Safety Directorate",
+      "PESO": "Petroleum and Explosives Safety Organisation",
+      "RCA": "Root Cause Analysis",
+      "CAPA": "Corrective and Preventive Action",
+      "LEL": "Lower Explosive Limit",
+      "RUL": "Remaining Useful Life",
+      "MTBF": "Mean Time Between Failures",
+      "MTTR": "Mean Time To Repair"
+    },
+    "synonyms": {
+      "pump": ["centrifugal pump", "P-class pump", "BFP"],
+      "failure": ["breakdown", "trip", "shutdown", "fault"],
+      "vibration": ["bearing vibration", "velocity", "ISO 10816 reading"]
+    },
+    "prohibited_cross_terms": ["GMP batch record", "HACCP", "blast furnace", "IATF", "tablet press"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "OISD / Factory Inspectorate",
+    "regulations": ["OISD-178", "OISD-150", "OISD-116", "FactoryAct-41", "PESO-9", "PESO-32"]
+  },
+
+  "graph_node_types": ["Asset", "Incident", "SOP", "Regulation", "Document", "Person"],
+  "graph_edge_types": [
+    "FEEDS", "CONNECTED_TO", "SUPPLIES", "PRODUCES", "DRIVES",
+    "FAILED_IN", "TRIGGERED", "GOVERNED_BY", "MAINTAINED_BY", "INSPECTED_IN",
+    "OWNS", "REFERENCES", "REPORTS", "DEFINES", "CITES"
+  ],
+
+  "kpi_definitions": [
+    { "id": "asset_health", "name": "Avg Asset Health", "unit": "/100", "target": 85 },
+    { "id": "compliance_score", "name": "Compliance Score", "unit": "/100", "target": 90 },
+    { "id": "open_incidents", "name": "Open Incidents", "unit": "count", "target": 0 },
+    { "id": "predicted_failures_30d", "name": "Predicted Failures (30d)", "unit": "count", "target": 0 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Equipment",
+    "Plant Knowledge Graph": "Refinery Knowledge Graph"
+  },
+
+  "demo_queries": [
+    "Why did Pump P101 fail?",
+    "Show related incidents.",
+    "Generate maintenance plan for HX101.",
+    "Which SOP governs shutdown?",
+    "Show OISD-178 compliance gaps."
+  ],
+
+  "regulations_seed": [
+    {
+      "code": "OISD-178",
+      "body": "OISD",
+      "title": "Plant Maintenance & Inspection",
+      "summary": "Maintenance and inspection schedules for oil refinery equipment, with audit-trail traceability to a CAPA register.",
+      "compliance_score": 72.0
+    },
+    {
+      "code": "OISD-150",
+      "body": "OISD",
+      "title": "Pump & Compressor Operations",
+      "summary": "Safe startup, shutdown, and emergency isolation procedures for pumps and compressors with vibration-trigger escalation.",
+      "compliance_score": 88.0
+    },
+    {
+      "code": "OISD-116",
+      "body": "OISD",
+      "title": "Fire Protection in Petroleum Refineries",
+      "summary": "Fire-detection coverage, foam-system readiness, and hydrant network testing requirements.",
+      "compliance_score": 84.0
+    },
+    {
+      "code": "FACTORYACT-41",
+      "body": "FACTORYACT",
+      "title": "General Safety Duties",
+      "summary": "Occupier's general safety duties under Factory Act 1948 Section 41 including safe working procedures and welfare.",
+      "compliance_score": 80.0
+    },
+    {
+      "code": "PESO-9",
+      "body": "PESO",
+      "title": "Storage & Handling of Petroleum",
+      "summary": "Tank, storage, and pipeline requirements under PESO Petroleum Rules — including breathing-valve inspection.",
+      "compliance_score": 70.0
+    },
+    {
+      "code": "PESO-32",
+      "body": "PESO",
+      "title": "License Conditions",
+      "summary": "License-condition compliance for storage capacities, grounding, and electrical area classification.",
+      "compliance_score": 76.0
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Executive View" [ref=e83] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e84]
+        - generic [ref=e86]: Executive View
+    - generic [ref=e87]:
+      - generic [ref=e88]: System
+      - generic [ref=e89]: All agents online
+      - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e96]: Knowledge Graph
+          - heading "The Industrial Brain, visualized." [level=1] [ref=e97]
+          - paragraph [ref=e98]: Assets · Incidents · SOPs · Regulations · Documents · People — all linked.
+        - generic [ref=e134]:
+          - generic [ref=e135]: "Asset: 8"
+          - generic [ref=e136]: "Incident: 6"
+          - generic [ref=e137]: "SOP: 6"
+          - generic [ref=e138]: "Regulation: 8"
+          - generic [ref=e139]: "Document: 9"
+          - generic [ref=e140]: "Person: 3"
+      - generic [ref=e100]:
+        - textbox "Search node id or label…" [ref=e101]
+        - generic [ref=e102]:
+          - button "All" [ref=e103] [cursor=pointer]
+          - button "Asset" [ref=e104] [cursor=pointer]
+          - button "Incident" [ref=e105] [cursor=pointer]
+          - button "SOP" [ref=e106] [cursor=pointer]
+          - button "Regulation" [ref=e107] [cursor=pointer]
+          - button "Document" [ref=e108] [cursor=pointer]
+          - button "Person" [ref=e109] [cursor=pointer]
+        - textbox "Focus on node id (e.g. P101)" [ref=e110]
+      - generic [ref=e113]:
+        - generic [ref=e115]:
+          - generic:
+            - img:
+              - generic:
+                - button "Edge from P101 to HX101" [ref=e141] [cursor=pointer]:
+                  - generic [ref=e144]:
+                    - generic: FEEDS
+                - button "Edge from P101 to HX101" [ref=e146] [cursor=pointer]:
+                  - generic [ref=e149]:
+                    - generic: CONNECTED_TO
+                - button "Edge from P101 to SOP-PUMP-001" [ref=e151] [cursor=pointer]:
+                  - generic [ref=e154]:
+                    - generic: GOVERNED_BY
+                - button "Edge from P102 to HX101" [ref=e156] [cursor=pointer]:
+                  - generic [ref=e159]:
+                    - generic: FEEDS
+                - button "Edge from P102 to HX101" [ref=e161] [cursor=pointer]:
+                  - generic [ref=e164]:
+                    - generic: CONNECTED_TO
+                - button "Edge from P102 to SOP-PUMP-001" [ref=e166] [cursor=pointer]:
+                  - generic [ref=e169]:
+                    - generic: GOVERNED_BY
+                - button "Edge from M201 to C301" [ref=e171] [cursor=pointer]:
+                  - generic [ref=e174]:
+                    - generic: DRIVES
+                - button "Edge from M201 to C301" [ref=e176] [cursor=pointer]:
+                  - generic [ref=e179]:
+                    - generic: CONNECTED_TO
+                - button "Edge from M201 to SOP-PUMP-001" [ref=e181] [cursor=pointer]:
+                  - generic [ref=e184]:
+                    - generic: GOVERNED_BY
+                - button "Edge from C301 to R601" [ref=e186] [cursor=pointer]:
+                  - generic [ref=e189]:
+                    - generic: SUPPLIES
+                - button "Edge from C301 to R601" [ref=e191] [cursor=pointer]:
+                  - generic [ref=e194]:
+                    - generic: CONNECTED_TO
+                - button "Edge from C301 to SOP-COMP-003" [ref=e196] [cursor=pointer]:
+                  - generic [ref=e199]:
+                    - generic: GOVERNED_BY
+                - button "Edge from V401 to P101" [ref=e201] [cursor=pointer]:
+                  - generic [ref=e204]:
+                    - generic: FEEDS
+                - button "Edge from V401 to P101" [ref=e206] [cursor=pointer]:
+                  - generic [ref=e209]:
+                    - generic: CONNECTED_TO
+                - button "Edge from V401 to P102" [ref=e211] [cursor=pointer]:
+                  - generic [ref=e214]:
+                    - generic: FEEDS
+                - button "Edge from V401 to P102" [ref=e216] [cursor=pointer]:
+                  - generic [ref=e219]:
+                    - generic: CONNECTED_TO
+                - button "Edge from V401 to SOP-VESSEL-004" [ref=e221] [cursor=pointer]:
+                  - generic [ref=e224]:
+                    - generic: GOVERNED_BY
+                - button "Edge from HX101 to R601" [ref=e226] [cursor=pointer]:
+                  - generic [ref=e229]:
+                    - generic: FEEDS
+                - button "Edge from HX101 to R601" [ref=e231] [cursor=pointer]:
+                  - generic [ref=e234]:
+                    - generic: CONNECTED_TO
+                - button "Edge from HX101 to SOP-HEX-002" [ref=e236] [cursor=pointer]:
+                  - generic [ref=e239]:
+                    - generic: GOVERNED_BY
+                - button "Edge from R601 to T501" [ref=e241] [cursor=pointer]:
+                  - generic [ref=e244]:
+                    - generic: PRODUCES
+                - button "Edge from R601 to T501" [ref=e246] [cursor=pointer]:
+                  - generic [ref=e249]:
+                    - generic: CONNECTED_TO
+                - button "Edge from INC-2024-018 to P101" [ref=e251] [cursor=pointer]:
+                  - generic [ref=e254]:
+                    - generic: FAILED_IN
+                - button "Edge from INC-2024-005 to HX101" [ref=e256] [cursor=pointer]:
+                  - generic [ref=e259]:
+                    - generic: FAILED_IN
+                - button "Edge from INC-2023-042 to P101" [ref=e261] [cursor=pointer]:
+                  - generic [ref=e264]:
+                    - generic: FAILED_IN
+                - button "Edge from INC-2023-042 to INC-2024-018" [ref=e266] [cursor=pointer]:
+                  - generic [ref=e269]:
+                    - generic: TRIGGERED
+                - button "Edge from INC-2024-022 to C301" [ref=e271] [cursor=pointer]:
+                  - generic [ref=e274]:
+                    - generic: FAILED_IN
+                - button "Edge from INC-2024-031 to V401" [ref=e276] [cursor=pointer]:
+                  - generic [ref=e279]:
+                    - generic: FAILED_IN
+                - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to INC-2024-018" [ref=e281] [cursor=pointer]:
+                  - generic [ref=e284]:
+                    - generic: REPORTS
+                - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to P101" [ref=e286] [cursor=pointer]:
+                  - generic [ref=e289]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to SOP-PUMP-001" [ref=e291] [cursor=pointer]:
+                  - generic [ref=e294]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to OISD-178" [ref=e296] [cursor=pointer]:
+                  - generic [ref=e299]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_Maintenance_Log_2023-2024.txt to P101" [ref=e301] [cursor=pointer]:
+                  - generic [ref=e304]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_SOP_PUMP_001.txt to SOP-PUMP-001" [ref=e306] [cursor=pointer]:
+                  - generic [ref=e307]:
+                    - generic: DEFINES
+                - button "Edge from DOC:OmegaRefinery_SOP_PUMP_001.txt to P101" [ref=e309] [cursor=pointer]:
+                  - generic [ref=e312]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_SOP_PUMP_001.txt to OISD-178" [ref=e314] [cursor=pointer]:
+                  - generic [ref=e317]:
+                    - generic: CITES
+                - button "Edge from DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt to OISD-178" [ref=e319] [cursor=pointer]:
+                  - generic [ref=e322]:
+                    - generic: REPORTS
+                - button "Edge from DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt to P101" [ref=e324] [cursor=pointer]:
+                  - generic [ref=e327]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_Lessons_Learned_2024.txt to P101" [ref=e329] [cursor=pointer]:
+                  - generic [ref=e332]:
+                    - generic: REFERENCES
+                - button "Edge from DOC:OmegaRefinery_Lessons_Learned_2024.txt to HX101" [ref=e334] [cursor=pointer]:
+                  - generic [ref=e337]:
+                    - generic: REFERENCES
+                - button "Edge from Eng. Ramesh Kumar to P101" [ref=e339] [cursor=pointer]:
+                  - generic [ref=e342]:
+                    - generic: MAINTAINED_BY
+                - button "Edge from Eng. Priya Nair to OISD-178" [ref=e344] [cursor=pointer]:
+                  - generic [ref=e347]:
+                    - generic: OWNS
+                - button "Edge from Eng. David Mathew to HX101" [ref=e349] [cursor=pointer]:
+                  - generic [ref=e352]:
+                    - generic: INSPECTED_IN
+                - button "Edge from DOC:6 to SOP-CP-77" [ref=e354] [cursor=pointer]:
+                  - generic [ref=e357]:
+                    - generic: DEFINES
+                - button "Edge from DOC:6 to OISD-150" [ref=e359] [cursor=pointer]:
+                  - generic [ref=e362]:
+                    - generic: CITES
+                - button "Edge from DOC:9 to INC-2026" [ref=e364] [cursor=pointer]:
+                  - generic [ref=e367]:
+                    - generic: REPORTS
+                - button "Edge from DOC:9 to OISD-216" [ref=e369] [cursor=pointer]:
+                  - generic [ref=e372]:
+                    - generic: CITES
+            - generic:
+              - button "P101" [ref=e374]: P101
+              - button "P102" [ref=e377]: P102
+              - button "M201" [ref=e380]: M201
+              - button "C301" [ref=e383]: C301
+              - button "V401" [ref=e386]: V401
+              - button "HX101" [ref=e389]: HX101
+              - button "T501" [ref=e392]: T501
+              - button "R601" [ref=e395]: R601
+              - button "INC-2024-018" [ref=e398]: INC-2024-018
+              - button "INC-2024-005" [ref=e401]: INC-2024-005
+              - button "INC-2023-042" [ref=e404]: INC-2023-042
+              - button "INC-2024-022" [ref=e407]: INC-2024-022
+              - button "INC-2024-031" [ref=e410]: INC-2024-031
+              - button "SOP-PUMP-001" [ref=e413]: SOP-PUMP-001
+              - button "SOP-HEX-002" [ref=e416]: SOP-HEX-002
+              - button "SOP-COMP-003" [ref=e419]: SOP-COMP-003
+              - button "SOP-VESSEL-004" [ref=e422]: SOP-VESSEL-004
+              - button "SOP-EMERG-005" [ref=e425]: SOP-EMERG-005
+              - button "OISD-178" [ref=e428]: OISD-178
+              - button "OISD-150" [ref=e431]: OISD-150
+              - button "OISD-116" [ref=e434]: OISD-116
+              - button "FACTORYACT-41" [ref=e437]: FACTORYACT-41
+              - button "FACTORYACT-7A" [ref=e440]: FACTORYACT-7A
+              - button "PESO-9" [ref=e443]: PESO-9
+              - button "PESO-32" [ref=e446]: PESO-32
+              - button "OmegaRefinery_Incident_Report_INC-2024-018.txt" [ref=e449]: OmegaRefinery_Incident_Report_INC-2024-018.txt
+              - button "OmegaRefinery_Maintenance_Log_2023-2024.txt" [ref=e452]: OmegaRefinery_Maintenance_Log_2023-2024.txt
+              - button "OmegaRefinery_SOP_PUMP_001.txt" [ref=e455]: OmegaRefinery_SOP_PUMP_001.txt
+              - button "OmegaRefinery_Audit_Report_OISD178_2024.txt" [ref=e458]: OmegaRefinery_Audit_Report_OISD178_2024.txt
+              - button "OmegaRefinery_Lessons_Learned_2024.txt" [ref=e461]: OmegaRefinery_Lessons_Learned_2024.txt
+              - button "Eng. Ramesh Kumar" [ref=e464]: Eng. Ramesh Kumar
+              - button "Eng. Priya Nair" [ref=e467]: Eng. Priya Nair
+              - button "Eng. David Mathew" [ref=e470]: Eng. David Mathew
+              - button "cp77.txt" [ref=e473]: cp77.txt
+              - button "SOP-CP-77" [ref=e476]: SOP-CP-77
+              - button "updated CAD(FIXQ) (1) (1).pdf" [ref=e479]: updated CAD(FIXQ) (1) (1).pdf
+              - button "ServiceNow Certified System Administrator (CSA).pdf" [ref=e482]: ServiceNow Certified System Administrator (CSA).pdf
+              - button "zephyr_demo.txt" [ref=e485]: zephyr_demo.txt
+              - button "INC-2026" [ref=e488]: INC-2026
+              - button "OISD-216" [ref=e491]: OISD-216
+        - img [ref=e116]
+        - img "React Flow mini map" [ref=e119]
+        - generic [ref=e120]:
+          - button "zoom in" [ref=e121] [cursor=pointer]:
+            - img [ref=e122]
+          - button "zoom out" [ref=e124] [cursor=pointer]:
+            - img [ref=e125]
+          - button "fit view" [ref=e127] [cursor=pointer]:
+            - img [ref=e128]
+          - button "toggle interactivity" [ref=e130] [cursor=pointer]:
+            - img [ref=e131]

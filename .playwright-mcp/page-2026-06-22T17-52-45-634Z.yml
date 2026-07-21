@@ -1,0 +1,146 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: IB
+        - generic [ref=e7]:
+          - generic [ref=e8]: Industrial Brain AI
+          - generic [ref=e9]: OMEGA REFINERY
+      - navigation [ref=e10]:
+        - link "Dashboard" [ref=e11] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e12]
+          - generic [ref=e17]: Dashboard
+        - link "PlantGPT" [ref=e18] [cursor=pointer]:
+          - /url: /plantgpt
+          - img [ref=e19]
+          - generic [ref=e29]: PlantGPT
+        - link "Upload Center" [ref=e30] [cursor=pointer]:
+          - /url: /upload
+          - img [ref=e31]
+          - generic [ref=e34]: Upload Center
+        - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+          - /url: /graph
+          - img [ref=e36]
+          - generic [ref=e42]: Knowledge Graph
+        - link "Maintenance" [ref=e43] [cursor=pointer]:
+          - /url: /maintenance
+          - img [ref=e44]
+          - generic [ref=e46]: Maintenance
+        - link "Compliance" [ref=e47] [cursor=pointer]:
+          - /url: /compliance
+          - img [ref=e48]
+          - generic [ref=e51]: Compliance
+        - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+          - /url: /incidents
+          - img [ref=e53]
+          - generic [ref=e55]: Incident Analyzer
+        - link "Digital Twin" [ref=e56] [cursor=pointer]:
+          - /url: /twin
+          - img [ref=e57]
+          - generic [ref=e67]: Digital Twin
+        - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+          - /url: /timeline
+          - img [ref=e69]
+          - generic [ref=e72]: Timeline Explorer
+        - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+          - /url: /simulator
+          - img [ref=e74]
+          - generic [ref=e76]: Failure Simulator
+        - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+          - /url: /lessons
+          - img [ref=e78]
+          - generic [ref=e82]: Lessons Learned
+        - link "Executive View" [ref=e83] [cursor=pointer]:
+          - /url: /executive
+          - img [ref=e84]
+          - generic [ref=e86]: Executive View
+      - generic [ref=e87]:
+        - generic [ref=e88]: System
+        - generic [ref=e89]: All agents online
+        - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+    - main [ref=e91]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - img [ref=e95]
+          - generic [ref=e97]:
+            - generic [ref=e98]: Executive View
+            - heading "OMEGA REFINERY — Board snapshot" [level=1] [ref=e99]
+        - generic [ref=e100]:
+          - generic [ref=e102]:
+            - img [ref=e104]
+            - generic [ref=e106]:
+              - generic [ref=e107]: Plant Health
+              - generic [ref=e108]: 76.4/100
+          - generic [ref=e110]:
+            - img [ref=e112]
+            - generic [ref=e115]:
+              - generic [ref=e116]: Compliance
+              - generic [ref=e117]: 80.1/100
+          - generic [ref=e119]:
+            - img [ref=e121]
+            - generic [ref=e123]:
+              - generic [ref=e124]: High-Risk Assets
+              - generic [ref=e125]: "2"
+          - generic [ref=e127]:
+            - img [ref=e129]
+            - generic [ref=e131]:
+              - generic [ref=e132]: Knowledge Graph
+              - generic [ref=e133]: "40"
+              - generic [ref=e134]: nodes connected
+          - generic [ref=e136]:
+            - img [ref=e138]
+            - generic [ref=e141]:
+              - generic [ref=e142]: Documents
+              - generic [ref=e143]: "9"
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - generic [ref=e146]: Compliance by body
+            - generic [ref=e149]:
+              - img [ref=e150]:
+                - generic [ref=e151]:
+                  - generic [ref=e152]:
+                    - img [ref=e153]
+                    - img [ref=e154]
+                    - img [ref=e155]
+                  - generic [ref=e156]:
+                    - img [ref=e157]
+                    - img [ref=e158]
+                    - img [ref=e159]
+              - list [ref=e161]:
+                - listitem [ref=e162]:
+                  - img [ref=e163]
+                  - text: Oil Industry Safety Directorate
+                - listitem [ref=e165]:
+                  - img [ref=e166]
+                  - text: Factory Act 1948
+                - listitem [ref=e168]:
+                  - img [ref=e169]
+                  - text: Petroleum & Explosives Safety Org
+          - generic [ref=e171]:
+            - generic [ref=e172]: Failure-risk leaderboard
+            - img [ref=e176]:
+              - generic [ref=e181]:
+                - generic [ref=e183]: "0"
+                - generic [ref=e185]: "20"
+                - generic [ref=e187]: "40"
+                - generic [ref=e189]: "60"
+                - generic [ref=e191]: "80"
+              - generic [ref=e193]:
+                - generic [ref=e195]: P101
+                - generic [ref=e197]: HX101
+                - generic [ref=e199]: C301
+                - generic [ref=e201]: P102
+                - generic [ref=e203]: R601
+                - generic [ref=e205]: M201
+                - generic [ref=e207]: V401
+                - generic [ref=e209]: T501
+        - generic [ref=e228]:
+          - generic [ref=e229]: Strategic narrative
+          - list [ref=e230]:
+            - listitem [ref=e231]: ▸ INC-2024-018 (P101) traced to an unescalated 2023 vibration alert — institutionalized as a CAPA across the P-class fleet.
+            - listitem [ref=e232]: ▸ OISD-178 audit posture at —/100; closing top 2 gaps lifts overall by ~12 points.
+            - listitem [ref=e233]: "▸ Predicted-failure horizon: 0 assets need attention in next 30 days."
+            - listitem [ref=e234]: ▸ Knowledge graph has 40 nodes / 47 edges — every audit finding is now traceable to a node.
+  - generic [ref=e235]: P101

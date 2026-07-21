@@ -1,0 +1,495 @@
+{
+  "nodes": [
+    {
+      "id": "P101",
+      "type": "Asset",
+      "label": "P101",
+      "name": "Crude Feed Pump P101",
+      "asset_type": "Pump",
+      "criticality": "High"
+    },
+    {
+      "id": "P102",
+      "type": "Asset",
+      "label": "P102",
+      "name": "Crude Feed Pump P102 (Standby)",
+      "asset_type": "Pump",
+      "criticality": "High"
+    },
+    {
+      "id": "M201",
+      "type": "Asset",
+      "label": "M201",
+      "name": "CDU Charge Motor M201",
+      "asset_type": "Pump",
+      "criticality": "Medium"
+    },
+    {
+      "id": "C301",
+      "type": "Asset",
+      "label": "C301",
+      "name": "Recycle Gas Compressor C301",
+      "asset_type": "Compressor",
+      "criticality": "High"
+    },
+    {
+      "id": "V401",
+      "type": "Asset",
+      "label": "V401",
+      "name": "Crude Settling Vessel V401",
+      "asset_type": "Vessel",
+      "criticality": "Medium"
+    },
+    {
+      "id": "HX101",
+      "type": "Asset",
+      "label": "HX101",
+      "name": "Crude Preheat Exchanger HX101",
+      "asset_type": "HeatExchanger",
+      "criticality": "High"
+    },
+    {
+      "id": "T501",
+      "type": "Asset",
+      "label": "T501",
+      "name": "Naphtha Storage Tank T501",
+      "asset_type": "Tank",
+      "criticality": "Medium"
+    },
+    {
+      "id": "R601",
+      "type": "Asset",
+      "label": "R601",
+      "name": "Hydrocracker Reactor R601",
+      "asset_type": "Reactor",
+      "criticality": "High"
+    },
+    {
+      "id": "INC-2024-018",
+      "type": "Incident",
+      "label": "INC-2024-018",
+      "severity": "Critical",
+      "title": "P101 mechanical seal failure & hydrocarbon leak"
+    },
+    {
+      "id": "INC-2024-005",
+      "type": "Incident",
+      "label": "INC-2024-005",
+      "severity": "Medium",
+      "title": "HX101 tube bundle fouling detected during turnaround"
+    },
+    {
+      "id": "INC-2023-042",
+      "type": "Incident",
+      "label": "INC-2023-042",
+      "severity": "Medium",
+      "title": "P101 vibration alert (Level-2) \u2014 not escalated"
+    },
+    {
+      "id": "INC-2024-022",
+      "type": "Incident",
+      "label": "INC-2024-022",
+      "severity": "High",
+      "title": "C301 surge event during throughput change"
+    },
+    {
+      "id": "INC-2024-031",
+      "type": "Incident",
+      "label": "INC-2024-031",
+      "severity": "Low",
+      "title": "V401 level transmitter drift"
+    },
+    {
+      "id": "SOP-PUMP-001",
+      "type": "SOP",
+      "label": "SOP-PUMP-001",
+      "title": "Safe Startup, Shutdown and Emergency Isolation of Pumps",
+      "asset_type": "Pump"
+    },
+    {
+      "id": "SOP-HEX-002",
+      "type": "SOP",
+      "label": "SOP-HEX-002",
+      "title": "Heat Exchanger Online Cleanliness Monitoring",
+      "asset_type": "HeatExchanger"
+    },
+    {
+      "id": "SOP-COMP-003",
+      "type": "SOP",
+      "label": "SOP-COMP-003",
+      "title": "Centrifugal Compressor Anti-Surge Operation",
+      "asset_type": "Compressor"
+    },
+    {
+      "id": "SOP-VESSEL-004",
+      "type": "SOP",
+      "label": "SOP-VESSEL-004",
+      "title": "Vessel Integrity & Level Transmitter Calibration",
+      "asset_type": "Vessel"
+    },
+    {
+      "id": "SOP-EMERG-005",
+      "type": "SOP",
+      "label": "SOP-EMERG-005",
+      "title": "Plant-wide Emergency Shutdown (ESD) Procedure",
+      "asset_type": "Plant"
+    },
+    {
+      "id": "OISD-178",
+      "type": "Regulation",
+      "label": "OISD-178",
+      "body": "OISD",
+      "title": "Plant Maintenance & Inspection"
+    },
+    {
+      "id": "OISD-150",
+      "type": "Regulation",
+      "label": "OISD-150",
+      "body": "OISD",
+      "title": "Equipment Maintenance & Reliability"
+    },
+    {
+      "id": "OISD-116",
+      "type": "Regulation",
+      "label": "OISD-116",
+      "body": "OISD",
+      "title": "Fire Protection in Petroleum Refineries"
+    },
+    {
+      "id": "FACTORYACT-41",
+      "type": "Regulation",
+      "label": "FACTORYACT-41",
+      "body": "FACTORYACT",
+      "title": "Factory Act \u00a741 \u2014 Safety of Pressure Equipment"
+    },
+    {
+      "id": "FACTORYACT-7A",
+      "type": "Regulation",
+      "label": "FACTORYACT-7A",
+      "body": "FACTORYACT",
+      "title": "Factory Act \u00a77A \u2014 General Safety Duties"
+    },
+    {
+      "id": "PESO-9",
+      "type": "Regulation",
+      "label": "PESO-9",
+      "body": "PESO",
+      "title": "PESO Rule 9 \u2014 Storage of Petroleum Class A/B/C"
+    },
+    {
+      "id": "PESO-32",
+      "type": "Regulation",
+      "label": "PESO-32",
+      "body": "PESO",
+      "title": "PESO Rule 32 \u2014 Pipeline Safety"
+    },
+    {
+      "id": "DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt",
+      "type": "Document",
+      "label": "OmegaRefinery_Incident_Report_INC-2024-018.txt",
+      "doc_type": "Incident Report"
+    },
+    {
+      "id": "DOC:OmegaRefinery_Maintenance_Log_2023-2024.txt",
+      "type": "Document",
+      "label": "OmegaRefinery_Maintenance_Log_2023-2024.txt",
+      "doc_type": "Maintenance Log"
+    },
+    {
+      "id": "DOC:OmegaRefinery_SOP_PUMP_001.txt",
+      "type": "Document",
+      "label": "OmegaRefinery_SOP_PUMP_001.txt",
+      "doc_type": "SOP"
+    },
+    {
+      "id": "DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt",
+      "type": "Document",
+      "label": "OmegaRefinery_Audit_Report_OISD178_2024.txt",
+      "doc_type": "Audit Report"
+    },
+    {
+      "id": "DOC:OmegaRefinery_Lessons_Learned_2024.txt",
+      "type": "Document",
+      "label": "OmegaRefinery_Lessons_Learned_2024.txt",
+      "doc_type": "Lessons Learned"
+    },
+    {
+      "id": "Eng. Ramesh Kumar",
+      "type": "Person",
+      "label": "Eng. Ramesh Kumar",
+      "role": "Reliability Lead"
+    },
+    {
+      "id": "Eng. Priya Nair",
+      "type": "Person",
+      "label": "Eng. Priya Nair",
+      "role": "Compliance Owner"
+    },
+    {
+      "id": "Eng. David Mathew",
+      "type": "Person",
+      "label": "Eng. David Mathew",
+      "role": "Field Engineer"
+    }
+  ],
+  "edges": [
+    {
+      "source": "P101",
+      "target": "HX101",
+      "key": "FEEDS",
+      "relation": "FEEDS"
+    },
+    {
+      "source": "P101",
+      "target": "HX101",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "P101",
+      "target": "SOP-PUMP-001",
+      "key": "GOVERNED_BY",
+      "relation": "GOVERNED_BY"
+    },
+    {
+      "source": "P102",
+      "target": "HX101",
+      "key": "FEEDS",
+      "relation": "FEEDS"
+    },
+    {
+      "source": "P102",
+      "target": "HX101",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "P102",
+      "target": "SOP-PUMP-001",
+      "key": "GOVERNED_BY",
+      "relation": "GOVERNED_BY"
+    },
+    {
+      "source": "M201",
+      "target": "C301",
+      "key": "DRIVES",
+      "relation": "DRIVES"
+    },
+    {
+      "source": "M201",
+      "target": "C301",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "M201",
+      "target": "SOP-PUMP-001",
+      "key": "GOVERNED_BY",
+      "relation": "GOVERNED_BY"
+    },
+    {
+      "source": "C301",
+      "target": "R601",
+      "key": "SUPPLIES",
+      "relation": "SUPPLIES"
+    },
+    {
+      "source": "C301",
+      "target": "R601",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "C301",
+      "target": "SOP-COMP-003",
+      "key": "GOVERNED_BY",
+      "relation": "GOVERNED_BY"
+    },
+    {
+      "source": "V401",
+      "target": "P101",
+      "key": "FEEDS",
+      "relation": "FEEDS"
+    },
+    {
+      "source": "V401",
+      "target": "P101",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "V401",
+      "target": "P102",
+      "key": "FEEDS",
+      "relation": "FEEDS"
+    },
+    {
+      "source": "V401",
+      "target": "P102",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "V401",
+      "target": "SOP-VESSEL-004",
+      "key": "GOVERNED_BY",
+      "relation": "GOVERNED_BY"
+    },
+    {
+      "source": "HX101",
+      "target": "R601",
+      "key": "FEEDS",
+      "relation": "FEEDS"
+    },
+    {
+      "source": "HX101",
+      "target": "R601",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "HX101",
+      "target": "SOP-HEX-002",
+      "key": "GOVERNED_BY",
+      "relation": "GOVERNED_BY"
+    },
+    {
+      "source": "R601",
+      "target": "T501",
+      "key": "PRODUCES",
+      "relation": "PRODUCES"
+    },
+    {
+      "source": "R601",
+      "target": "T501",
+      "key": "CONNECTED_TO",
+      "relation": "CONNECTED_TO"
+    },
+    {
+      "source": "INC-2024-018",
+      "target": "P101",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-2024-005",
+      "target": "HX101",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-2023-042",
+      "target": "P101",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-2023-042",
+      "target": "INC-2024-018",
+      "key": "TRIGGERED",
+      "relation": "TRIGGERED"
+    },
+    {
+      "source": "INC-2024-022",
+      "target": "C301",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-2024-031",
+      "target": "V401",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt",
+      "target": "INC-2024-018",
+      "key": "REPORTS",
+      "relation": "REPORTS"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt",
+      "target": "P101",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt",
+      "target": "SOP-PUMP-001",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt",
+      "target": "OISD-178",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Maintenance_Log_2023-2024.txt",
+      "target": "P101",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_SOP_PUMP_001.txt",
+      "target": "SOP-PUMP-001",
+      "key": "DEFINES",
+      "relation": "DEFINES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_SOP_PUMP_001.txt",
+      "target": "P101",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_SOP_PUMP_001.txt",
+      "target": "OISD-178",
+      "key": "CITES",
+      "relation": "CITES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt",
+      "target": "OISD-178",
+      "key": "REPORTS",
+      "relation": "REPORTS"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt",
+      "target": "P101",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Lessons_Learned_2024.txt",
+      "target": "P101",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "DOC:OmegaRefinery_Lessons_Learned_2024.txt",
+      "target": "HX101",
+      "key": "REFERENCES",
+      "relation": "REFERENCES"
+    },
+    {
+      "source": "Eng. Ramesh Kumar",
+      "target": "P101",
+      "key": "MAINTAINED_BY",
+      "relation": "MAINTAINED_BY"
+    },
+    {
+      "source": "Eng. Priya Nair",
+      "target": "OISD-178",
+      "key": "OWNS",
+      "relation": "OWNS"
+    },
+    {
+      "source": "Eng. David Mathew",
+      "target": "HX101",
+      "key": "INSPECTED_IN",
+      "relation": "INSPECTED_IN"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Executive View" [ref=e83] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e84]
+        - generic [ref=e86]: Executive View
+    - generic [ref=e87]:
+      - generic [ref=e88]: System
+      - generic [ref=e89]: All agents online
+      - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]: Universal Document Ingestion
+        - heading "Upload Center" [level=1] [ref=e96]
+        - paragraph [ref=e97]: Drop a PDF, DOCX, or TXT — it gets parsed, chunked, embedded, entity-extracted, and graph-linked.
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e100] [cursor=pointer]:
+            - img [ref=e101]
+            - generic [ref=e104]: Drag & drop, or click to upload
+            - generic [ref=e105]: PDF · DOCX · TXT — files stay local
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - img [ref=e138]
+              - text: Ingested zephyr_demo.txt
+            - generic [ref=e141]: "2 chunks · 1 pages · entities extracted: incidents:1 · work_orders:1 · regulations:1 · people:1 · dates:1"
+        - generic [ref=e106]:
+          - generic [ref=e107]: Document Type
+          - generic [ref=e108]:
+            - button "Document" [ref=e109] [cursor=pointer]
+            - button "SOP" [ref=e110] [cursor=pointer]
+            - button "Incident Report" [ref=e111] [cursor=pointer]
+            - button "Audit Report" [ref=e112] [cursor=pointer]
+            - button "Maintenance Log" [ref=e113] [cursor=pointer]
+            - button "Engineer Note" [ref=e114] [cursor=pointer]
+            - button "Lessons Learned" [ref=e115] [cursor=pointer]
+          - generic [ref=e116]: Pipeline
+          - list [ref=e117]:
+            - listitem [ref=e118]: Parse (PyMuPDF / docx / text)
+            - listitem [ref=e119]: Chunk (overlap 80)
+            - listitem [ref=e120]: Embed (all-MiniLM-L6-v2)
+            - listitem [ref=e121]: Store (ChromaDB)
+            - listitem [ref=e122]: Extract entities (regex + spaCy)
+            - listitem [ref=e123]: Update knowledge graph (NetworkX)
+      - generic [ref=e124]:
+        - generic [ref=e125]: Ingested Documents (9)
+        - table [ref=e127]:
+          - rowgroup [ref=e128]:
+            - row "File Type Chunks Pages Uploaded Status" [ref=e129]:
+              - columnheader "File" [ref=e130]
+              - columnheader "Type" [ref=e131]
+              - columnheader "Chunks" [ref=e132]
+              - columnheader "Pages" [ref=e133]
+              - columnheader "Uploaded" [ref=e134]
+              - columnheader "Status" [ref=e135]
+          - rowgroup [ref=e142]:
+            - row "zephyr_demo.txt Document 2 1 Jun 22, 2026 Processed" [ref=e143]:
+              - cell "zephyr_demo.txt" [ref=e144]:
+                - img [ref=e145]
+                - text: zephyr_demo.txt
+              - cell "Document" [ref=e148]
+              - cell "2" [ref=e149]
+              - cell "1" [ref=e150]
+              - cell "Jun 22, 2026" [ref=e151]
+              - cell "Processed" [ref=e152]:
+                - generic [ref=e153]: Processed
+            - row "ServiceNow Certified System Administrator (CSA).pdf Document 1 1 Jun 22, 2026 Processed" [ref=e154]:
+              - cell "ServiceNow Certified System Administrator (CSA).pdf" [ref=e155]:
+                - img [ref=e156]
+                - text: ServiceNow Certified System Administrator (CSA).pdf
+              - cell "Document" [ref=e159]
+              - cell "1" [ref=e160]
+              - cell "1" [ref=e161]
+              - cell "Jun 22, 2026" [ref=e162]
+              - cell "Processed" [ref=e163]:
+                - generic [ref=e164]: Processed
+            - row "updated CAD(FIXQ) (1) (1).pdf Document 48 18 Jun 22, 2026 Processed" [ref=e165]:
+              - cell "updated CAD(FIXQ) (1) (1).pdf" [ref=e166]:
+                - img [ref=e167]
+                - text: updated CAD(FIXQ) (1) (1).pdf
+              - cell "Document" [ref=e170]
+              - cell "48" [ref=e171]
+              - cell "18" [ref=e172]
+              - cell "Jun 22, 2026" [ref=e173]
+              - cell "Processed" [ref=e174]:
+                - generic [ref=e175]: Processed
+            - row "cp77.txt Maintenance Log 1 1 Jun 22, 2026 Processed" [ref=e176]:
+              - cell "cp77.txt" [ref=e177]:
+                - img [ref=e178]
+                - text: cp77.txt
+              - cell "Maintenance Log" [ref=e181]
+              - cell "1" [ref=e182]
+              - cell "1" [ref=e183]
+              - cell "Jun 22, 2026" [ref=e184]
+              - cell "Processed" [ref=e185]:
+                - generic [ref=e186]: Processed
+            - row "OmegaRefinery_Maintenance_Log_2023-2024.txt Maintenance Log 3 1 Jun 22, 2026 Processed" [ref=e187]:
+              - cell "OmegaRefinery_Maintenance_Log_2023-2024.txt" [ref=e188]:
+                - img [ref=e189]
+                - text: OmegaRefinery_Maintenance_Log_2023-2024.txt
+              - cell "Maintenance Log" [ref=e192]
+              - cell "3" [ref=e193]
+              - cell "1" [ref=e194]
+              - cell "Jun 22, 2026" [ref=e195]
+              - cell "Processed" [ref=e196]:
+                - generic [ref=e197]: Processed
+            - row "OmegaRefinery_Incident_Report_INC-2024-018.txt Incident Report 3 1 Jun 22, 2026 Processed" [ref=e198]:
+              - cell "OmegaRefinery_Incident_Report_INC-2024-018.txt" [ref=e199]:
+                - img [ref=e200]
+                - text: OmegaRefinery_Incident_Report_INC-2024-018.txt
+              - cell "Incident Report" [ref=e203]
+              - cell "3" [ref=e204]
+              - cell "1" [ref=e205]
+              - cell "Jun 22, 2026" [ref=e206]
+              - cell "Processed" [ref=e207]:
+                - generic [ref=e208]: Processed
+            - row "OmegaRefinery_SOP_PUMP_001.txt SOP 2 1 Jun 22, 2026 Processed" [ref=e209]:
+              - cell "OmegaRefinery_SOP_PUMP_001.txt" [ref=e210]:
+                - img [ref=e211]
+                - text: OmegaRefinery_SOP_PUMP_001.txt
+              - cell "SOP" [ref=e214]
+              - cell "2" [ref=e215]
+              - cell "1" [ref=e216]
+              - cell "Jun 22, 2026" [ref=e217]
+              - cell "Processed" [ref=e218]:
+                - generic [ref=e219]: Processed
+            - row "OmegaRefinery_Audit_Report_OISD178_2024.txt Audit Report 2 1 Jun 22, 2026 Processed" [ref=e220]:
+              - cell "OmegaRefinery_Audit_Report_OISD178_2024.txt" [ref=e221]:
+                - img [ref=e222]
+                - text: OmegaRefinery_Audit_Report_OISD178_2024.txt
+              - cell "Audit Report" [ref=e225]
+              - cell "2" [ref=e226]
+              - cell "1" [ref=e227]
+              - cell "Jun 22, 2026" [ref=e228]
+              - cell "Processed" [ref=e229]:
+                - generic [ref=e230]: Processed
+            - row "OmegaRefinery_Lessons_Learned_2024.txt Lessons Learned 1 1 Jun 22, 2026 Processed" [ref=e231]:
+              - cell "OmegaRefinery_Lessons_Learned_2024.txt" [ref=e232]:
+                - img [ref=e233]
+                - text: OmegaRefinery_Lessons_Learned_2024.txt
+              - cell "Lessons Learned" [ref=e236]
+              - cell "1" [ref=e237]
+              - cell "1" [ref=e238]
+              - cell "Jun 22, 2026" [ref=e239]
+              - cell "Processed" [ref=e240]:
+                - generic [ref=e241]: Processed

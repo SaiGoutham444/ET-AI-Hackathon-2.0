@@ -1,0 +1,217 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: IB
+        - generic [ref=e7]:
+          - generic [ref=e8]: Industrial Brain AI
+          - generic [ref=e9]: OMEGA REFINERY
+      - navigation [ref=e10]:
+        - link "Dashboard" [ref=e11] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e12]
+          - generic [ref=e17]: Dashboard
+        - link "PlantGPT" [ref=e18] [cursor=pointer]:
+          - /url: /plantgpt
+          - img [ref=e19]
+          - generic [ref=e29]: PlantGPT
+        - link "Upload Center" [ref=e30] [cursor=pointer]:
+          - /url: /upload
+          - img [ref=e31]
+          - generic [ref=e34]: Upload Center
+        - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+          - /url: /graph
+          - img [ref=e36]
+          - generic [ref=e42]: Knowledge Graph
+        - link "Maintenance" [ref=e43] [cursor=pointer]:
+          - /url: /maintenance
+          - img [ref=e44]
+          - generic [ref=e46]: Maintenance
+        - link "Compliance" [ref=e47] [cursor=pointer]:
+          - /url: /compliance
+          - img [ref=e48]
+          - generic [ref=e51]: Compliance
+        - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+          - /url: /incidents
+          - img [ref=e53]
+          - generic [ref=e55]: Incident Analyzer
+        - link "Digital Twin" [ref=e56] [cursor=pointer]:
+          - /url: /twin
+          - img [ref=e57]
+          - generic [ref=e67]: Digital Twin
+        - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+          - /url: /timeline
+          - img [ref=e69]
+          - generic [ref=e72]: Timeline Explorer
+        - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+          - /url: /simulator
+          - img [ref=e74]
+          - generic [ref=e76]: Failure Simulator
+        - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+          - /url: /lessons
+          - img [ref=e78]
+          - generic [ref=e82]: Lessons Learned
+        - link "Executive View" [ref=e83] [cursor=pointer]:
+          - /url: /executive
+          - img [ref=e84]
+          - generic [ref=e86]: Executive View
+      - generic [ref=e87]:
+        - generic [ref=e88]: System
+        - generic [ref=e89]: All agents online
+        - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+    - main [ref=e91]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e95]: Predictive Maintenance
+          - heading "Maintenance Center" [level=1] [ref=e96]
+          - paragraph [ref=e97]: Health scores, failure-risk gauges, RUL, and prescriptive recommendations per asset.
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic [ref=e100]: Fleet Ranking
+            - generic [ref=e102]:
+              - button "P101 Critical Crude Feed Pump P101 Health 58 Risk 62% RUL 45d" [ref=e103] [cursor=pointer]:
+                - generic [ref=e104]:
+                  - generic [ref=e105]: P101
+                  - generic [ref=e106]: Critical
+                - generic [ref=e107]: Crude Feed Pump P101
+                - generic [ref=e108]:
+                  - generic [ref=e109]: Health 58
+                  - generic [ref=e110]: Risk 62%
+                  - generic [ref=e111]: RUL 45d
+              - button "HX101 High Crude Preheat Exchanger HX101 Health 65 Risk 41% RUL 110d" [ref=e112] [cursor=pointer]:
+                - generic [ref=e113]:
+                  - generic [ref=e114]: HX101
+                  - generic [ref=e115]: High
+                - generic [ref=e116]: Crude Preheat Exchanger HX101
+                - generic [ref=e117]:
+                  - generic [ref=e118]: Health 65
+                  - generic [ref=e119]: Risk 41%
+                  - generic [ref=e120]: RUL 110d
+              - button "C301 Medium Recycle Gas Compressor C301 Health 71 Risk 34% RUL 150d" [ref=e121] [cursor=pointer]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]: C301
+                  - generic [ref=e124]: Medium
+                - generic [ref=e125]: Recycle Gas Compressor C301
+                - generic [ref=e126]:
+                  - generic [ref=e127]: Health 71
+                  - generic [ref=e128]: Risk 34%
+                  - generic [ref=e129]: RUL 150d
+              - button "P102 Medium Crude Feed Pump P102 (Standby) Health 82 Risk 22% RUL 280d" [ref=e130] [cursor=pointer]:
+                - generic [ref=e131]:
+                  - generic [ref=e132]: P102
+                  - generic [ref=e133]: Medium
+                - generic [ref=e134]: Crude Feed Pump P102 (Standby)
+                - generic [ref=e135]:
+                  - generic [ref=e136]: Health 82
+                  - generic [ref=e137]: Risk 22%
+                  - generic [ref=e138]: RUL 280d
+              - button "R601 Medium Hydrocracker Reactor R601 Health 79 Risk 21% RUL 380d" [ref=e139] [cursor=pointer]:
+                - generic [ref=e140]:
+                  - generic [ref=e141]: R601
+                  - generic [ref=e142]: Medium
+                - generic [ref=e143]: Hydrocracker Reactor R601
+                - generic [ref=e144]:
+                  - generic [ref=e145]: Health 79
+                  - generic [ref=e146]: Risk 21%
+                  - generic [ref=e147]: RUL 380d
+              - button "M201 Medium CDU Charge Motor M201 Health 78 Risk 18% RUL 220d" [ref=e148] [cursor=pointer]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: M201
+                  - generic [ref=e151]: Medium
+                - generic [ref=e152]: CDU Charge Motor M201
+                - generic [ref=e153]:
+                  - generic [ref=e154]: Health 78
+                  - generic [ref=e155]: Risk 18%
+                  - generic [ref=e156]: RUL 220d
+              - button "V401 Low Crude Settling Vessel V401 Health 88 Risk 11% RUL 480d" [ref=e157] [cursor=pointer]:
+                - generic [ref=e158]:
+                  - generic [ref=e159]: V401
+                  - generic [ref=e160]: Low
+                - generic [ref=e161]: Crude Settling Vessel V401
+                - generic [ref=e162]:
+                  - generic [ref=e163]: Health 88
+                  - generic [ref=e164]: Risk 11%
+                  - generic [ref=e165]: RUL 480d
+              - button "T501 Low Naphtha Storage Tank T501 Health 90 Risk 9% RUL 700d" [ref=e166] [cursor=pointer]:
+                - generic [ref=e167]:
+                  - generic [ref=e168]: T501
+                  - generic [ref=e169]: Low
+                - generic [ref=e170]: Naphtha Storage Tank T501
+                - generic [ref=e171]:
+                  - generic [ref=e172]: Health 90
+                  - generic [ref=e173]: Risk 9%
+                  - generic [ref=e174]: RUL 700d
+          - generic [ref=e101]:
+            - generic [ref=e175]:
+              - generic [ref=e176]:
+                - generic [ref=e177]:
+                  - generic [ref=e178]: Selected Asset
+                  - generic [ref=e179]: P101 — Crude Feed Pump P101
+                  - generic [ref=e180]: Pump · Unit-100 / CDU Bay-A · High criticality
+                - generic [ref=e181]: Critical Risk
+              - generic [ref=e182]:
+                - generic [ref=e183]:
+                  - generic [ref=e184]: Health Score
+                  - generic [ref=e185]: 58/100
+                - generic [ref=e186]:
+                  - generic [ref=e187]: Failure Risk
+                  - generic [ref=e188]: 62%
+                - generic [ref=e189]:
+                  - generic [ref=e190]: RUL
+                  - generic [ref=e191]: 45d
+              - generic [ref=e193]: Failure-risk gauge
+            - generic [ref=e196]:
+              - generic [ref=e197]: 12-month Health Trend
+              - img [ref=e201]:
+                - generic [ref=e206]:
+                  - generic [ref=e208]: Jul 25
+                  - generic [ref=e210]: Aug 25
+                  - generic [ref=e212]: Sep 25
+                  - generic [ref=e214]: Oct 25
+                  - generic [ref=e216]: Nov 25
+                  - generic [ref=e218]: Dec 25
+                  - generic [ref=e220]: Jan 26
+                  - generic [ref=e222]: Feb 26
+                  - generic [ref=e224]: Mar 26
+                  - generic [ref=e226]: Apr 26
+                  - generic [ref=e228]: May 26
+                  - generic [ref=e230]: Jun 26
+                - generic [ref=e232]:
+                  - generic [ref=e234]: "0"
+                  - generic [ref=e236]: "25"
+                  - generic [ref=e238]: "50"
+                  - generic [ref=e240]: "75"
+                  - generic [ref=e242]: "100"
+            - generic [ref=e247]:
+              - generic [ref=e248]:
+                - generic [ref=e249]: Recommendations
+                - list [ref=e250]:
+                  - listitem [ref=e251]:
+                    - generic [ref=e252]: ▸
+                    - generic [ref=e253]: Schedule immediate inspection of P101 (health score 58/100)
+                  - listitem [ref=e254]:
+                    - generic [ref=e255]: ▸
+                    - generic [ref=e256]: Initiate condition-based monitoring; reduce service load by 20%
+                  - listitem [ref=e257]:
+                    - generic [ref=e258]: ▸
+                    - generic [ref=e259]: Review last RCA and verify CAPA closure
+                  - listitem [ref=e260]:
+                    - generic [ref=e261]: ▸
+                    - generic [ref=e262]: Plan overhaul within 45 days (RUL trigger)
+              - generic [ref=e263]:
+                - generic [ref=e264]: Recent Incidents
+                - list [ref=e265]:
+                  - listitem [ref=e266]:
+                    - generic [ref=e267]: INC-2024-018 — P101 mechanical seal failure & hydrocarbon leak
+                    - generic [ref=e268]: Critical
+                  - listitem [ref=e269]:
+                    - generic [ref=e270]: INC-2023-042 — P101 vibration alert (Level-2) — not escalated
+                    - generic [ref=e271]: Medium
+            - generic [ref=e272]:
+              - generic [ref=e273]: Open Work Orders
+              - list [ref=e274]:
+                - listitem [ref=e275]:
+                  - generic [ref=e276]: WO-90048 — Install online vibration trend monitor.
+                  - generic [ref=e278]: High
+  - generic [ref=e279]: "0"

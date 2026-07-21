@@ -1,0 +1,204 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Executive View" [ref=e83] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e84]
+        - generic [ref=e86]: Executive View
+    - generic [ref=e87]:
+      - generic [ref=e88]: System
+      - generic [ref=e89]: All agents online
+      - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]: Failure Impact Simulator
+        - heading "What happens if it fails tomorrow?" [level=1] [ref=e96]
+        - paragraph [ref=e97]: "Graph-driven cascade analysis: affected assets, downtime, production loss, and recommended actions."
+      - generic [ref=e98]:
+        - generic [ref=e99]: Simulate failure of
+        - combobox [ref=e100]:
+          - option "C301 — Recycle Gas Compressor C301"
+          - option "HX101 — Crude Preheat Exchanger HX101"
+          - option "M201 — CDU Charge Motor M201"
+          - option "P101 — Crude Feed Pump P101" [selected]
+          - option "P102 — Crude Feed Pump P102 (Standby)"
+          - option "R601 — Hydrocracker Reactor R601"
+          - option "T501 — Naphtha Storage Tank T501"
+          - option "V401 — Crude Settling Vessel V401"
+        - button "Run Simulation" [ref=e101] [cursor=pointer]:
+          - img [ref=e102]
+          - text: Run Simulation
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - generic [ref=e106]: Risk Level
+          - generic [ref=e107]: Critical
+        - generic [ref=e108]:
+          - generic [ref=e109]: Estimated Downtime
+          - generic [ref=e110]: 126 h
+        - generic [ref=e111]:
+          - generic [ref=e112]: Production Loss
+          - generic [ref=e113]: $3,528,000
+      - generic [ref=e114]:
+        - generic [ref=e115]: Cascade Summary
+        - paragraph [ref=e116]: P101 (High criticality) failure propagates through 5 connected assets, estimated downtime 126 h, production loss $3,528,000.
+      - generic [ref=e117]:
+        - generic [ref=e118]: Affected Assets / Records
+        - table [ref=e120]:
+          - rowgroup [ref=e121]:
+            - row "Node Type Via Relation Depth" [ref=e122]:
+              - columnheader "Node" [ref=e123]
+              - columnheader "Type" [ref=e124]
+              - columnheader "Via" [ref=e125]
+              - columnheader "Relation" [ref=e126]
+              - columnheader "Depth" [ref=e127]
+          - rowgroup [ref=e128]:
+            - row "HX101 Asset P101 FEEDS 1" [ref=e129]:
+              - cell "HX101" [ref=e130]
+              - cell "Asset" [ref=e131]:
+                - generic [ref=e132]: Asset
+              - cell "P101" [ref=e133]
+              - cell "FEEDS" [ref=e134]
+              - cell "1" [ref=e135]
+            - row "SOP-PUMP-001 SOP P101 GOVERNED_BY 1" [ref=e136]:
+              - cell "SOP-PUMP-001" [ref=e137]
+              - cell "SOP" [ref=e138]:
+                - generic [ref=e139]: SOP
+              - cell "P101" [ref=e140]
+              - cell "GOVERNED_BY" [ref=e141]
+              - cell "1" [ref=e142]
+            - row "V401 Asset P101 FEEDS 1" [ref=e143]:
+              - cell "V401" [ref=e144]
+              - cell "Asset" [ref=e145]:
+                - generic [ref=e146]: Asset
+              - cell "P101" [ref=e147]
+              - cell "FEEDS" [ref=e148]
+              - cell "1" [ref=e149]
+            - row "INC-2024-018 Incident P101 FAILED_IN 1" [ref=e150]:
+              - cell "INC-2024-018" [ref=e151]
+              - cell "Incident" [ref=e152]:
+                - generic [ref=e153]: Incident
+              - cell "P101" [ref=e154]
+              - cell "FAILED_IN" [ref=e155]
+              - cell "1" [ref=e156]
+            - row "INC-2023-042 Incident P101 FAILED_IN 1" [ref=e157]:
+              - cell "INC-2023-042" [ref=e158]
+              - cell "Incident" [ref=e159]:
+                - generic [ref=e160]: Incident
+              - cell "P101" [ref=e161]
+              - cell "FAILED_IN" [ref=e162]
+              - cell "1" [ref=e163]
+            - row "R601 Asset HX101 FEEDS 2" [ref=e164]:
+              - cell "R601" [ref=e165]
+              - cell "Asset" [ref=e166]:
+                - generic [ref=e167]: Asset
+              - cell "HX101" [ref=e168]
+              - cell "FEEDS" [ref=e169]
+              - cell "2" [ref=e170]
+            - row "SOP-HEX-002 SOP HX101 GOVERNED_BY 2" [ref=e171]:
+              - cell "SOP-HEX-002" [ref=e172]
+              - cell "SOP" [ref=e173]:
+                - generic [ref=e174]: SOP
+              - cell "HX101" [ref=e175]
+              - cell "GOVERNED_BY" [ref=e176]
+              - cell "2" [ref=e177]
+            - row "P102 Asset HX101 FEEDS 2" [ref=e178]:
+              - cell "P102" [ref=e179]
+              - cell "Asset" [ref=e180]:
+                - generic [ref=e181]: Asset
+              - cell "HX101" [ref=e182]
+              - cell "FEEDS" [ref=e183]
+              - cell "2" [ref=e184]
+            - row "INC-2024-005 Incident HX101 FAILED_IN 2" [ref=e185]:
+              - cell "INC-2024-005" [ref=e186]
+              - cell "Incident" [ref=e187]:
+                - generic [ref=e188]: Incident
+              - cell "HX101" [ref=e189]
+              - cell "FAILED_IN" [ref=e190]
+              - cell "2" [ref=e191]
+            - row "M201 Asset SOP-PUMP-001 GOVERNED_BY 2" [ref=e192]:
+              - cell "M201" [ref=e193]
+              - cell "Asset" [ref=e194]:
+                - generic [ref=e195]: Asset
+              - cell "SOP-PUMP-001" [ref=e196]
+              - cell "GOVERNED_BY" [ref=e197]
+              - cell "2" [ref=e198]
+            - row "SOP-VESSEL-004 SOP V401 GOVERNED_BY 2" [ref=e199]:
+              - cell "SOP-VESSEL-004" [ref=e200]
+              - cell "SOP" [ref=e201]:
+                - generic [ref=e202]: SOP
+              - cell "V401" [ref=e203]
+              - cell "GOVERNED_BY" [ref=e204]
+              - cell "2" [ref=e205]
+            - row "INC-2024-031 Incident V401 FAILED_IN 2" [ref=e206]:
+              - cell "INC-2024-031" [ref=e207]
+              - cell "Incident" [ref=e208]:
+                - generic [ref=e209]: Incident
+              - cell "V401" [ref=e210]
+              - cell "FAILED_IN" [ref=e211]
+              - cell "2" [ref=e212]
+            - row "OISD-178 Regulation DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt REFERENCES 2" [ref=e213]:
+              - cell "OISD-178" [ref=e214]
+              - cell "Regulation" [ref=e215]:
+                - generic [ref=e216]: Regulation
+              - cell "DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt" [ref=e217]
+              - cell "REFERENCES" [ref=e218]
+              - cell "2" [ref=e219]
+      - generic [ref=e220]:
+        - generic [ref=e221]: Recommended Actions
+        - list [ref=e222]:
+          - listitem [ref=e223]: Isolate P101 and verify upstream/downstream block valves
+          - listitem [ref=e224]: Switch to standby train if available; otherwise initiate controlled rate cut
+          - listitem [ref=e225]: Mobilize seal kit, bearing kit, and gasket spares from central warehouse
+          - listitem [ref=e226]: Notify HSE & compliance — log per OISD-178 reporting timeline
+          - listitem [ref=e227]: Open incident bridge; assign RCA lead within 2 hours

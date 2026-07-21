@@ -1,0 +1,127 @@
+{
+  "nodes": [
+    {
+      "id": "BFP-03",
+      "type": "Asset",
+      "label": "BFP-03",
+      "name": "Boiler Feed Pump 3",
+      "asset_type": "Pump",
+      "criticality": "High"
+    },
+    {
+      "id": "BFP-02",
+      "type": "Asset",
+      "label": "BFP-02",
+      "name": "Boiler Feed Pump 2",
+      "asset_type": "Pump",
+      "criticality": "High"
+    },
+    {
+      "id": "SD-01",
+      "type": "Asset",
+      "label": "SD-01",
+      "name": "Steam Drum 1",
+      "asset_type": "Vessel",
+      "criticality": "High"
+    },
+    {
+      "id": "HX-201",
+      "type": "Asset",
+      "label": "HX-201",
+      "name": "Mill Oil Heat Exchanger",
+      "asset_type": "HeatExchanger",
+      "criticality": "Medium"
+    },
+    {
+      "id": "C-201",
+      "type": "Asset",
+      "label": "C-201",
+      "name": "Hydraulic Compressor",
+      "asset_type": "Compressor",
+      "criticality": "High"
+    },
+    {
+      "id": "MOT-301",
+      "type": "Asset",
+      "label": "MOT-301",
+      "name": "Main Mill Motor",
+      "asset_type": "Motor",
+      "criticality": "High"
+    },
+    {
+      "id": "CT-01",
+      "type": "Asset",
+      "label": "CT-01",
+      "name": "Cooling Tower 1",
+      "asset_type": "Tower",
+      "criticality": "Medium"
+    },
+    {
+      "id": "TR-HV-01",
+      "type": "Asset",
+      "label": "TR-HV-01",
+      "name": "132/11kV Transformer",
+      "asset_type": "Transformer",
+      "criticality": "High"
+    },
+    {
+      "id": "INC-STL-2024-018",
+      "type": "Incident",
+      "label": "INC-STL-2024-018",
+      "severity": "Critical",
+      "title": "BFP-03 mechanical seal failure & steam leak"
+    },
+    {
+      "id": "INC-STL-2023-042",
+      "type": "Incident",
+      "label": "INC-STL-2023-042",
+      "severity": "Medium",
+      "title": "BFP-03 Level-2 vibration alert \u2014 not escalated"
+    },
+    {
+      "id": "INC-STL-2024-005",
+      "type": "Incident",
+      "label": "INC-STL-2024-005",
+      "severity": "Medium",
+      "title": "SD-01 tube deposit noted during turnaround"
+    },
+    {
+      "id": "SOP-BFW-001",
+      "type": "SOP",
+      "label": "SOP-BFW-001",
+      "title": "Safe Startup/Shutdown of Boiler Feed Pumps"
+    },
+    {
+      "id": "SOP-HOT-WORK",
+      "type": "SOP",
+      "label": "SOP-HOT-WORK",
+      "title": "Hot Work Permit Procedure"
+    },
+    {
+      "id": "SOP-STEAM-DRUM",
+      "type": "SOP",
+      "label": "SOP-STEAM-DRUM",
+      "title": "Steam Drum Statutory Inspection (IBR)"
+    }
+  ],
+  "edges": [
+    {
+      "source": "INC-STL-2024-018",
+      "target": "BFP-03",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-STL-2023-042",
+      "target": "BFP-03",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "INC-STL-2024-005",
+      "target": "SD-01",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    }
+  ]
+}

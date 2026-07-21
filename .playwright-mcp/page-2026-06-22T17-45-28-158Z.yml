@@ -1,0 +1,215 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: IB
+        - generic [ref=e7]:
+          - generic [ref=e8]: Industrial Brain AI
+          - generic [ref=e9]: OMEGA REFINERY
+      - navigation [ref=e10]:
+        - link "Dashboard" [active] [ref=e11] [cursor=pointer]:
+          - /url: /dashboard
+          - img [ref=e12]
+          - generic [ref=e17]: Dashboard
+        - link "PlantGPT" [ref=e18] [cursor=pointer]:
+          - /url: /plantgpt
+          - img [ref=e19]
+          - generic [ref=e29]: PlantGPT
+        - link "Upload Center" [ref=e30] [cursor=pointer]:
+          - /url: /upload
+          - img [ref=e31]
+          - generic [ref=e34]: Upload Center
+        - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+          - /url: /graph
+          - img [ref=e36]
+          - generic [ref=e42]: Knowledge Graph
+        - link "Maintenance" [ref=e43] [cursor=pointer]:
+          - /url: /maintenance
+          - img [ref=e44]
+          - generic [ref=e46]: Maintenance
+        - link "Compliance" [ref=e47] [cursor=pointer]:
+          - /url: /compliance
+          - img [ref=e48]
+          - generic [ref=e51]: Compliance
+        - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+          - /url: /incidents
+          - img [ref=e53]
+          - generic [ref=e55]: Incident Analyzer
+        - link "Digital Twin" [ref=e56] [cursor=pointer]:
+          - /url: /twin
+          - img [ref=e57]
+          - generic [ref=e67]: Digital Twin
+        - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+          - /url: /timeline
+          - img [ref=e69]
+          - generic [ref=e72]: Timeline Explorer
+        - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+          - /url: /simulator
+          - img [ref=e74]
+          - generic [ref=e76]: Failure Simulator
+        - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+          - /url: /lessons
+          - img [ref=e78]
+          - generic [ref=e82]: Lessons Learned
+        - link "Executive View" [ref=e83] [cursor=pointer]:
+          - /url: /executive
+          - img [ref=e84]
+          - generic [ref=e86]: Executive View
+      - generic [ref=e87]:
+        - generic [ref=e88]: System
+        - generic [ref=e89]: All agents online
+        - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+    - main [ref=e91]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]: Operations Console
+            - heading "OMEGA REFINERY — Plant Intelligence" [level=1] [ref=e97]
+            - paragraph [ref=e98]: Real-time KPIs across documents, assets, incidents, and compliance.
+          - generic [ref=e99]: Updated just now
+        - generic [ref=e100]:
+          - generic [ref=e102]:
+            - img [ref=e104]
+            - generic [ref=e107]:
+              - generic [ref=e108]: Documents Processed
+              - generic [ref=e109]: "8"
+          - generic [ref=e111]:
+            - img [ref=e113]
+            - generic [ref=e116]:
+              - generic [ref=e117]: Avg Compliance Score
+              - generic [ref=e118]: 80.1/100
+          - generic [ref=e120]:
+            - img [ref=e122]
+            - generic [ref=e124]:
+              - generic [ref=e125]: Avg Asset Health
+              - generic [ref=e126]: 76.4/100
+          - generic [ref=e128]:
+            - img [ref=e130]
+            - generic [ref=e132]:
+              - generic [ref=e133]: High-Risk Assets
+              - generic [ref=e134]: "2"
+              - generic [ref=e135]: failure_risk ≥ 0.35
+          - generic [ref=e137]:
+            - img [ref=e139]
+            - generic [ref=e141]:
+              - generic [ref=e142]: Predicted Failures (30d)
+              - generic [ref=e143]: "0"
+          - generic [ref=e145]:
+            - img [ref=e147]
+            - generic [ref=e153]:
+              - generic [ref=e154]: Knowledge Graph
+              - generic [ref=e155]: 37 / 45
+              - generic [ref=e156]: nodes / edges
+          - generic [ref=e158]:
+            - img [ref=e160]
+            - generic [ref=e162]:
+              - generic [ref=e163]: Open Incidents
+              - generic [ref=e164]: "0"
+          - generic [ref=e166]:
+            - img [ref=e168]
+            - generic [ref=e171]:
+              - generic [ref=e172]: Maintenance Backlog
+              - generic [ref=e173]: "4"
+        - generic [ref=e174]:
+          - generic [ref=e175]:
+            - generic [ref=e176]:
+              - generic [ref=e177]: Incident Trend (12 mo)
+              - generic [ref=e178]: Live
+            - img [ref=e182]:
+              - generic [ref=e187]:
+                - generic [ref=e189]: Jul 25
+                - generic [ref=e191]: Aug 25
+                - generic [ref=e193]: Sep 25
+                - generic [ref=e195]: Oct 25
+                - generic [ref=e197]: Nov 25
+                - generic [ref=e199]: Dec 25
+                - generic [ref=e201]: Jan 26
+                - generic [ref=e203]: Feb 26
+                - generic [ref=e205]: Mar 26
+                - generic [ref=e207]: Apr 26
+                - generic [ref=e209]: May 26
+                - generic [ref=e211]: Jun 26
+              - generic [ref=e213]:
+                - generic [ref=e215]: "0"
+                - generic [ref=e217]: "1"
+                - generic [ref=e219]: "2"
+                - generic [ref=e221]: "3"
+                - generic [ref=e223]: "4"
+          - generic [ref=e238]:
+            - generic [ref=e239]: Asset Risk Distribution
+            - generic [ref=e242]:
+              - img [ref=e243]:
+                - generic [ref=e244]:
+                  - img [ref=e246]
+                  - img [ref=e248]
+                  - img [ref=e250]
+                  - img [ref=e252]
+              - list [ref=e254]:
+                - listitem [ref=e255]:
+                  - img [ref=e256]
+                  - text: Critical
+                - listitem [ref=e258]:
+                  - img [ref=e259]
+                  - text: High
+                - listitem [ref=e261]:
+                  - img [ref=e262]
+                  - text: Medium
+                - listitem [ref=e264]:
+                  - img [ref=e265]
+                  - text: Low
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]:
+              - generic [ref=e270]: Top Failure-Risk Assets
+              - generic [ref=e271]: Ranked
+            - generic [ref=e274]:
+              - img [ref=e275]:
+                - generic [ref=e280]:
+                  - generic [ref=e282]: P101
+                  - generic [ref=e284]: HX101
+                  - generic [ref=e286]: C301
+                  - generic [ref=e288]: P102
+                  - generic [ref=e290]: R601
+                  - generic [ref=e292]: M201
+                - generic [ref=e294]:
+                  - generic [ref=e296]: "0"
+                  - generic [ref=e298]: "25"
+                  - generic [ref=e300]: "50"
+                  - generic [ref=e302]: "75"
+                  - generic [ref=e304]: "100"
+              - list [ref=e334]:
+                - listitem [ref=e335]:
+                  - img [ref=e336]
+                  - text: Failure risk %
+                - listitem [ref=e338]:
+                  - img [ref=e339]
+                  - text: Health score
+          - generic [ref=e341]:
+            - generic [ref=e342]: Compliance Snapshot
+            - generic [ref=e343]:
+              - generic [ref=e345]:
+                - generic [ref=e346]: Oil Industry Safety Directorate
+                - generic [ref=e347]: 82.3/100
+              - generic [ref=e351]:
+                - generic [ref=e352]: Factory Act 1948
+                - generic [ref=e353]: 84/100
+              - generic [ref=e357]:
+                - generic [ref=e358]: Petroleum & Explosives Safety Org
+                - generic [ref=e359]: 73/100
+        - generic [ref=e362]:
+          - generic [ref=e363]:
+            - generic [ref=e364]:
+              - img [ref=e365]
+              - generic [ref=e375]: Quick Ask
+            - paragraph [ref=e376]: Jump into PlantGPT and ask the system anything about OMEGA REFINERY.
+            - link "Open PlantGPT →" [ref=e377] [cursor=pointer]:
+              - /url: /plantgpt
+          - generic [ref=e378]:
+            - generic [ref=e379]:
+              - img [ref=e380]
+              - generic [ref=e386]: Knowledge Graph
+            - paragraph [ref=e387]: Explore the live graph of assets, incidents, SOPs, and regulations.
+            - link "Open Graph →" [ref=e388] [cursor=pointer]:
+              - /url: /graph
+  - generic [ref=e389]: "25"

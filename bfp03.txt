@@ -1,0 +1,5 @@
+VSP Steel Plant — Boiler Feed Pump BFP-03 Maintenance Memo.
+On 2026-06-10 the reliability engineer Eng. Sanjay observed Level-2 vibration on BFP-03
+exceeding the OISD 105 alarm threshold. Bearing temperature drift correlates
+with the previous outage from WO-44211. Recommend scheduling overhaul under
+IBR 1950 Regulation 391. Compliance reference: Factory Act 1948 Section 41A.

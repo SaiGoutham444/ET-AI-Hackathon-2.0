@@ -1,0 +1,13 @@
+Streaming Ingestion Test Doc — VRU-220 vapor recovery unit logs.
+
+On 2026-06-26 at 09:14 hrs the field operator Eng. Kavitha Rao noticed an unusual
+discharge pressure swing on the Vapor Recovery Unit VRU-220 at OMEGA REFINERY.
+Pressure briefly spiked to 14.7 bar before stabilizing. Trip threshold is 16 bar.
+
+This was logged as incident INC-2026-099. The root cause was traced to a fouled
+suction strainer S-441 which had not been cleaned since the Q4 2025 PM cycle.
+Work Order WO-77123 was raised at priority High.
+
+The unit is governed by SOP-VRU-022 and falls under OISD-178 compliance.
+Recommendation: replace suction strainer, re-baseline pressure trend on VRU-220,
+and add VRU-220 to the Tier-1 condition monitoring list per Eng. Kavitha Rao's note.

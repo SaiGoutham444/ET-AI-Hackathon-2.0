@@ -1,0 +1,91 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Agentic Workflows" [ref=e83] [cursor=pointer]:
+        - /url: /workflows
+        - img [ref=e84]
+        - generic [ref=e88]: Agentic Workflows
+      - link "Executive View" [ref=e89] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e90]
+        - generic [ref=e92]: Executive View
+    - generic [ref=e93]:
+      - generic [ref=e94]: System
+      - generic [ref=e95]: All agents online
+      - generic [ref=e96]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - img [ref=e103]
+            - text: Agentic Workflows
+          - heading "Autonomous multi-agent chains." [level=1] [ref=e107]
+          - paragraph [ref=e108]: One trigger fans out to eight specialized agents. Each agent's output flows into the next. The whole investigation finishes in seconds with full citations.
+        - generic [ref=e109]:
+          - generic [ref=e110]: Document Intelligence
+          - generic [ref=e111]: RCA
+          - generic [ref=e112]: Compliance
+          - generic [ref=e113]: Synthesis
+      - generic [ref=e114]:
+        - generic [ref=e116]: Workflow Catalog
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]: Trigger
+            - generic [ref=e120]:
+              - generic [ref=e121]: Incident
+              - combobox [ref=e122]
+              - button "Run workflow" [ref=e123] [cursor=pointer]:
+                - img [ref=e124]
+                - text: Run workflow
+          - generic [ref=e126]: Pick a workflow and trigger to see the agents fire in sequence. Each step shows its own latency, output summary, and expandable detail.

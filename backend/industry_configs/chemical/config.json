@@ -1,0 +1,97 @@
+{
+  "industry_id": "chemical",
+  "industry_name": "Specialty Chemicals",
+  "version": "1.0.0",
+  "tagline": "Process safety, MSDS/EHS compliance, and asset reliability for specialty chemical plants.",
+  "color_theme": { "primary": "#0F766E", "accent": "#84CC16" },
+  "icon": "Atom",
+
+  "equipment_categories": [
+    { "id": "reactors",   "name": "Reactors",        "tag_pattern": "^(R|CSTR|PFR)[-]?\\d{2,4}$" },
+    { "id": "distillation","name":"Distillation Columns","tag_pattern": "^(C|DIST|STR)[-]?\\d{2,4}$" },
+    { "id": "utilities",  "name": "Utilities",       "tag_pattern": "^(BLR|CT|N2|CIP)[-]?\\d{2,4}$" },
+    { "id": "storage",    "name": "Storage",         "tag_pattern": "^(T|TK|IBC)[-]?\\d{2,4}$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "PSM": "Process Safety Management",
+      "HAZOP": "Hazard and Operability study",
+      "LOPA": "Layer of Protection Analysis",
+      "MOC": "Management of Change",
+      "MSDS": "Material Safety Data Sheet",
+      "PPE": "Personal Protective Equipment",
+      "CETP": "Common Effluent Treatment Plant",
+      "SIF": "Safety Instrumented Function",
+      "SIL": "Safety Integrity Level"
+    },
+    "prohibited_cross_terms": ["HACCP", "IATF", "21 CFR Part 211", "PPAP", "AIS-140", "CCP"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "MoEFCC / PESO / Factories Inspectorate",
+    "regulations": ["MSIHC-Rules-1989", "PESO-Explosives-Act", "Factories-Act-1948", "Water-Act-1974", "Air-Act-1981"]
+  },
+
+  "graph_node_types": ["Reactor", "Column", "Storage", "HAZOP-Node", "SIF", "Incident", "Regulation"],
+  "graph_edge_types": ["FEEDS", "PROTECTED_BY", "GOVERNED_BY", "TRIGGERED", "MITIGATED_BY", "TESTED_AGAINST"],
+
+  "kpi_definitions": [
+    { "id": "psm_score",       "name": "PSM Element Score", "unit": "/100", "target": 92 },
+    { "id": "loss_events",     "name": "Loss-of-Containment (YTD)", "unit": "count", "target": 0 },
+    { "id": "sif_test_overdue","name": "Overdue SIF Proof Tests", "unit": "count", "target": 0 },
+    { "id": "effluent_ph",     "name": "Effluent pH Deviation Days", "unit": "days/yr", "target": 5 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Process Equipment",
+    "Incident Report": "Process Safety Incident",
+    "Corrective Action": "MOC-tracked Action",
+    "Plant Knowledge Graph": "Process-Safety Knowledge Map"
+  },
+
+  "demo_queries": [
+    "Which SIFs are overdue for proof test?",
+    "Show HAZOP recommendations still open on R-102.",
+    "Generate an MSIHC on-site emergency response summary.",
+    "What's the loss-of-containment history for T-05?",
+    "Summarize open MOCs older than 30 days."
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "R-102",  "name": "CSTR Reactor 102",           "asset_type": "Reactor",     "location": "Block-A / Bay-2",    "criticality": "Critical", "health_score": 78.0, "failure_risk": 0.24, "rul_days": 260, "status": "Operational", "meta": {"volume_l": 8000, "jacket": "steam+chilled"}},
+      {"tag": "C-01",   "name": "Distillation Column 01",     "asset_type": "Column",      "location": "Distillation Bay",   "criticality": "High",     "health_score": 82.0, "failure_risk": 0.18, "rul_days": 340, "status": "Operational", "meta": {"trays": 40}},
+      {"tag": "T-05",   "name": "Solvent Storage Tank 05",    "asset_type": "Storage",     "location": "Tank Farm",          "criticality": "Critical", "health_score": 71.0, "failure_risk": 0.29, "rul_days": 210, "status": "Operational", "meta": {"vol_m3": 200, "product": "Methanol"}},
+      {"tag": "N2-01",  "name": "Nitrogen Generator 1",       "asset_type": "Utility",     "location": "Utility Block",      "criticality": "High",     "health_score": 86.0, "failure_risk": 0.16, "rul_days": 400, "status": "Operational", "meta": {"purity": "99.9%"}},
+      {"tag": "CETP-01","name": "CETP Feed Pump 1",           "asset_type": "Utility",     "location": "ETP Area",           "criticality": "Medium",   "health_score": 64.0, "failure_risk": 0.35, "rul_days": 110, "status": "At Risk",     "meta": {}}
+    ],
+    "incidents": [
+      {"incident_id": "PSI-CH-2024-004", "asset_tag": "R-102", "title": "R-102 pressure relief valve lifted", "severity": "Critical", "occurred_at": "2024-05-14", "description": "PSV lifted 1.2 bar above setpoint during exothermic run — no injury, no release.", "root_cause": "Cooling water temperature 6°C above design.", "capa": "Add chilled-water low-flow interlock; HAZOP revalidation.", "status": "Closed"},
+      {"incident_id": "PSI-CH-2024-009", "asset_tag": "T-05",  "title": "Minor methanol spill on containment", "severity": "High",     "occurred_at": "2024-09-02", "description": "Estimated 25 L methanol spilled inside the dyke during unloading.",           "root_cause": "Flexible hose end-fitting worn.",           "capa": "Dry-break coupler; monthly hose integrity check.",             "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-HAZOP-01", "title": "HAZOP Study Facilitation",           "asset_type": "General", "content": "Node-based HAZOP per IEC 61882; deviation guide-words applied to design intent; recommendations tracked to closure with MOC linkage.", "version": "3.0"},
+      {"sop_id": "SOP-MOC-01",   "title": "Management of Change",               "asset_type": "General", "content": "Every process, equipment, or procedural change must complete MOC risk assessment, technical review, training, and closure per PSM MOC element.", "version": "2.2"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-CH-2026-001", "asset_tag": "R-102", "description": "Install chilled-water low-flow interlock", "scheduled_for": "2026-07-08", "status": "Open", "priority": "Critical"},
+      {"wo_id": "WO-CH-2026-002", "asset_tag": "T-05",  "description": "Dry-break coupler retrofit + hose replacement","scheduled_for": "2026-07-14", "status": "Open", "priority": "High"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "R-102", "event_type": "Incident",    "event_date": "2024-05-14", "title": "PSV lifted",        "details": "Cooling water fault.",              "severity": "Critical"},
+      {"asset_tag": "T-05",  "event_type": "Incident",    "event_date": "2024-09-02", "title": "Methanol spill",    "details": "Hose end-fitting worn.",            "severity": "High"},
+      {"asset_tag": "R-102", "event_type": "Maintenance", "event_date": "2024-05-16", "title": "Cooling loop remediated","details": "Chilled-water setpoint retuned.","severity": "Info"}
+    ],
+    "knowledge_articles": [
+      {"title": "Predictive maintenance for CSTR jacket-cooling", "author": "PSM Lead K. Sinha", "category": "Process Safety", "content": "Chilled-water supply temp > 15°C for > 20 min during exothermic runs precedes PSV lift by 45-90 min. Add early alarm at 12°C; not just at 20°C.", "tags": ["CSTR", "jacket", "PSM"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {"code": "MSIHC-Rule-13",    "body": "MoEFCC",  "title": "On-site Emergency Plan",       "summary": "Occupier of an industrial activity handling hazardous chemicals shall prepare an on-site emergency plan per MSIHC Rule 13 and test it at least once every 6 months.", "compliance_score": 76.0},
+    {"code": "MSIHC-Rule-10",    "body": "MoEFCC",  "title": "Notification of Major Accidents","summary": "Occupier must notify the concerned authority in writing of any major accident within 48 hours per MSIHC Rule 10.", "compliance_score": 88.0},
+    {"code": "Factories-Act-41B","body": "State-FI","title": "Compulsory Disclosure of Info", "summary": "Occupier of a hazardous process factory shall disclose hazards, safety measures, and health effects to workers per Section 41B of the Factories Act, 1948.", "compliance_score": 71.0},
+    {"code": "IEC-61511-SIF",    "body": "IEC",     "title": "Functional Safety Lifecycle",  "summary": "Safety Instrumented Functions must be classified per SIL target and proof-tested at intervals derived from PFDavg calculations per IEC 61511.", "compliance_score": 66.0}
+  ]
+}

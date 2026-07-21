@@ -1,0 +1,239 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Agentic Workflows" [ref=e83] [cursor=pointer]:
+        - /url: /workflows
+        - img [ref=e84]
+        - generic [ref=e88]: Agentic Workflows
+      - link "Executive View" [ref=e89] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e90]
+        - generic [ref=e92]: Executive View
+    - generic [ref=e93]:
+      - generic [ref=e94]: System
+      - generic [ref=e95]: All agents online
+      - generic [ref=e96]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - img [ref=e103]
+            - text: Agentic Workflows
+          - heading "Autonomous multi-agent chains." [level=1] [ref=e107]
+          - paragraph [ref=e108]: One trigger fans out to eight specialized agents. Each agent's output flows into the next. The whole investigation finishes in seconds with full citations.
+        - generic [ref=e109]:
+          - generic [ref=e110]: Document Intelligence
+          - generic [ref=e111]: RCA
+          - generic [ref=e112]: Compliance
+          - generic [ref=e113]: Synthesis
+      - generic [ref=e114]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: Workflow Catalog
+          - generic [ref=e127]:
+            - button "Autonomous Incident Investigation Chains 8 agents end-to-end starting from an incident — retrieves docs, builds graph subgraph, runs RCA, snapshots maintenance health, checks compliance exposure, simulates failure cascade, finds patterns, and synthesizes an executive briefing. Document Intelligence Knowledge Graph RCA Agent Maintenance Intelligence Compliance Intelligence Failure-Impact Simulator Lessons-Learned Engine PlantGPT Synthesis" [ref=e128] [cursor=pointer]:
+              - generic [ref=e129]: Autonomous Incident Investigation
+              - generic [ref=e130]: Chains 8 agents end-to-end starting from an incident — retrieves docs, builds graph subgraph, runs RCA, snapshots maintenance health, checks compliance exposure, simulates failure cascade, finds patterns, and synthesizes an executive briefing.
+              - generic [ref=e131]:
+                - generic [ref=e132]: Document Intelligence
+                - generic [ref=e133]: Knowledge Graph
+                - generic [ref=e134]: RCA Agent
+                - generic [ref=e135]: Maintenance Intelligence
+                - generic [ref=e136]: Compliance Intelligence
+                - generic [ref=e137]: Failure-Impact Simulator
+                - generic [ref=e138]: Lessons-Learned Engine
+                - generic [ref=e139]: PlantGPT Synthesis
+            - button "Asset Deep-Dive Builds a comprehensive picture of one asset across the corpus and graph — health, history, risks, governing SOPs, regulatory exposure, downstream impact, and recommended next actions. Document Intelligence Knowledge Graph Maintenance Intelligence Lessons-Learned Engine Compliance Intelligence Failure-Impact Simulator PlantGPT Synthesis" [ref=e140] [cursor=pointer]:
+              - generic [ref=e141]: Asset Deep-Dive
+              - generic [ref=e142]: Builds a comprehensive picture of one asset across the corpus and graph — health, history, risks, governing SOPs, regulatory exposure, downstream impact, and recommended next actions.
+              - generic [ref=e143]:
+                - generic [ref=e144]: Document Intelligence
+                - generic [ref=e145]: Knowledge Graph
+                - generic [ref=e146]: Maintenance Intelligence
+                - generic [ref=e147]: Lessons-Learned Engine
+                - generic [ref=e148]: Compliance Intelligence
+                - generic [ref=e149]: Failure-Impact Simulator
+                - generic [ref=e150]: PlantGPT Synthesis
+            - button "Compliance Audit Package Drafts an audit evidence package for one regulatory body — pulls relevant docs, scores against requirements, surfaces related risk alerts, and synthesizes the package summary. Document Intelligence Compliance Intelligence Lessons-Learned Engine PlantGPT Synthesis" [ref=e151] [cursor=pointer]:
+              - generic [ref=e152]: Compliance Audit Package
+              - generic [ref=e153]: Drafts an audit evidence package for one regulatory body — pulls relevant docs, scores against requirements, surfaces related risk alerts, and synthesizes the package summary.
+              - generic [ref=e154]:
+                - generic [ref=e155]: Document Intelligence
+                - generic [ref=e156]: Compliance Intelligence
+                - generic [ref=e157]: Lessons-Learned Engine
+                - generic [ref=e158]: PlantGPT Synthesis
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - generic [ref=e119]: Trigger
+            - generic [ref=e120]:
+              - generic [ref=e121]: Incident
+              - combobox [ref=e122]:
+                - option "INC-2024-031 — V401 level transmitter drift"
+                - option "INC-2024-022 — C301 surge event during throughput change"
+                - option "INC-2024-018 — P101 mechanical seal failure & hydrocarbon leak" [selected]
+                - option "INC-2024-005 — HX101 tube bundle fouling detected during turnaround"
+                - option "INC-2023-042 — P101 vibration alert (Level-2) — not escalated"
+              - button "Run workflow" [ref=e163] [cursor=pointer]:
+                - img [ref=e164]
+                - text: Run workflow
+              - generic [ref=e166]: 6590 ms · 8 agents
+            - generic [ref=e162]: "Pipeline: Document Intelligence → Knowledge Graph → RCA Agent → Maintenance Intelligence → Compliance Intelligence → Failure-Impact Simulator → Lessons-Learned Engine → PlantGPT Synthesis"
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]:
+                - generic [ref=e170]:
+                  - generic [ref=e171]: "1"
+                  - generic [ref=e172]:
+                    - generic [ref=e173]: Document Intelligence
+                    - generic [ref=e174]: Indexed 8 relevant chunks across 5 source documents.
+                - generic [ref=e175]:
+                  - img [ref=e176]
+                  - generic [ref=e179]: 1 ms
+              - group [ref=e180]:
+                - generic "Show agent output" [ref=e181] [cursor=pointer]
+            - generic [ref=e182]:
+              - generic [ref=e183]:
+                - generic [ref=e184]:
+                  - generic [ref=e185]: "2"
+                  - generic [ref=e186]:
+                    - generic [ref=e187]: Knowledge Graph
+                    - generic [ref=e188]: Built a 21-node / 34-edge subgraph around P101.
+                - generic [ref=e189]:
+                  - img [ref=e190]
+                  - generic [ref=e193]: 0 ms
+              - group [ref=e194]:
+                - generic "Show agent output" [ref=e195] [cursor=pointer]
+            - generic [ref=e196]:
+              - generic [ref=e197]:
+                - generic [ref=e198]:
+                  - generic [ref=e199]: "3"
+                  - generic [ref=e200]:
+                    - generic [ref=e201]: RCA Agent
+                    - generic [ref=e202]: Root cause established with confidence 82%.
+                - generic [ref=e203]:
+                  - img [ref=e204]
+                  - generic [ref=e207]: 1 ms
+              - group [ref=e208]:
+                - generic "Show agent output" [ref=e209] [cursor=pointer]
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - generic [ref=e212]:
+                  - generic [ref=e213]: "4"
+                  - generic [ref=e214]:
+                    - generic [ref=e215]: Maintenance Intelligence
+                    - generic [ref=e216]: P101 health 58/100 · risk 62% · RUL 45d · Critical risk.
+                - generic [ref=e217]:
+                  - img [ref=e218]
+                  - generic [ref=e221]: 2 ms
+              - group [ref=e222]:
+                - generic "Show agent output" [ref=e223] [cursor=pointer]
+            - generic [ref=e224]:
+              - generic [ref=e225]:
+                - generic [ref=e226]:
+                  - generic [ref=e227]: "5"
+                  - generic [ref=e228]:
+                    - generic [ref=e229]: Compliance Intelligence
+                    - generic [ref=e230]: "Lowest compliance posture: Petroleum & Explosives Safety Org at 73.0/100."
+                - generic [ref=e231]:
+                  - img [ref=e232]
+                  - generic [ref=e235]: 2 ms
+              - group [ref=e236]:
+                - generic "Show agent output" [ref=e237] [cursor=pointer]
+            - generic [ref=e238]:
+              - generic [ref=e239]:
+                - generic [ref=e240]:
+                  - generic [ref=e241]: "6"
+                  - generic [ref=e242]:
+                    - generic [ref=e243]: Failure-Impact Simulator
+                    - generic [ref=e244]: "If P101 were to fail again: Critical risk, ~126.0h downtime, $3,528,000 production loss, 13 affected nodes."
+                - generic [ref=e245]:
+                  - img [ref=e246]
+                  - generic [ref=e249]: 0 ms
+              - group [ref=e250]:
+                - generic "Show agent output" [ref=e251] [cursor=pointer]
+            - generic [ref=e252]:
+              - generic [ref=e253]:
+                - generic [ref=e254]:
+                  - generic [ref=e255]: "7"
+                  - generic [ref=e256]:
+                    - generic [ref=e257]: Lessons-Learned Engine
+                    - generic [ref=e258]: P101 is a repeat offender with 2 incidents.
+                - generic [ref=e259]:
+                  - img [ref=e260]
+                  - generic [ref=e263]: 0 ms
+              - group [ref=e264]:
+                - generic "Show agent output" [ref=e265] [cursor=pointer]
+            - generic [ref=e266]:
+              - generic [ref=e267]:
+                - generic [ref=e268]:
+                  - generic [ref=e269]: "8"
+                  - generic [ref=e270]:
+                    - generic [ref=e271]: PlantGPT Synthesis
+                    - generic [ref=e272]: Executive synthesis produced with full citations.
+                - generic [ref=e273]:
+                  - img [ref=e274]
+                  - generic [ref=e277]: 6578 ms
+              - group [ref=e278]:
+                - generic "Show agent output" [ref=e279] [cursor=pointer]
+              - generic [ref=e280]:
+                - generic [ref=e281]:
+                  - img [ref=e282]
+                  - generic [ref=e284]: Executive synthesis
+                  - generic [ref=e285]: Confidence 95%
+                - generic [ref=e286]: "Critical incident INC-2024-018 on asset P101 (Crude Feed Pump) resulted from deferred maintenance, undetected bearing wear, and lube oil contamination leading to mechanical seal failure. - **Root Cause:** A Level-2 vibration alert in 2023 was logged as a watch item but never escalated to a work order, allowing subsequent bearing wear and lube oil contamination to go undetected for 16 months. - **Current Asset Health:** P101 has undergone maintenance post-incident, but the root causes of deferred PM and lack of online monitoring remain unresolved. - **Top Compliance Exposure:** Non-compliance with OISD-178 due to unaddressed Level-2 alerts and inadequate PM escalation procedures. - **Downstream Impact if Recurs:** Potential for repeated seal failures leading to hydrocarbon leaks, increased risk of fire, and operational disruptions. - **Highest-Priority CAPA Actions:** - Implement mandatory work-order creation on any Level-2 vibration alert (SOP-PUMP-001 v3.2). - Introduce condition-based monitoring across P-class pumps. - **Second-Highest Priority CAPA Action:** Quarterly seal-face inspections added to PM checklist. Confidence: 95/100"
+                - generic [ref=e287]:
+                  - img [ref=e288]
+                  - generic [ref=e291]: OmegaRefinery_Incident_Report_INC-2024-018.txt
+                  - generic [ref=e292]: OmegaRefinery_Lessons_Learned_2024.txt
+                  - generic [ref=e293]: OmegaRefinery_SOP_PUMP_001.txt
+                  - generic [ref=e294]: OmegaRefinery_Maintenance_Log_2023-2024.txt

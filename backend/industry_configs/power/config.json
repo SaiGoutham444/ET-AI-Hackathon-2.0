@@ -1,0 +1,99 @@
+{
+  "industry_id": "power",
+  "industry_name": "Power Generation",
+  "version": "1.0.0",
+  "tagline": "CEA/CERC compliance, turbine reliability, and grid-code intelligence for power plants.",
+  "color_theme": { "primary": "#F59E0B", "accent": "#DC2626" },
+  "icon": "Zap",
+
+  "equipment_categories": [
+    { "id": "boiler",      "name": "Boiler",        "tag_pattern": "^(BLR|WW|SH|RH|ECO)[-]?\\d{2,4}$" },
+    { "id": "turbine",     "name": "Steam Turbine", "tag_pattern": "^(TG|HP|IP|LP)[-]?\\d{2,4}$" },
+    { "id": "generator",   "name": "Generator",     "tag_pattern": "^(GEN|EX|AVR)[-]?\\d{2,4}$" },
+    { "id": "auxiliaries", "name": "Auxiliaries",   "tag_pattern": "^(CEP|BFP|CWP|MDBFP|ID|FD)[-]?\\d{2,4}$" },
+    { "id": "switchyard",  "name": "Switchyard",    "tag_pattern": "^(GT|TR|CB|BUS)[-]?\\d{2,4}$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "CEA": "Central Electricity Authority",
+      "CERC": "Central Electricity Regulatory Commission",
+      "PLF": "Plant Load Factor",
+      "PAF": "Plant Availability Factor",
+      "HRT": "Heat Rate",
+      "APC": "Auxiliary Power Consumption",
+      "SG": "Steam Generator",
+      "BFP": "Boiler Feed Pump",
+      "IBR": "Indian Boiler Regulations",
+      "UCB": "Unit Control Board"
+    },
+    "prohibited_cross_terms": ["OISD-178", "HACCP", "21 CFR Part 211", "IATF", "PPAP", "Schedule M"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "CEA / CERC / IBR",
+    "regulations": ["CEA-Grid-Standards", "IBR-1950", "IEGC", "Environment-Protection-Act", "CERC-DSM"]
+  },
+
+  "graph_node_types": ["Unit", "Boiler", "Turbine", "Feeder", "Outage", "Grid-Event", "Regulation"],
+  "graph_edge_types": ["FEEDS_UNIT", "TRIPPED", "GOVERNED_BY", "DISPATCHED_TO", "MAINTAINED_BY", "REPORTED_TO"],
+
+  "kpi_definitions": [
+    { "id": "plf",      "name": "Plant Load Factor",  "unit": "%",     "target": 85 },
+    { "id": "paf",      "name": "Availability",       "unit": "%",     "target": 92 },
+    { "id": "heat_rate","name": "Gross Heat Rate",    "unit": "kcal/kWh", "target": 2350 },
+    { "id": "apc",      "name": "Aux Power",          "unit": "%",     "target": 7.5 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Equipment/Unit",
+    "Incident Report": "Trip Report",
+    "Corrective Action": "RCA Action",
+    "Plant Knowledge Graph": "Grid & Unit Knowledge Map"
+  },
+
+  "demo_queries": [
+    "Why did Unit 1 trip on 24 Feb?",
+    "Show BFP-3A vibration trend for the last 30 days.",
+    "Generate a Unit 1 outage report per IBR Form V.",
+    "Which CEA grid-code deviations happened this month?",
+    "What's the heat-rate deviation on TG-1?"
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "BLR-1",  "name": "Steam Generator Unit 1",  "asset_type": "Boiler",     "location": "Unit 1 / SG Bay",     "criticality": "Critical", "health_score": 84.0, "failure_risk": 0.16, "rul_days": 400, "status": "Operational", "meta": {"capacity_mw": 250}},
+      {"tag": "TG-1",   "name": "Steam Turbine 1",         "asset_type": "Turbine",    "location": "TG Hall / Unit 1",    "criticality": "Critical", "health_score": 88.0, "failure_risk": 0.13, "rul_days": 500, "status": "Operational", "meta": {"stages": "HP+IP+LP"}},
+      {"tag": "BFP-3A", "name": "Boiler Feed Pump 3A",     "asset_type": "Pump",       "location": "Aux Bay / BFP-3",     "criticality": "High",     "health_score": 66.0, "failure_risk": 0.34, "rul_days": 120, "status": "At Risk",     "meta": {"kw": 4500}},
+      {"tag": "GEN-1",  "name": "Generator 250 MW",        "asset_type": "Generator",  "location": "TG Hall / Unit 1",    "criticality": "Critical", "health_score": 90.0, "failure_risk": 0.11, "rul_days": 600, "status": "Operational", "meta": {"mw": 250}},
+      {"tag": "CT-1",   "name": "Cooling Tower 1",         "asset_type": "Auxiliary",  "location": "CW Yard",             "criticality": "High",     "health_score": 78.0, "failure_risk": 0.22, "rul_days": 260, "status": "Operational", "meta": {"cells": 6}}
+    ],
+    "incidents": [
+      {"incident_id": "TRP-PW-2024-006", "asset_tag": "BFP-3A", "title": "Unit 1 tripped on BFP-3A bearing high vibration", "severity": "Critical", "occurred_at": "2024-02-24", "description": "Bearing vibration crossed 11 mm/s trip setpoint at 03:14.", "root_cause": "Coupling misalignment post overhaul.",          "capa": "Laser alignment SOP; monthly Vib SPC.",       "status": "Closed"},
+      {"incident_id": "TRP-PW-2024-011", "asset_tag": "TG-1",   "title": "Grid frequency excursion — DSM penalty",         "severity": "High",     "occurred_at": "2024-08-11", "description": "Frequency deviation > ±0.1 Hz for 8 min triggered DSM charges.", "root_cause": "Governor load rate limit incorrect.",       "capa": "Governor tuning + IEGC training.",              "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-BLR-STARTUP", "title": "Cold Start of Boiler Unit 1", "asset_type": "Boiler",  "content": "Cold start ramp: 3°C/min per IBR Regulation 391; hydro at 1.5× MAWP every 2 years; safety-valve setpoint verification annually.", "version": "6.0"},
+      {"sop_id": "SOP-IEGC-DSM",    "title": "Grid Frequency Response & DSM", "asset_type": "General","content": "Free governor mode response to grid frequency per IEGC Clause 5.4.2; DSM window per CERC (Regulation 2022).", "version": "3.1"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-PW-2026-001", "asset_tag": "BFP-3A", "description": "Laser alignment + coupling replacement", "scheduled_for": "2026-07-06", "status": "Open", "priority": "Critical"},
+      {"wo_id": "WO-PW-2026-002", "asset_tag": "TG-1",   "description": "Annual overhaul planning outage",        "scheduled_for": "2026-11-10", "status": "Planned","priority": "High"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "BFP-3A", "event_type": "Incident",    "event_date": "2024-02-24", "title": "Unit 1 trip",     "details": "BFP-3A bearing vibration 11 mm/s.", "severity": "Critical"},
+      {"asset_tag": "TG-1",   "event_type": "Incident",    "event_date": "2024-08-11", "title": "DSM penalty event","details": "Grid frequency excursion 8 min.", "severity": "High"},
+      {"asset_tag": "BFP-3A", "event_type": "Maintenance", "event_date": "2024-02-26", "title": "Coupling replaced","details": "Post-RCA action.",                "severity": "Info"}
+    ],
+    "knowledge_articles": [
+      {"title": "Coupling misalignment signatures on BFPs", "author": "R&M Head R. Prasad", "category": "Reliability", "content": "1× RPM peak on X-Y bearing pairs with 180° phase and rising trend > 20% in 14 days precedes bearing failure. Trend Vib as X-Y pair, not just RMS.", "tags": ["BFP", "vibration", "alignment"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {"code": "CEA-Reg-43",      "body": "CEA",  "title": "Measures relating to Safety & Electric Supply", "summary": "Every generating station must operate per the CEA (Measures relating to Safety and Electric Supply) Regulations, 2010 — Regulation 43 covers grid connection and protection scheme requirements.", "compliance_score": 81.0},
+    {"code": "IBR-391",         "body": "IBR",  "title": "Cold Start Ramp Rate",                          "summary": "Cold start ramp rate must not exceed 3°C/min for the first 20% of design pressure per IBR Regulation 391.", "compliance_score": 73.0},
+    {"code": "IEGC-5.4.2",      "body": "CERC", "title": "Free Governor Mode Response",                   "summary": "All generating units above 200 MW must operate with free governor response with a droop of 3-6% under normal conditions per IEGC Clause 5.4.2.", "compliance_score": 68.0},
+    {"code": "CERC-DSM-2022-6", "body": "CERC", "title": "Deviation Settlement Mechanism",                "summary": "Deviation from schedule beyond ±10% of contracted energy incurs DSM charges per CERC (Deviation Settlement) Regulations, 2022, Clause 6.", "compliance_score": 74.0}
+  ]
+}

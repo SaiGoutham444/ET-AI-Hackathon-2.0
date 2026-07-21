@@ -1,0 +1,135 @@
+{
+  "industry_id": "steel",
+  "industry_name": "Steel Plant",
+  "version": "1.0.0",
+  "tagline": "Asset reliability and statutory compliance for integrated steel plants.",
+  "color_theme": { "primary": "#B45309", "accent": "#F59E0B" },
+  "icon": "Factory",
+
+  "equipment_categories": [
+    { "id": "rotating", "name": "Rotating Equipment", "tag_pattern": "^(P|C|FD|ID|BFP|CHP)[-]?\\d{2,4}[A-Z]?$" },
+    { "id": "static", "name": "Static Equipment", "tag_pattern": "^(V|TK|SD|HX)[-]?\\d{2,4}$" },
+    { "id": "process", "name": "Process Equipment", "tag_pattern": "^(BF|BOF|HSM|CRM|CC)[-]?\\d*$" },
+    { "id": "electrical", "name": "Electrical", "tag_pattern": "^(TR|MCC|VFD|DG)[-]?\\w+$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "BFP": "Boiler Feed Pump", "BOF": "Basic Oxygen Furnace", "BF": "Blast Furnace",
+      "HSM": "Hot Strip Mill", "CRM": "Cold Rolling Mill", "PTW": "Permit to Work",
+      "LOTO": "Lockout Tagout", "IBR": "Indian Boiler Regulations"
+    },
+    "prohibited_cross_terms": ["GMP batch record", "HACCP", "tablet press", "API 580 RBI", "IATF"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "DGFASLI",
+    "regulations": ["OISD 105", "Factory Act 1948", "IBR 1950", "PESO 2016", "ISO 10816"]
+  },
+
+  "graph_node_types": ["Equipment", "FailureMode", "Procedure", "Regulation", "Document", "Person", "Parameter"],
+  "graph_edge_types": ["HAS_FAILURE", "COVERED_BY", "COMPLIES_WITH", "MEASURED_AS", "MAINTAINED_BY"],
+
+  "kpi_definitions": [
+    { "id": "plant_availability", "name": "Plant Availability", "unit": "%", "target": 95 },
+    { "id": "mttr", "name": "MTTR", "unit": "hours", "target": 4 },
+    { "id": "mtbf", "name": "MTBF", "unit": "hours", "target": 2000 },
+    { "id": "compliance_score", "name": "Compliance Score", "unit": "%", "target": 95 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Equipment",
+    "Plant Knowledge Graph": "Plant Knowledge Web"
+  },
+
+  "demo_queries": [
+    "What are the failure modes for Boiler Feed Pump BFP-03?",
+    "What does OISD 105 Sec 4.3 require for hot work permits?",
+    "When was BFP-03 last inspected and what were the findings?",
+    "What is the statutory inspection frequency for steam drums?"
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "BFP-03", "name": "Boiler Feed Pump 3",           "asset_type": "Pump",         "location": "Boiler House / Bay-A", "criticality": "High",   "health_score": 58.0, "failure_risk": 0.62, "rul_days": 45,  "status": "At Risk",     "meta": {"type": "Centrifugal", "rated_kw": 1200}},
+      {"tag": "BFP-02", "name": "Boiler Feed Pump 2",           "asset_type": "Pump",         "location": "Boiler House / Bay-B", "criticality": "High",   "health_score": 82.0, "failure_risk": 0.22, "rul_days": 280, "status": "Operational", "meta": {"type": "Centrifugal", "rated_kw": 1200}},
+      {"tag": "SD-01",  "name": "Steam Drum 1",                 "asset_type": "Vessel",       "location": "Boiler House / Level-3","criticality": "High",   "health_score": 79.0, "failure_risk": 0.21, "rul_days": 420, "status": "Operational", "meta": {"design_pressure_bar": 80}},
+      {"tag": "HX-201", "name": "Mill Oil Heat Exchanger",      "asset_type": "HeatExchanger","location": "Hot Strip Mill / Aux",  "criticality": "Medium", "health_score": 71.0, "failure_risk": 0.29, "rul_days": 160, "status": "Operational", "meta": {}},
+      {"tag": "C-201",  "name": "Hydraulic Compressor",         "asset_type": "Compressor",   "location": "Hot Strip Mill / Utility","criticality": "High",   "health_score": 65.0, "failure_risk": 0.36, "rul_days": 110, "status": "At Risk",     "meta": {"type": "Screw"}},
+      {"tag": "MOT-301","name": "Main Mill Motor",              "asset_type": "Motor",        "location": "Hot Strip Mill / Line",  "criticality": "High",   "health_score": 88.0, "failure_risk": 0.14, "rul_days": 520, "status": "Operational", "meta": {"voltage_kv": 6.6, "rated_mw": 12}},
+      {"tag": "CT-01",  "name": "Cooling Tower 1",              "asset_type": "Tower",        "location": "Utility Area",           "criticality": "Medium", "health_score": 74.0, "failure_risk": 0.20, "rul_days": 300, "status": "Operational", "meta": {}},
+      {"tag": "TR-HV-01","name": "132/11kV Transformer",         "asset_type": "Transformer",  "location": "HV Yard",                "criticality": "High",   "health_score": 90.0, "failure_risk": 0.10, "rul_days": 700, "status": "Operational", "meta": {"ratio": "132/11kV"}}
+    ],
+    "incidents": [
+      {"incident_id": "INC-STL-2024-018", "asset_tag": "BFP-03", "title": "BFP-03 mechanical seal failure & steam leak",  "severity": "Critical", "occurred_at": "2024-08-15", "description": "Seal degraded due to bearing overheating following unescalated 2023 vibration alert; emergency shutdown.", "root_cause": "Deferred PM after Level-2 vibration alert.", "capa": "PM cycle recalibration; mandatory work-order on Level-2 alert.", "status": "Closed"},
+      {"incident_id": "INC-STL-2023-042", "asset_tag": "BFP-03", "title": "BFP-03 Level-2 vibration alert — not escalated",  "severity": "Medium",   "occurred_at": "2023-04-12", "description": "Vibration crossed Level-2 threshold; no work order created.", "root_cause": "Alert escalation gap.", "capa": "Escalation matrix updated.", "status": "Closed"},
+      {"incident_id": "INC-STL-2024-005", "asset_tag": "SD-01",  "title": "SD-01 tube deposit noted during turnaround",     "severity": "Medium",   "occurred_at": "2024-03-11", "description": "Tube-side deposits found during IBR statutory examination.", "root_cause": "Water chemistry drift.", "capa": "Chemistry monitoring frequency doubled.", "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-BFW-001",   "title": "Safe Startup/Shutdown of Boiler Feed Pumps",     "asset_type": "Pump",  "content": "Pre-start checks: suction valve open, discharge cracked, seal flush pressure 0.2-0.5 bar over stuffing box. Vibration baseline within 5 minutes.", "version": "3.2"},
+      {"sop_id": "SOP-HOT-WORK",  "title": "Hot Work Permit Procedure",                     "asset_type": "General","content": "Combustible gas test < 10% LEL; fire watch stationed; tools inspected; per OISD 105 Sec 4.3.", "version": "2.1"},
+      {"sop_id": "SOP-STEAM-DRUM","title": "Steam Drum Statutory Inspection (IBR)",         "asset_type": "Vessel","content": "Annual competent-person exam per IBR Reg 391. Thickness readings; water chemistry review.", "version": "1.4"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-STL-2026-001", "asset_tag": "BFP-03", "description": "Vibration trending and bearing inspection",       "scheduled_for": "2026-07-05", "status": "Open",     "priority": "High"},
+      {"wo_id": "WO-STL-2026-002", "asset_tag": "SD-01",  "description": "Annual IBR statutory inspection preparation",     "scheduled_for": "2026-08-20", "status": "Open",     "priority": "Medium"},
+      {"wo_id": "WO-STL-2026-003", "asset_tag": "C-201",  "description": "Oil change and vibration baseline",               "scheduled_for": "2026-07-15", "status": "Open",     "priority": "Medium"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "BFP-03", "event_type": "Inspection",  "event_date": "2023-04-12", "title": "Level-2 vibration alert raised", "details": "Level-2 vibration trend observed; no work order created.", "severity": "Medium"},
+      {"asset_tag": "BFP-03", "event_type": "Maintenance", "event_date": "2024-02-08", "title": "Bearing overheating reported",   "details": "Operator log shows elevated bearing temp; PM deferred.",  "severity": "High"},
+      {"asset_tag": "BFP-03", "event_type": "Incident",    "event_date": "2024-08-15", "title": "Seal failure & shutdown",         "details": "Emergency shutdown; steam leak; near miss.",              "severity": "Critical"},
+      {"asset_tag": "BFP-03", "event_type": "Audit",       "event_date": "2024-09-03", "title": "OISD 105 finding logged",         "details": "External auditor flagged escalation gap.",                "severity": "High"},
+      {"asset_tag": "SD-01",  "event_type": "Inspection",  "event_date": "2024-03-11", "title": "IBR statutory examination",       "details": "Competent person exam complete; minor deposits noted.",   "severity": "Info"}
+    ],
+    "knowledge_articles": [
+      {"title": "Vibration escalation lessons from BFP-03", "author": "Eng. Sanjay Patel",   "category": "Reliability",     "content": "Unescalated Level-2 vibration alerts precede 78% of pump seal failures in the fleet. Treat every Level-2 alert as a work order, not a watch item.", "tags": ["vibration", "pump", "escalation", "OISD-105"]},
+      {"title": "IBR statutory inspection calendar",         "author": "Eng. Priya Kumar",    "category": "Compliance",      "content": "Every steam boiler must be examined by a competent person at intervals not exceeding 12 months per IBR Reg 391. Book competent-person visit 60 days in advance.", "tags": ["IBR", "boiler", "statutory"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {
+      "code": "OISD-105-4.3",
+      "body": "OISD",
+      "title": "Hot Work Permit — Pre-Work Gas Test",
+      "summary": "Hot Work Permit must include pre-work combustible gas test reading < 10% LEL, gas tester name and signature, and re-test interval during work.",
+      "compliance_score": 45.0
+    },
+    {
+      "code": "OISD-105-7.1",
+      "body": "OISD",
+      "title": "Confined Space — Continuous Atmospheric Monitoring",
+      "summary": "Confined Space Entry Permit must require continuous atmospheric monitoring throughout the period of entry. Equipment type and calibration date must be recorded.",
+      "compliance_score": 55.0
+    },
+    {
+      "code": "FACTORYACT-41B",
+      "body": "FACTORYACT",
+      "title": "Hazardous Process Workers — Written Emergency Procedures",
+      "summary": "Hazardous process areas must have written emergency response procedures available in the local language to all workers (Factory Act 1948 Sec 41B).",
+      "compliance_score": 70.0
+    },
+    {
+      "code": "IBR-391",
+      "body": "IBR",
+      "title": "Annual Steam Boiler Examination",
+      "summary": "Every steam boiler and steam pipe must be examined by a competent person at intervals not exceeding 12 months (IBR 1950 Regulation 391).",
+      "compliance_score": 88.0
+    },
+    {
+      "code": "ISO-10816-4.2",
+      "body": "ISO",
+      "title": "Vibration Monitoring of Rotating Machinery",
+      "summary": "Vibration velocity in the 10-1000 Hz band must be continuously monitored with alarm and trip setpoints documented per OEM recommendations.",
+      "compliance_score": 76.0
+    },
+    {
+      "code": "PESO-3.4",
+      "body": "PESO",
+      "title": "Pressure Vessel Inspection Records Retention",
+      "summary": "Inspection records for pressure vessels must be retained for a minimum of 5 years and produced on demand (PESO 2016 Section 3.4).",
+      "compliance_score": 82.0
+    }
+  ]
+}

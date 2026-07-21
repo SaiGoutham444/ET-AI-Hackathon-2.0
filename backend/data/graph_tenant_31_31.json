@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "R-201",
+      "type": "Asset",
+      "label": "R-201",
+      "name": "Batch Reactor 201",
+      "asset_type": "Reactor",
+      "criticality": "High"
+    },
+    {
+      "id": "R-202",
+      "type": "Asset",
+      "label": "R-202",
+      "name": "Batch Reactor 202",
+      "asset_type": "Reactor",
+      "criticality": "High"
+    },
+    {
+      "id": "CP-01",
+      "type": "Asset",
+      "label": "CP-01",
+      "name": "Coating Pan",
+      "asset_type": "Machine",
+      "criticality": "Medium"
+    },
+    {
+      "id": "BL-01",
+      "type": "Asset",
+      "label": "BL-01",
+      "name": "Blister Packing Machine",
+      "asset_type": "Machine",
+      "criticality": "Medium"
+    },
+    {
+      "id": "HPLC-01",
+      "type": "Asset",
+      "label": "HPLC-01",
+      "name": "HPLC Analyzer",
+      "asset_type": "Instrument",
+      "criticality": "High"
+    },
+    {
+      "id": "WFI-01",
+      "type": "Asset",
+      "label": "WFI-01",
+      "name": "Water for Injection System",
+      "asset_type": "Utility",
+      "criticality": "Critical"
+    },
+    {
+      "id": "HVAC-AHU-01",
+      "type": "Asset",
+      "label": "HVAC-AHU-01",
+      "name": "Cleanroom AHU 1",
+      "asset_type": "HVAC",
+      "criticality": "High"
+    },
+    {
+      "id": "DEV-PH-2024-088",
+      "type": "Incident",
+      "label": "DEV-PH-2024-088",
+      "severity": "Critical",
+      "title": "R-201 temperature excursion during batch BX-42"
+    },
+    {
+      "id": "DEV-PH-2024-119",
+      "type": "Incident",
+      "label": "DEV-PH-2024-119",
+      "severity": "High",
+      "title": "OOS assay result on batch BX-2026-0042"
+    },
+    {
+      "id": "DEV-PH-2024-062",
+      "type": "Incident",
+      "label": "DEV-PH-2024-062",
+      "severity": "Medium",
+      "title": "HPLC-01 system suitability calibration drift"
+    },
+    {
+      "id": "SOP-CLEAN-001",
+      "type": "SOP",
+      "label": "SOP-CLEAN-001",
+      "title": "Cleaning Validation Protocol"
+    },
+    {
+      "id": "SOP-CAPA-001",
+      "type": "SOP",
+      "label": "SOP-CAPA-001",
+      "title": "CAPA Workflow"
+    },
+    {
+      "id": "SOP-BATCH-REL",
+      "type": "SOP",
+      "label": "SOP-BATCH-REL",
+      "title": "Batch Release by Quality Unit"
+    },
+    {
+      "id": "DOC:18",
+      "type": "Document",
+      "label": "e2e-pharma-83ar8g.txt",
+      "doc_type": "Deviation Report"
+    }
+  ],
+  "edges": [
+    {
+      "source": "DEV-PH-2024-088",
+      "target": "R-201",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "DEV-PH-2024-119",
+      "target": "R-201",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    },
+    {
+      "source": "DEV-PH-2024-062",
+      "target": "HPLC-01",
+      "key": "FAILED_IN",
+      "relation": "FAILED_IN"
+    }
+  ]
+}

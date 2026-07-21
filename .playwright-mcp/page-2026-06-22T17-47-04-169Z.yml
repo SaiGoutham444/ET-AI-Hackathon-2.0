@@ -1,0 +1,244 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Executive View" [ref=e83] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e84]
+        - generic [ref=e86]: Executive View
+    - generic [ref=e87]:
+      - generic [ref=e88]: System
+      - generic [ref=e89]: All agents online
+      - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e96]: PlantGPT • GraphRAG
+          - heading "Ask anything about OMEGA REFINERY." [level=1] [ref=e97]
+          - paragraph [ref=e98]: Every answer is grounded in retrieved documents and the live knowledge graph.
+        - generic [ref=e99]:
+          - generic [ref=e100]: Hybrid Retrieval
+          - generic [ref=e101]: Graph Evidence
+          - generic [ref=e102]: Citations
+      - generic [ref=e103]:
+        - generic [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e134]: Why did Pump P101 fail?
+            - generic [ref=e139]:
+              - generic [ref=e140]:
+                - img [ref=e141]
+                - generic [ref=e143]: PlantGPT
+                - generic [ref=e144]: Confidence 95%
+                - generic [ref=e145]: 18337 ms
+                - generic [ref=e146]: P101
+              - generic [ref=e147]: "Pump P101 failed due to mechanical seal degradation caused by excessive bearing temperature, which exceeded the trip threshold. - A Level-2 vibration alert was raised on 2023-04-12 (INC-2023-042), indicating an initial issue with P101. - The vibration trend continued to rise over the preceding 8 weeks and crossed the Level-2 threshold again on 2024-05-21, but was not escalated to a work order. - On 2024-08-15 at 03:42 hrs, the bearing temperature elevated by 14°C above baseline, leading to mechanical seal degradation and a hydrocarbon leak. - The incident triggered an emergency shutdown per SOP-PUMP-001, preventing further damage. - Root cause analysis indicates that unescalated Level-2 vibration alerts precede 78% of pump seal failures (Lessons learned - 2024). - Proper escalation procedures as outlined in SOP-PUMP-001 section 4.3 were not followed, contributing to the failure. Confidence: 95/100"
+              - generic [ref=e148]:
+                - generic [ref=e149]:
+                  - img [ref=e150]
+                  - text: Sources
+                - generic [ref=e153]:
+                  - generic "score 0.407" [ref=e154]: OmegaRefinery_Incident_Report_INC-2024-018.txt
+                  - generic "score 0.366" [ref=e155]: OmegaRefinery_Maintenance_Log_2023-2024.txt
+                  - generic "score 0.264" [ref=e156]: OmegaRefinery_Lessons_Learned_2024.txt
+              - generic [ref=e157]:
+                - generic [ref=e158]: Graph Evidence
+                - generic [ref=e161]:
+                  - generic [ref=e163]:
+                    - generic:
+                      - img:
+                        - generic:
+                          - button "Edge from P101 to HX101" [ref=e164] [cursor=pointer]:
+                            - generic [ref=e167]:
+                              - generic: FEEDS
+                          - button "Edge from P101 to HX101" [ref=e169] [cursor=pointer]:
+                            - generic [ref=e172]:
+                              - generic: CONNECTED_TO
+                          - button "Edge from P101 to SOP-PUMP-001" [ref=e174] [cursor=pointer]:
+                            - generic [ref=e177]:
+                              - generic: GOVERNED_BY
+                          - button "Edge from P102 to HX101" [ref=e179] [cursor=pointer]:
+                            - generic [ref=e182]:
+                              - generic: FEEDS
+                          - button "Edge from P102 to HX101" [ref=e184] [cursor=pointer]:
+                            - generic [ref=e187]:
+                              - generic: CONNECTED_TO
+                          - button "Edge from P102 to SOP-PUMP-001" [ref=e189] [cursor=pointer]:
+                            - generic [ref=e192]:
+                              - generic: GOVERNED_BY
+                          - button "Edge from M201 to SOP-PUMP-001" [ref=e194] [cursor=pointer]:
+                            - generic [ref=e197]:
+                              - generic: GOVERNED_BY
+                          - button "Edge from V401 to P101" [ref=e199] [cursor=pointer]:
+                            - generic [ref=e202]:
+                              - generic: FEEDS
+                          - button "Edge from V401 to P101" [ref=e204] [cursor=pointer]:
+                            - generic [ref=e207]:
+                              - generic: CONNECTED_TO
+                          - button "Edge from V401 to P102" [ref=e209] [cursor=pointer]:
+                            - generic [ref=e212]:
+                              - generic: FEEDS
+                          - button "Edge from V401 to P102" [ref=e214] [cursor=pointer]:
+                            - generic [ref=e217]:
+                              - generic: CONNECTED_TO
+                          - button "Edge from V401 to SOP-VESSEL-004" [ref=e219] [cursor=pointer]:
+                            - generic [ref=e222]:
+                              - generic: GOVERNED_BY
+                          - button "Edge from HX101 to R601" [ref=e224] [cursor=pointer]:
+                            - generic [ref=e227]:
+                              - generic: FEEDS
+                          - button "Edge from HX101 to R601" [ref=e229] [cursor=pointer]:
+                            - generic [ref=e232]:
+                              - generic: CONNECTED_TO
+                          - button "Edge from HX101 to SOP-HEX-002" [ref=e234] [cursor=pointer]:
+                            - generic [ref=e237]:
+                              - generic: GOVERNED_BY
+                          - button "Edge from INC-2024-018 to P101" [ref=e239] [cursor=pointer]:
+                            - generic [ref=e242]:
+                              - generic: FAILED_IN
+                          - button "Edge from INC-2024-005 to HX101" [ref=e244] [cursor=pointer]:
+                            - generic [ref=e247]:
+                              - generic: FAILED_IN
+                          - button "Edge from INC-2023-042 to P101" [ref=e249] [cursor=pointer]:
+                            - generic [ref=e252]:
+                              - generic: FAILED_IN
+                          - button "Edge from INC-2023-042 to INC-2024-018" [ref=e254] [cursor=pointer]:
+                            - generic [ref=e257]:
+                              - generic: TRIGGERED
+                          - button "Edge from INC-2024-031 to V401" [ref=e259] [cursor=pointer]:
+                            - generic [ref=e262]:
+                              - generic: FAILED_IN
+                          - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to INC-2024-018" [ref=e264] [cursor=pointer]:
+                            - generic [ref=e267]:
+                              - generic: REPORTS
+                          - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to P101" [ref=e269] [cursor=pointer]:
+                            - generic [ref=e272]:
+                              - generic: REFERENCES
+                          - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to SOP-PUMP-001" [ref=e274] [cursor=pointer]:
+                            - generic [ref=e277]:
+                              - generic: REFERENCES
+                          - button "Edge from DOC:OmegaRefinery_Incident_Report_INC-2024-018.txt to OISD-178" [ref=e279] [cursor=pointer]:
+                            - generic [ref=e282]:
+                              - generic: REFERENCES
+                          - button "Edge from DOC:OmegaRefinery_Maintenance_Log_2023-2024.txt to P101" [ref=e284] [cursor=pointer]:
+                            - generic [ref=e287]:
+                              - generic: REFERENCES
+                          - button "Edge from DOC:OmegaRefinery_SOP_PUMP_001.txt to SOP-PUMP-001" [ref=e289] [cursor=pointer]:
+                            - generic [ref=e292]:
+                              - generic: DEFINES
+                          - button "Edge from DOC:OmegaRefinery_SOP_PUMP_001.txt to P101" [ref=e294] [cursor=pointer]:
+                            - generic [ref=e297]:
+                              - generic: REFERENCES
+                          - button "Edge from DOC:OmegaRefinery_SOP_PUMP_001.txt to OISD-178" [ref=e299] [cursor=pointer]:
+                            - generic [ref=e302]:
+                              - generic: CITES
+                          - button "Edge from DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt to OISD-178" [ref=e304] [cursor=pointer]:
+                            - generic [ref=e307]:
+                              - generic: REPORTS
+                          - button "Edge from DOC:OmegaRefinery_Audit_Report_OISD178_2024.txt to P101" [ref=e309] [cursor=pointer]:
+                            - generic [ref=e312]:
+                              - generic: REFERENCES
+                      - generic:
+                        - button "P101" [ref=e314]: P101
+                        - button "P102" [ref=e317]: P102
+                        - button "M201" [ref=e320]: M201
+                        - button "V401" [ref=e323]: V401
+                        - button "HX101" [ref=e326]: HX101
+                        - button "R601" [ref=e329]: R601
+                        - button "INC-2024-018" [ref=e332]: INC-2024-018
+                        - button "INC-2024-005" [ref=e335]: INC-2024-005
+                        - button "INC-2023-042" [ref=e338]: INC-2023-042
+                        - button "INC-2024-031" [ref=e341]: INC-2024-031
+                        - button "SOP-PUMP-001" [ref=e344]: SOP-PUMP-001
+                        - button "SOP-HEX-002" [ref=e347]: SOP-HEX-002
+                        - button "SOP-VESSEL-004" [ref=e350]: SOP-VESSEL-004
+                        - button "OISD-178" [ref=e353]: OISD-178
+                        - button "OmegaRefinery_Incident_Report_INC-2024-018.txt" [ref=e356]: OmegaRefinery_Incident_Report_INC-2024-018.txt
+                        - button "OmegaRefinery_Maintenance_Log_2023-2024.txt" [ref=e359]: OmegaRefinery_Maintenance_Log_2023-2024.txt
+                        - button "OmegaRefinery_SOP_PUMP_001.txt" [ref=e362]: OmegaRefinery_SOP_PUMP_001.txt
+                        - button "OmegaRefinery_Audit_Report_OISD178_2024.txt" [ref=e365]: OmegaRefinery_Audit_Report_OISD178_2024.txt
+                        - button "OmegaRefinery_Lessons_Learned_2024.txt" [ref=e368]: OmegaRefinery_Lessons_Learned_2024.txt
+                        - button "Eng. Ramesh Kumar" [ref=e371]: Eng. Ramesh Kumar
+                        - button "Eng. David Mathew" [ref=e374]: Eng. David Mathew
+                  - img [ref=e377]
+                  - img "React Flow mini map" [ref=e380]
+                  - generic [ref=e402]:
+                    - button "zoom in" [ref=e403] [cursor=pointer]:
+                      - img [ref=e404]
+                    - button "zoom out" [ref=e406] [cursor=pointer]:
+                      - img [ref=e407]
+                    - button "fit view" [ref=e409] [cursor=pointer]:
+                      - img [ref=e410]
+                    - button "toggle interactivity" [ref=e412] [cursor=pointer]:
+                      - img [ref=e413]
+              - group [ref=e416]:
+                - generic "Show retrieved chunks (5)" [ref=e417] [cursor=pointer]
+          - generic [ref=e112]:
+            - textbox "e.g. Why did Pump P101 fail?" [ref=e113]
+            - button "Ask" [ref=e114] [cursor=pointer]:
+              - img [ref=e115]
+              - text: Ask
+        - generic [ref=e118]:
+          - generic [ref=e119]: Suggested Queries
+          - generic [ref=e125]:
+            - button "Why did Pump P101 fail?" [ref=e126] [cursor=pointer]
+            - button "Show all incidents related to P101." [ref=e127] [cursor=pointer]
+            - button "Generate a maintenance plan for the pump fleet." [ref=e128] [cursor=pointer]
+            - button "Which SOP governs the shutdown of P101?" [ref=e129] [cursor=pointer]
+            - button "What are our open OISD compliance gaps?" [ref=e130] [cursor=pointer]
+            - button "What happens if Heat Exchanger HX101 fails tomorrow?" [ref=e131] [cursor=pointer]
+            - button "Summarize lessons learned from the 2024 seal failure." [ref=e132] [cursor=pointer]
+          - generic [ref=e120]: How it works
+          - list [ref=e121]:
+            - listitem [ref=e122]: Retrieves top-K chunks via ChromaDB
+            - listitem [ref=e123]: Expands graph context from NetworkX
+            - listitem [ref=e124]: Generates answer with citations & confidence

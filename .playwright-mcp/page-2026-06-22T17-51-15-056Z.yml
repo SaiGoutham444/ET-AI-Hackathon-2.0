@@ -1,0 +1,224 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Executive View" [ref=e83] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e84]
+        - generic [ref=e86]: Executive View
+    - generic [ref=e87]:
+      - generic [ref=e88]: System
+      - generic [ref=e89]: All agents online
+      - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]: AI Incident Analyzer
+        - heading "5-Why · Fishbone · CAPA — generated." [level=1] [ref=e96]
+        - paragraph [ref=e97]: Pick an incident, run the RCA agent, get a full investigation report in seconds.
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - generic [ref=e100]: Incidents
+          - generic [ref=e105]:
+            - button "INC-2024-031 Low V401 level transmitter drift V401 · Nov 18, 2024" [ref=e106] [cursor=pointer]:
+              - generic [ref=e107]:
+                - generic [ref=e108]: INC-2024-031
+                - generic [ref=e109]: Low
+              - generic [ref=e110]: V401 level transmitter drift
+              - generic [ref=e111]: V401 · Nov 18, 2024
+            - button "INC-2024-022 High C301 surge event during throughput change C301 · Sep 05, 2024" [ref=e112] [cursor=pointer]:
+              - generic [ref=e113]:
+                - generic [ref=e114]: INC-2024-022
+                - generic [ref=e115]: High
+              - generic [ref=e116]: C301 surge event during throughput change
+              - generic [ref=e117]: C301 · Sep 05, 2024
+            - button "INC-2024-018 Critical P101 mechanical seal failure & hydrocarbon leak P101 · Aug 15, 2024" [ref=e118] [cursor=pointer]:
+              - generic [ref=e119]:
+                - generic [ref=e120]: INC-2024-018
+                - generic [ref=e121]: Critical
+              - generic [ref=e122]: P101 mechanical seal failure & hydrocarbon leak
+              - generic [ref=e123]: P101 · Aug 15, 2024
+            - button "INC-2024-005 Medium HX101 tube bundle fouling detected during turnaround HX101 · Mar 20, 2024" [ref=e124] [cursor=pointer]:
+              - generic [ref=e125]:
+                - generic [ref=e126]: INC-2024-005
+                - generic [ref=e127]: Medium
+              - generic [ref=e128]: HX101 tube bundle fouling detected during turnaround
+              - generic [ref=e129]: HX101 · Mar 20, 2024
+            - button "INC-2023-042 Medium P101 vibration alert (Level-2) — not escalated P101 · Apr 12, 2023" [ref=e130] [cursor=pointer]:
+              - generic [ref=e131]:
+                - generic [ref=e132]: INC-2023-042
+                - generic [ref=e133]: Medium
+              - generic [ref=e134]: P101 vibration alert (Level-2) — not escalated
+              - generic [ref=e135]: P101 · Apr 12, 2023
+          - button "Run RCA on INC-2024-018" [ref=e137] [cursor=pointer]:
+            - img [ref=e102]
+            - text: Run RCA on INC-2024-018
+        - generic [ref=e104]:
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - generic [ref=e140]:
+                - generic [ref=e141]: Root Cause
+                - heading "P101 mechanical seal failure & hydrocarbon leak" [level=2] [ref=e142]
+                - generic [ref=e143]: "Asset: P101"
+              - generic [ref=e144]: Confidence 82%
+            - paragraph [ref=e145]: Deferred preventive maintenance after an unescalated 2023 vibration alert allowed bearing degradation, lube contamination, and ultimately seal failure under continued service load.
+          - generic [ref=e146]:
+            - generic [ref=e147]: Timeline
+            - list [ref=e148]:
+              - listitem [ref=e149]:
+                - generic [ref=e151]: 2017-06-01T00:00:00
+                - generic [ref=e152]: P101 commissioned
+                - generic [ref=e153]: Sulzer ZE 300 commissioned at Unit-100 CDU Bay-A.
+                - generic [ref=e154]: Info
+              - listitem [ref=e155]:
+                - generic [ref=e157]: 2020-11-10T00:00:00
+                - generic [ref=e158]: Major overhaul — bearings, seal, coupling
+                - generic [ref=e159]: Scheduled overhaul. All within spec post-run.
+                - generic [ref=e160]: Info
+              - listitem [ref=e161]:
+                - generic [ref=e163]: 2023-04-12T00:00:00
+                - generic [ref=e164]: Level-2 vibration alert (NOT ESCALATED)
+                - generic [ref=e165]: 8-week rising trend. Logged as 'watch' — no work order created. Root-cause leading indicator.
+                - generic [ref=e166]: Medium
+              - listitem [ref=e167]:
+                - generic [ref=e169]: 2024-02-08T00:00:00
+                - generic [ref=e170]: Bearing overheating reported
+                - generic [ref=e171]: Operator log shows elevated bearing temperature. PM cycle deferred to optimize unit throughput.
+                - generic [ref=e172]: High
+              - listitem [ref=e173]:
+                - generic [ref=e175]: 2024-08-15T00:00:00
+                - generic [ref=e176]: Mechanical seal failure — hydrocarbon leak
+                - generic [ref=e177]: Emergency shutdown. INC-2024-018 raised. Minor fire averted by ESD.
+                - generic [ref=e178]: Critical
+              - listitem [ref=e179]:
+                - generic [ref=e181]: 2024-09-03T00:00:00
+                - generic [ref=e182]: OISD-178 audit finding logged
+                - generic [ref=e183]: External auditor flagged PM escalation gap. CAPA assigned.
+                - generic [ref=e184]: High
+              - listitem [ref=e185]:
+                - generic [ref=e187]: 2024-09-04T00:00:00
+                - generic [ref=e188]: Seal kit replacement + bearing inspection
+                - generic [ref=e189]: WO-90021 closed. Returned to service after performance test.
+                - generic [ref=e190]: Info
+          - generic [ref=e191]:
+            - generic [ref=e192]:
+              - generic [ref=e193]: 5-Why
+              - list [ref=e194]:
+                - listitem [ref=e195]: Why did the pump fail? — Mechanical seal failure led to hydrocarbon leak.
+                - listitem [ref=e196]: Why did the seal fail? — Excessive bearing temperature degraded seal faces.
+                - listitem [ref=e197]: Why was the bearing overheating? — Lube oil contamination and reduced flow.
+                - listitem [ref=e198]: Why was lube flow reduced? — Scheduled PM was deferred two cycles.
+                - listitem [ref=e199]: Why was PM deferred? — Vibration alert in 2023 was not escalated to a work order.
+            - generic [ref=e200]:
+              - generic [ref=e201]: Fishbone
+              - generic [ref=e202]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]: Man
+                  - list [ref=e205]:
+                    - listitem [ref=e206]: • Vibration alert not escalated
+                    - listitem [ref=e207]: • Operator missed lube flow alarm
+                - generic [ref=e208]:
+                  - generic [ref=e209]: Machine
+                  - list [ref=e210]:
+                    - listitem [ref=e211]: • Bearing wear
+                    - listitem [ref=e212]: • Seal face degradation
+                    - listitem [ref=e213]: • Coupling misalignment
+                - generic [ref=e214]:
+                  - generic [ref=e215]: Method
+                  - list [ref=e216]:
+                    - listitem [ref=e217]: • PM cycle deferred
+                    - listitem [ref=e218]: • No condition-based monitoring trigger
+                - generic [ref=e219]:
+                  - generic [ref=e220]: Material
+                  - list [ref=e221]:
+                    - listitem [ref=e222]: • Contaminated lube oil
+                    - listitem [ref=e223]: • Aged mechanical seal (>5y)
+                - generic [ref=e224]:
+                  - generic [ref=e225]: Measurement
+                  - list [ref=e226]:
+                    - listitem [ref=e227]: • No vibration trend dashboard
+                    - listitem [ref=e228]: • Manual lube checks only
+                - generic [ref=e229]:
+                  - generic [ref=e230]: Environment
+                  - list [ref=e231]:
+                    - listitem [ref=e232]: • Ambient temperature spikes in 2024 summer
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - generic [ref=e235]: CAPA
+              - list [ref=e236]:
+                - listitem [ref=e237]:
+                  - generic [ref=e238]: ●
+                  - generic [ref=e239]: Re-baseline PM schedule for pump fleet (P-class) with condition-based triggers
+                - listitem [ref=e240]:
+                  - generic [ref=e241]: ●
+                  - generic [ref=e242]: Mandatory work-order creation on any Level-2 vibration alert
+                - listitem [ref=e243]:
+                  - generic [ref=e244]: ●
+                  - generic [ref=e245]: Install online lube oil quality sensors on critical pumps
+                - listitem [ref=e246]:
+                  - generic [ref=e247]: ●
+                  - generic [ref=e248]: Quarterly seal-face inspection added to PM checklist
+            - generic [ref=e249]:
+              - generic [ref=e250]: Recommendations
+              - list [ref=e251]:
+                - listitem [ref=e252]:
+                  - generic [ref=e253]: ▸
+                  - generic [ref=e254]: Update SOP-PUMP-001 to reference vibration-trigger escalation path
+                - listitem [ref=e255]:
+                  - generic [ref=e256]: ▸
+                  - generic [ref=e257]: Bring P101, P102 under Tier-1 condition monitoring
+                - listitem [ref=e258]:
+                  - generic [ref=e259]: ▸
+                  - generic [ref=e260]: Train shift engineers on alert escalation matrix
+                - listitem [ref=e261]:
+                  - generic [ref=e262]: ▸
+                  - generic [ref=e263]: Close OISD-178 audit finding tied to this incident

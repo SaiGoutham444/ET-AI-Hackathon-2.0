@@ -1,0 +1,136 @@
+{
+  "industry_id": "pharma",
+  "industry_name": "Pharmaceutical",
+  "version": "1.0.0",
+  "tagline": "GMP compliance, batch quality, and equipment qualification for pharmaceutical manufacturing.",
+  "color_theme": { "primary": "#7C3AED", "accent": "#A78BFA" },
+  "icon": "Pill",
+
+  "equipment_categories": [
+    { "id": "process", "name": "Process Equipment", "tag_pattern": "^(R|MX|GR|DC|TBP)[-]?\\d{3}$" },
+    { "id": "utilities", "name": "Utilities", "tag_pattern": "^(WFI|PW|HVAC|N2)[-]?\\d{3}$" },
+    { "id": "packaging", "name": "Packaging", "tag_pattern": "^(BL|PK|LAB)[-]?\\d{3}$" },
+    { "id": "qc", "name": "QC Equipment", "tag_pattern": "^(HPLC|GC|UV|DISSO)[-]?\\d{3}$" }
+  ],
+
+  "vocabulary": {
+    "acronyms": {
+      "GMP": "Good Manufacturing Practice", "BMR": "Batch Manufacturing Record",
+      "OOS": "Out of Specification", "OOT": "Out of Trend", "CAPA": "Corrective and Preventive Action",
+      "IQ": "Installation Qualification", "OQ": "Operational Qualification", "PQ": "Performance Qualification",
+      "WFI": "Water for Injection", "AHU": "Air Handling Unit", "CDSCO": "Central Drugs Standard Control Organization"
+    },
+    "prohibited_cross_terms": ["OISD", "PTW", "blast furnace", "BOF", "HACCP", "IATF", "API 580"]
+  },
+
+  "compliance_framework": {
+    "primary_regulator": "CDSCO / FDA",
+    "regulations": ["21 CFR Part 211", "21 CFR Part 11", "EU GMP Annex 1", "Schedule M", "ICH Q10"]
+  },
+
+  "graph_node_types": ["Equipment", "Batch", "Material", "Validation", "Deviation", "CAPA", "Specification", "Regulation"],
+  "graph_edge_types": ["MANUFACTURED_IN", "USES_MATERIAL", "VALIDATED_BY", "HAS_DEVIATION", "REQUIRES_CAPA", "TESTED_AGAINST"],
+
+  "kpi_definitions": [
+    { "id": "batch_rejection_rate", "name": "Batch Rejection Rate", "unit": "%", "target": 0.5 },
+    { "id": "oos_rate", "name": "OOS Rate", "unit": "%", "target": 0.1 },
+    { "id": "capa_overdue", "name": "Overdue CAPAs", "unit": "count", "target": 0 },
+    { "id": "calibration_overdue", "name": "Overdue Calibrations", "unit": "count", "target": 0 }
+  ],
+
+  "terminology_overrides": {
+    "Asset": "Equipment/System",
+    "Incident Report": "Deviation Report",
+    "Corrective Action": "CAPA",
+    "Plant Knowledge Graph": "Quality Knowledge Map"
+  },
+
+  "demo_queries": [
+    "What are the cleaning validation requirements for Reactor R-201?",
+    "Show all overdue CAPAs from Q1.",
+    "Which 21 CFR Part 11 requirements apply to the HPLC data system?",
+    "Generate a deviation investigation summary for batch BX-2026-0042."
+  ],
+
+  "starter_pack": {
+    "assets": [
+      {"tag": "R-201",     "name": "Batch Reactor 201",             "asset_type": "Reactor",   "location": "API Block A / Bay-1", "criticality": "High",    "health_score": 74.0, "failure_risk": 0.28, "rul_days": 210, "status": "Operational", "meta": {"volume_l": 5000, "jacket": "hot oil"}},
+      {"tag": "R-202",     "name": "Batch Reactor 202",             "asset_type": "Reactor",   "location": "API Block A / Bay-2", "criticality": "High",    "health_score": 87.0, "failure_risk": 0.16, "rul_days": 500, "status": "Operational", "meta": {"volume_l": 5000}},
+      {"tag": "CP-01",     "name": "Coating Pan",                   "asset_type": "Machine",   "location": "Formulation B",       "criticality": "Medium",  "health_score": 68.0, "failure_risk": 0.31, "rul_days": 150, "status": "Operational", "meta": {}},
+      {"tag": "BL-01",     "name": "Blister Packing Machine",       "asset_type": "Machine",   "location": "Packing Hall",        "criticality": "Medium",  "health_score": 79.0, "failure_risk": 0.22, "rul_days": 320, "status": "Operational", "meta": {}},
+      {"tag": "HPLC-01",   "name": "HPLC Analyzer",                 "asset_type": "Instrument","location": "QC Lab",              "criticality": "High",    "health_score": 62.0, "failure_risk": 0.35, "rul_days": 100, "status": "At Risk",     "meta": {"vendor": "Agilent"}},
+      {"tag": "WFI-01",    "name": "Water for Injection System",    "asset_type": "Utility",   "location": "Utility Block",       "criticality": "Critical","health_score": 88.0, "failure_risk": 0.15, "rul_days": 380, "status": "Operational", "meta": {"loop_type": "cold WFI"}},
+      {"tag": "HVAC-AHU-01","name": "Cleanroom AHU 1",              "asset_type": "HVAC",      "location": "Grade C / Block A",   "criticality": "High",    "health_score": 81.0, "failure_risk": 0.19, "rul_days": 400, "status": "Operational", "meta": {"grade": "ISO 8"}}
+    ],
+    "incidents": [
+      {"incident_id": "DEV-PH-2024-088", "asset_tag": "R-201",   "title": "R-201 temperature excursion during batch BX-42",   "severity": "Critical", "occurred_at": "2024-10-11", "description": "Batch temperature exceeded validated setpoint by 4°C for 12 minutes.", "root_cause": "Jacket TCV stuck partially open.",              "capa": "Replace TCV; re-validate temperature control loop.",   "status": "Closed"},
+      {"incident_id": "DEV-PH-2024-119", "asset_tag": "R-201",   "title": "OOS assay result on batch BX-2026-0042",           "severity": "High",     "occurred_at": "2024-12-02", "description": "Assay result 96.8% vs LSL 98.0%.",                                        "root_cause": "Batch mixed at low-agitation for extended time.", "capa": "SOP revision; agitation-time interlock.",              "status": "Closed"},
+      {"incident_id": "DEV-PH-2024-062", "asset_tag": "HPLC-01", "title": "HPLC-01 system suitability calibration drift",    "severity": "Medium",   "occurred_at": "2024-07-18", "description": "Column efficiency drifted below acceptance criteria mid-analysis.",         "root_cause": "Column ageing; missed replacement.",             "capa": "Column tracking; auto-notification at 80% of life.",   "status": "Closed"}
+    ],
+    "sops": [
+      {"sop_id": "SOP-CLEAN-001",   "title": "Cleaning Validation Protocol",              "asset_type": "Reactor",   "content": "Cleaning validation per Schedule M Clause 5.1. Residue limits from toxicological evaluation. Three consecutive successful runs required.", "version": "3.0"},
+      {"sop_id": "SOP-CAPA-001",    "title": "CAPA Workflow",                             "asset_type": "General",   "content": "Deviation → investigation → root cause → corrective + preventive → verification → effectiveness check within 90 days.", "version": "2.4"},
+      {"sop_id": "SOP-BATCH-REL",   "title": "Batch Release by Quality Unit",             "asset_type": "General",   "content": "QA review of BMR/BPR, exception reports, OOS/OOT investigations, and release decision per 21 CFR 211.192.", "version": "5.1"}
+    ],
+    "work_orders": [
+      {"wo_id": "WO-PH-2026-001", "asset_tag": "R-201",   "description": "Replace jacket TCV and re-validate control loop", "scheduled_for": "2026-07-08", "status": "Open", "priority": "Critical"},
+      {"wo_id": "WO-PH-2026-002", "asset_tag": "HPLC-01", "description": "Annual calibration + column replacement",         "scheduled_for": "2026-07-20", "status": "Open", "priority": "High"},
+      {"wo_id": "WO-PH-2026-003", "asset_tag": "WFI-01",  "description": "Quarterly sanitization + microbial monitoring",   "scheduled_for": "2026-07-30", "status": "Open", "priority": "Medium"}
+    ],
+    "timeline_events": [
+      {"asset_tag": "R-201",  "event_type": "Incident",     "event_date": "2024-10-11", "title": "Temperature excursion on batch BX-42",       "details": "Jacket TCV failed partially open.",           "severity": "Critical"},
+      {"asset_tag": "R-201",  "event_type": "Maintenance",  "event_date": "2024-10-13", "title": "TCV replaced",                              "details": "Post-incident CAPA action.",                  "severity": "Info"},
+      {"asset_tag": "R-201",  "event_type": "Incident",     "event_date": "2024-12-02", "title": "OOS on batch BX-2026-0042",                  "details": "Assay 96.8% vs LSL 98.0%.",                  "severity": "High"},
+      {"asset_tag": "HPLC-01","event_type": "Inspection",   "event_date": "2024-07-18", "title": "System suitability drift",                   "details": "Column ageing detected.",                     "severity": "Medium"}
+    ],
+    "knowledge_articles": [
+      {"title": "TCV failure signatures in jacketed reactors", "author": "Eng Ravi Menon",  "category": "Reliability",   "content": "Sluggish jacket TCV response times precede full-failure by 4-8 batches. Track TCV response times as part of the release checklist.", "tags": ["TCV", "reactor", "batch"]},
+      {"title": "Column ageing early warning for HPLC",         "author": "QC Lead Divya S.", "category": "Quality Control","content": "Column efficiency drift > 15% is a leading indicator of upcoming OOS results. Auto-notify column vendor tracking at 80% of theoretical plates.", "tags": ["HPLC", "QC", "column"]}
+    ]
+  },
+
+  "regulations_seed": [
+    {
+      "code": "21CFR-211.68",
+      "body": "FDA",
+      "title": "Automatic, Mechanical, and Electronic Equipment",
+      "summary": "Equipment used for the manufacture, processing, packing, or holding of a drug product must be routinely calibrated, inspected, or checked per a written program.",
+      "compliance_score": 72.0
+    },
+    {
+      "code": "21CFR-211.192",
+      "body": "FDA",
+      "title": "Production Record Review by Quality Unit",
+      "summary": "All drug production and control records must be reviewed and approved by the quality unit. Any unexplained discrepancy must be investigated.",
+      "compliance_score": 81.0
+    },
+    {
+      "code": "21CFR-PART11-11.10(a)",
+      "body": "FDA",
+      "title": "Electronic Records — Integrity, Authenticity, Confidentiality",
+      "summary": "Closed systems creating, modifying, maintaining, or transmitting electronic records must employ procedures and controls to ensure authenticity, integrity, and confidentiality.",
+      "compliance_score": 55.0
+    },
+    {
+      "code": "EU-GMP-ANNEX1",
+      "body": "EU-GMP",
+      "title": "Manufacture of Sterile Medicinal Products",
+      "summary": "Aseptic processing must implement contamination control strategy, environmental monitoring, gowning qualification, and media-fill validation per EU GMP Annex 1.",
+      "compliance_score": 68.0
+    },
+    {
+      "code": "SCHEDULE-M-5.1",
+      "body": "CDSCO",
+      "title": "Cleaning Validation",
+      "summary": "Cleaning validation must be performed and documented for all product-contact equipment. Residue limits must be based on toxicological evaluation (Schedule M, Drugs and Cosmetics Act).",
+      "compliance_score": 63.0
+    },
+    {
+      "code": "ICH-Q10",
+      "body": "ICH",
+      "title": "Pharmaceutical Quality System",
+      "summary": "Pharmaceutical Quality System must include management responsibility, knowledge management, quality risk management, CAPA, change management, and continual improvement.",
+      "compliance_score": 79.0
+    }
+  ]
+}

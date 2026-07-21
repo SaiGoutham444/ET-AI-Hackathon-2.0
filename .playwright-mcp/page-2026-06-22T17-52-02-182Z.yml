@@ -1,0 +1,179 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "IB Industrial Brain AI OMEGA REFINERY" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: IB
+      - generic [ref=e7]:
+        - generic [ref=e8]: Industrial Brain AI
+        - generic [ref=e9]: OMEGA REFINERY
+    - navigation [ref=e10]:
+      - link "Dashboard" [ref=e11] [cursor=pointer]:
+        - /url: /dashboard
+        - img [ref=e12]
+        - generic [ref=e17]: Dashboard
+      - link "PlantGPT" [ref=e18] [cursor=pointer]:
+        - /url: /plantgpt
+        - img [ref=e19]
+        - generic [ref=e29]: PlantGPT
+      - link "Upload Center" [ref=e30] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e31]
+        - generic [ref=e34]: Upload Center
+      - link "Knowledge Graph" [ref=e35] [cursor=pointer]:
+        - /url: /graph
+        - img [ref=e36]
+        - generic [ref=e42]: Knowledge Graph
+      - link "Maintenance" [ref=e43] [cursor=pointer]:
+        - /url: /maintenance
+        - img [ref=e44]
+        - generic [ref=e46]: Maintenance
+      - link "Compliance" [ref=e47] [cursor=pointer]:
+        - /url: /compliance
+        - img [ref=e48]
+        - generic [ref=e51]: Compliance
+      - link "Incident Analyzer" [ref=e52] [cursor=pointer]:
+        - /url: /incidents
+        - img [ref=e53]
+        - generic [ref=e55]: Incident Analyzer
+      - link "Digital Twin" [ref=e56] [cursor=pointer]:
+        - /url: /twin
+        - img [ref=e57]
+        - generic [ref=e67]: Digital Twin
+      - link "Timeline Explorer" [ref=e68] [cursor=pointer]:
+        - /url: /timeline
+        - img [ref=e69]
+        - generic [ref=e72]: Timeline Explorer
+      - link "Failure Simulator" [ref=e73] [cursor=pointer]:
+        - /url: /simulator
+        - img [ref=e74]
+        - generic [ref=e76]: Failure Simulator
+      - link "Lessons Learned" [ref=e77] [cursor=pointer]:
+        - /url: /lessons
+        - img [ref=e78]
+        - generic [ref=e82]: Lessons Learned
+      - link "Executive View" [ref=e83] [cursor=pointer]:
+        - /url: /executive
+        - img [ref=e84]
+        - generic [ref=e86]: Executive View
+    - generic [ref=e87]:
+      - generic [ref=e88]: System
+      - generic [ref=e89]: All agents online
+      - generic [ref=e90]: GraphRAG • ChromaDB • NetworkX
+  - main [ref=e91]:
+    - generic [ref=e93]:
+      - generic [ref=e94]:
+        - generic [ref=e95]: Digital Twin
+        - heading "Plant Layout — interactive." [level=1] [ref=e96]
+        - paragraph [ref=e97]: Click any asset to inspect history, incidents, work orders, SOPs, and graph relationships.
+      - generic [ref=e98]:
+        - generic [ref=e100]:
+          - generic [ref=e101]: OMEGA REFINERY — top view
+          - img
+          - button "P P101 H58" [ref=e104] [cursor=pointer]:
+            - generic [ref=e105]:
+              - generic [ref=e106]: P
+              - generic [ref=e107]:
+                - generic [ref=e108]: P101
+                - generic [ref=e109]: H58
+          - button "P P102 H82" [ref=e110] [cursor=pointer]:
+            - generic [ref=e111]:
+              - generic [ref=e112]: P
+              - generic [ref=e113]:
+                - generic [ref=e114]: P102
+                - generic [ref=e115]: H82
+          - button "P M201 H78" [ref=e116] [cursor=pointer]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: P
+              - generic [ref=e119]:
+                - generic [ref=e120]: M201
+                - generic [ref=e121]: H78
+          - button "C C301 H71" [ref=e122] [cursor=pointer]:
+            - generic [ref=e123]:
+              - generic [ref=e124]: C
+              - generic [ref=e125]:
+                - generic [ref=e126]: C301
+                - generic [ref=e127]: H71
+          - button "V V401 H88" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]:
+              - generic [ref=e130]: V
+              - generic [ref=e131]:
+                - generic [ref=e132]: V401
+                - generic [ref=e133]: H88
+          - button "HX HX101 H65" [ref=e134] [cursor=pointer]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: HX
+              - generic [ref=e137]:
+                - generic [ref=e138]: HX101
+                - generic [ref=e139]: H65
+          - button "T T501 H90" [ref=e140] [cursor=pointer]:
+            - generic [ref=e141]:
+              - generic [ref=e142]: T
+              - generic [ref=e143]:
+                - generic [ref=e144]: T501
+                - generic [ref=e145]: H90
+          - button "R R601 H79" [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]:
+              - generic [ref=e148]: R
+              - generic [ref=e149]:
+                - generic [ref=e150]: R601
+                - generic [ref=e151]: H79
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - generic [ref=e154]: Asset
+            - generic [ref=e155]: P101 — Crude Feed Pump P101
+            - generic [ref=e156]: Pump · Unit-100 / CDU Bay-A
+            - generic [ref=e157]:
+              - generic [ref=e158]: Health 58
+              - generic [ref=e159]: Risk 62%
+              - generic [ref=e160]: RUL 45d
+              - generic [ref=e161]: High
+          - generic [ref=e162]:
+            - generic [ref=e163]: Incidents (2)
+            - list [ref=e164]:
+              - listitem [ref=e165]:
+                - generic [ref=e166]:
+                  - generic [ref=e167]: INC-2024-018
+                  - generic [ref=e168]: Critical
+                - generic [ref=e169]: P101 mechanical seal failure & hydrocarbon leak
+              - listitem [ref=e170]:
+                - generic [ref=e171]:
+                  - generic [ref=e172]: INC-2023-042
+                  - generic [ref=e173]: Medium
+                - generic [ref=e174]: P101 vibration alert (Level-2) — not escalated
+          - generic [ref=e175]:
+            - generic [ref=e176]: Work Orders (2)
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - generic [ref=e179]: WO-90048 — Install online vibration trend monitor.
+                - generic [ref=e180]: Open
+              - listitem [ref=e181]:
+                - generic [ref=e182]: WO-90021 — Replace mechanical seal kit; full bearing inspection.
+                - generic [ref=e183]: Closed
+          - generic [ref=e184]:
+            - generic [ref=e185]: SOPs
+            - list [ref=e186]:
+              - listitem [ref=e187]: ▸ SOP-PUMP-001 — Safe Startup, Shutdown and Emergency Isolation of Pumps
+          - generic [ref=e188]:
+            - generic [ref=e189]: Timeline (7)
+            - list [ref=e190]:
+              - listitem [ref=e191]:
+                - generic [ref=e193]: Jun 01, 2017
+                - generic [ref=e194]: P101 commissioned
+              - listitem [ref=e195]:
+                - generic [ref=e197]: Nov 10, 2020
+                - generic [ref=e198]: Major overhaul — bearings, seal, coupling
+              - listitem [ref=e199]:
+                - generic [ref=e201]: Apr 12, 2023
+                - generic [ref=e202]: Level-2 vibration alert (NOT ESCALATED)
+              - listitem [ref=e203]:
+                - generic [ref=e205]: Feb 08, 2024
+                - generic [ref=e206]: Bearing overheating reported
+              - listitem [ref=e207]:
+                - generic [ref=e209]: Aug 15, 2024
+                - generic [ref=e210]: Mechanical seal failure — hydrocarbon leak
+              - listitem [ref=e211]:
+                - generic [ref=e213]: Sep 03, 2024
+                - generic [ref=e214]: OISD-178 audit finding logged
+              - listitem [ref=e215]:
+                - generic [ref=e217]: Sep 04, 2024
+                - generic [ref=e218]: Seal kit replacement + bearing inspection
